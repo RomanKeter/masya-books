@@ -1,0 +1,201 @@
+{
+ "batch": "B04-139-143",
+ "pages": {
+  "139": [
+   "tasks",
+   134,
+   "text",
+   "4 — семь утверждений true/false по рождественским фактам со страниц 137–138; 5 — игра Last sentence; 6 — открытый вопрос о белорусском Дедзе Марозе."
+  ],
+  "140": [
+   "other",
+   135,
+   "text",
+   "Алфавитный словарь, буквы A–C; упражнений нет."
+  ],
+  "141": [
+   "other",
+   136,
+   "text",
+   "Продолжение алфавитного словаря, буквы C–F; упражнений нет."
+  ],
+  "142": [
+   "other",
+   137,
+   "text",
+   "Продолжение алфавитного словаря, буквы F–H; упражнений нет."
+  ],
+  "143": [
+   "other",
+   138,
+   "text",
+   "Продолжение алфавитного словаря, буквы H–N; упражнений нет."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "139.2-139.11"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "138.1-138.14"
+   ],
+   "section": "Lesson 11. Christmas and New Year",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Is this statement true or false? Boxing Day is on the 24th of December.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "The text says Boxing Day is the day after Christmas and falls on 26 December.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Is this statement true or false? People visit their friends on Boxing Day.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "The text says that people visit relatives and friends on Boxing Day.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Is this statement true or false? Rudolph is a reindeer.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "The reading identifies Rudolph as one of Santa’s reindeer.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Is this statement true or false? Rudolph helps Santa Claus make toys.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "The text says elves help make toys; Rudolph helps Santa find the way with his shiny nose.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Is this statement true or false? Santa Claus comes at twelve o’clock at night.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "The text says Santa comes through chimneys at midnight.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Is this statement true or false? People sing karaoke in the streets at Christmas.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "The text says people sing carols in the streets at Christmas.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Is this statement true or false? The big Christmas tree in Trafalgar Square is a present from America.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "The text says that the tree is a present from Norway.",
+     "review": ""
+    }
+   ],
+   "id": "B04p139l002s1",
+   "part_estimate": 1,
+   "pdf": 139
+  },
+  {
+   "ref": [
+    "139.12-139.12"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [
+    "138.1-138.14"
+   ],
+   "section": "Lesson 11. Christmas and New Year",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the “Last sentence” game about Christmas.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a speaking game about Christmas.",
+     "review": "The game rules are not given in the text extract. Check the page image or teacher guidance before assessing how a turn is played."
+    }
+   ],
+   "id": "B04p139l012s1",
+   "part_estimate": 1,
+   "pdf": 139
+  },
+  {
+   "ref": [
+    "139.13-139.13"
+   ],
+   "slot": 1,
+   "number": "6",
+   "shared": [],
+   "section": "Lesson 11. Christmas and New Year",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "What do you know about Belarusian Dzed Maroz?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The question invites learners to share what they know; answers may differ.",
+     "review": "Accept a relevant response about Dzed Maroz. Check factual claims against an appropriate source; the extract gives no reference facts or expected answer."
+    }
+   ],
+   "id": "B04p139l013s1",
+   "part_estimate": 1,
+   "pdf": 139
+  }
+ ]
+}
