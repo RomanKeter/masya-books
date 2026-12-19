@@ -1,0 +1,718 @@
+{
+ "batch": "B04-214-218",
+ "pages": {
+  "214": [
+   "tasks",
+   60,
+   "text",
+   "6 — написать 6–8 предложений о городе и деревне; 1a — Picture dictionary farm animals, изображения не представлены."
+  ],
+  "215": [
+   "tasks",
+   61,
+   "text",
+   "1b–1c зависят от рисунка фермы; 2 — составить предложения о звуках животных; 3 — песня с недоступной аудиозаписью."
+  ],
+  "216": [
+   "tasks",
+   62,
+   "text",
+   "4 — устная игра о пище животных; 5 — загадка о животном; строка 26 содержит неполную метку возможного задания о формах единственного и множественного числа."
+  ],
+  "217": [
+   "tasks",
+   63,
+   "text",
+   "1 — Picture dictionary о заботе о животных; 2a — предложения с действиями по уходу за домашними животными."
+  ],
+  "218": [
+   "tasks",
+   64,
+   "text",
+   "2b — устная игра; 3a зависит от отсутствующих рисунков с распорядком дня смотрителя зоопарка; 3b требует аудиозапись."
+  ]
+ },
+ "topics": [
+  {
+   "key": "farm_animals",
+   "page": 214,
+   "lang": "en",
+   "title": "Farm animals",
+   "term": "Farm animal",
+   "definition": "An animal kept on a farm, such as a cow, sheep or duck.",
+   "brief": "Learn the English names of common farm animals.",
+   "detail": "A farmer may keep cows, sheep and ducks. A horse is another farm animal. Do not confuse a farm animal’s name with the sound it makes; check which kind of word the sentence needs.",
+   "hint": "Is the sentence naming an animal or describing what it does?",
+   "hint2": "Choose the animal word that fits the picture or sentence.",
+   "guide": "Look at the animal or read the clue. Name it with the English word, then check that the word fits the sentence."
+  },
+  {
+   "key": "animal_noun_plurals",
+   "page": 214,
+   "lang": "en",
+   "title": "Singular and plural animal words",
+   "term": "Irregular plural noun",
+   "definition": "A plural noun that changes in a way other than adding -s or -es.",
+   "brief": "Some animal and people words change their form in the plural; sheep stays the same.",
+   "detail": "One goose becomes two geese, and one mouse becomes two mice. One sheep and two sheep use the same noun form. Do not add -s to geese or mice. Check whether the word is one of the changed forms or stays the same.",
+   "hint": "Are you naming one animal or more than one?",
+   "hint2": "Check whether this noun changes its form in the word list.",
+   "guide": "Find the singular form. Use the matching plural form shown in the list, then check whether the noun changes or stays the same."
+  },
+  {
+   "key": "animal_sounds",
+   "page": 215,
+   "lang": "en",
+   "title": "Words for animal sounds",
+   "term": "Animal sound word",
+   "definition": "A word or short phrase that represents a sound an animal makes.",
+   "brief": "Match each animal with the English sound word used for it.",
+   "detail": "A dog says “woof-woof”, and a duck says “quack-quack”. These are written sound words. A common mistake is matching a sound to an animal with a different call; check the animal and sound as a pair.",
+   "hint": "Which sound word is commonly used for this animal in English?",
+   "hint2": "Match one animal with the sound that belongs to it.",
+   "guide": "Read the animal name and the sound choices. Match the familiar call, then say the whole sentence aloud to check it sounds right."
+  },
+  {
+   "key": "animal_care",
+   "page": 217,
+   "lang": "en",
+   "title": "Looking after animals",
+   "term": "Look after animals",
+   "definition": "Care for animals by giving them food and keeping them clean and healthy.",
+   "brief": "People look after animals by feeding, washing and doing other suitable care tasks.",
+   "detail": "A keeper can feed animals and check that they are healthy. On a farm, people may collect eggs or wash horses. Choose an action that fits the animal; for example, collect eggs from hens, not horses. Check that the action and animal go together.",
+   "hint": "What does this animal need people to do?",
+   "hint2": "Choose a suitable care action and the animal or place it applies to.",
+   "guide": "Name the animal. Choose a care action that suits it, then say who does the action and how often if the task asks."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "214.2-214.4"
+   ],
+   "slot": 1,
+   "number": "6",
+   "shared": [
+    "213.34-213.50",
+    "213.51-213.63"
+   ],
+   "section": "Lesson 1. In the city or in the country?",
+   "topic": "comparative_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write 6–8 sentences about what you think of the city and the country. Use exercises 4 and 5.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response should contain 6–8 relevant sentences and use comparisons or ideas from exercises 4 and 5.",
+     "review": "Open writing; assess the requested length, relevant opinions and use of the earlier comparison prompts."
+    }
+   ],
+   "id": "B04p214l002s1",
+   "part_estimate": 2,
+   "pdf": 214
+  },
+  {
+   "ref": [
+    "214.6-214.16"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 2. Farm animals",
+   "topic": "farm_animals",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 214,
+     "label": "farm animal picture dictionary",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Use the picture dictionary of farm animals.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted page shows animal names but not the associated pictures or a more specific response instruction.",
+     "review": "Check the printed picture dictionary to identify the exact learner action and confirm picture-to-word associations."
+    }
+   ],
+   "id": "B04p214l006s1",
+   "part_estimate": 2,
+   "pdf": 214
+  },
+  {
+   "ref": [
+    "215.2-215.4"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 2. Farm animals",
+   "topic": "farm_animals",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 215,
+     "label": "farm scene for exercise 1b",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the farm picture and answer: How many people and animals are there?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The count depends on the people and animals shown in the illustration.",
+     "review": "The farm illustration is not included in TURN, so the counts cannot be verified."
+    }
+   ],
+   "id": "B04p215l002s1",
+   "part_estimate": 2,
+   "pdf": 215
+  },
+  {
+   "ref": [
+    "215.5-215.7"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [],
+   "section": "Lesson 2. Farm animals",
+   "topic": "animal_care",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 215,
+     "label": "farm scene for exercise 1c",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Moldy is looking at the farm. Say what he tells Rotty, using wash, feed and play with.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The actions to describe depend on what the illustration shows Moldy watching.",
+     "review": "The farm illustration is not included in TURN; check it before writing any action sentences."
+    }
+   ],
+   "id": "B04p215l005s1",
+   "part_estimate": 2,
+   "pdf": 215
+  },
+  {
+   "ref": [
+    "215.8-215.29"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 2. Farm animals",
+   "topic": "animal_sounds",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete the sentence: Dogs say …",
+     "kind": "short",
+     "options": [],
+     "a": "Woof-woof!",
+     "accept": [],
+     "why": "The exercise’s printed animal names and sound words form this conventional English animal-sound pair.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete the sentence: Cats say …",
+     "kind": "short",
+     "options": [],
+     "a": "Miaow-miaow!",
+     "accept": [],
+     "why": "The exercise’s printed animal names and sound words form this conventional English animal-sound pair.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete the sentence: Cows say …",
+     "kind": "short",
+     "options": [],
+     "a": "Moo-moo!",
+     "accept": [],
+     "why": "The exercise’s printed animal names and sound words form this conventional English animal-sound pair.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete the sentence: Sheep say …",
+     "kind": "short",
+     "options": [],
+     "a": "Baa-baa!",
+     "accept": [],
+     "why": "The exercise’s printed animal names and sound words form this conventional English animal-sound pair.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete the sentence: Horses say …",
+     "kind": "short",
+     "options": [],
+     "a": "Neigh-neigh!",
+     "accept": [],
+     "why": "The exercise’s printed animal names and sound words form this conventional English animal-sound pair.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete the sentence: Pigs say …",
+     "kind": "short",
+     "options": [],
+     "a": "Oink-oink!",
+     "accept": [],
+     "why": "The exercise’s printed animal names and sound words form this conventional English animal-sound pair.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete the sentence: Frogs say …",
+     "kind": "short",
+     "options": [],
+     "a": "Croak-croak!",
+     "accept": [],
+     "why": "The exercise’s printed animal names and sound words form this conventional English animal-sound pair.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Complete the sentence: Mice say …",
+     "kind": "short",
+     "options": [],
+     "a": "Squeak-squeak!",
+     "accept": [],
+     "why": "The exercise’s printed animal names and sound words form this conventional English animal-sound pair.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Complete the sentence: Ducks say …",
+     "kind": "short",
+     "options": [],
+     "a": "Quack-quack!",
+     "accept": [],
+     "why": "The exercise’s printed animal names and sound words form this conventional English animal-sound pair.",
+     "review": ""
+    }
+   ],
+   "id": "B04p215l008s1",
+   "part_estimate": 2,
+   "pdf": 215
+  },
+  {
+   "ref": [
+    "215.30-215.40",
+    "216.2-216.14"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 2. Farm animals",
+   "topic": "animal_sounds",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 215,
+     "label": "“Old McDonald” song",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and sing the “Old McDonald” song.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner follows the printed verses and sings the song.",
+     "review": "The lyrics are printed across pages 215–216, but the recording or tune is unavailable; check audio for the listening and singing component."
+    }
+   ],
+   "id": "B04p215l030s1",
+   "part_estimate": 2,
+   "pdf": 215
+  },
+  {
+   "ref": [
+    "216.15-216.18"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 2. Farm animals",
+   "topic": "farm_animals",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the “Last sentence” game with a partner. Say what domestic animals eat and drink.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner makes a relevant sentence about food or drink for a domestic animal, following the model.",
+     "review": "Open partner game; accept different accurate animal food or drink examples and check turn-taking."
+    }
+   ],
+   "id": "B04p216l015s1",
+   "part_estimate": 2,
+   "pdf": 216
+  },
+  {
+   "ref": [
+    "216.19-216.24"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [],
+   "section": "Lesson 2. Farm animals",
+   "topic": "farm_animals",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write and tell the class a riddle about a farm animal.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The riddle should describe an animal with clues about its appearance, food, or sound, without naming it before the answer.",
+     "review": "Open writing and speaking; assess clear clues and whether classmates can identify a farm animal."
+    }
+   ],
+   "id": "B04p216l019s1",
+   "part_estimate": 2,
+   "pdf": 216
+  },
+  {
+   "ref": [
+    "216.26-216.26"
+   ],
+   "slot": 1,
+   "number": "",
+   "shared": [],
+   "section": "Lesson 2. Farm animals",
+   "topic": "animal_noun_plurals",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 216,
+     "label": "possible singular/plural matching activity",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "“Farm animals (matching singular and plural nouns).”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "TURN contains only this unnumbered activity label, without its instructions, word list or choices.",
+     "review": "Check the printed page to determine whether an additional matching task is present and recover its complete content."
+    }
+   ],
+   "id": "B04p216l026s1",
+   "part_estimate": 2,
+   "pdf": 216
+  },
+  {
+   "ref": [
+    "217.3-217.5",
+    "217.9-217.16"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 3. Looking after farm animals",
+   "topic": "animal_care",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 217,
+     "label": "“Look after animals” picture dictionary",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Use the picture dictionary “Look after animals”.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted text includes the vocabulary list but not the dictionary illustrations or a specific response prompt.",
+     "review": "Check the printed picture dictionary to verify its layout and learner action."
+    }
+   ],
+   "id": "B04p217l003s1",
+   "part_estimate": 2,
+   "pdf": 217
+  },
+  {
+   "ref": [
+    "217.6-217.16"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 3. Looking after farm animals",
+   "topic": "animal_care",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Make a sentence about caring for domestic animals with “milk cows”.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response should use the listed animal-care action in a grammatical sentence.",
+     "review": "Open sentence; accept a correct simple-present sentence that uses the listed action and its object."
+    },
+    {
+     "label": "2",
+     "q": "Make a sentence about caring for domestic animals with “collect eggs”.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response should use the listed animal-care action in a grammatical sentence.",
+     "review": "Open sentence; accept a correct simple-present sentence that uses the listed action and its object."
+    },
+    {
+     "label": "3",
+     "q": "Make a sentence about caring for domestic animals with “feed animals”.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response should use the listed animal-care action in a grammatical sentence.",
+     "review": "Open sentence; accept a correct simple-present sentence that uses the listed action and its object."
+    },
+    {
+     "label": "4",
+     "q": "Make a sentence about caring for domestic animals with “brush pets”.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response should use the listed animal-care action in a grammatical sentence.",
+     "review": "Open sentence; accept a correct simple-present sentence that uses the listed action and its object."
+    },
+    {
+     "label": "5",
+     "q": "Make a sentence about caring for domestic animals with “wash horses”.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response should use the listed animal-care action in a grammatical sentence.",
+     "review": "Open sentence; accept a correct simple-present sentence that uses the listed action and its object."
+    },
+    {
+     "label": "6",
+     "q": "Make a sentence about caring for domestic animals with “clean a pigsty”.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response should use the listed animal-care action in a grammatical sentence.",
+     "review": "Open sentence; accept a correct simple-present sentence that uses the listed action and its object."
+    },
+    {
+     "label": "7",
+     "q": "Make a sentence about caring for domestic animals with “clean a cowshed”.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response should use the listed animal-care action in a grammatical sentence.",
+     "review": "Open sentence; accept a correct simple-present sentence that uses the listed action and its object."
+    },
+    {
+     "label": "8",
+     "q": "Make a sentence about caring for domestic animals with “wash a dog house”.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response should use the listed animal-care action in a grammatical sentence.",
+     "review": "Open sentence; accept a correct simple-present sentence that uses the listed action and its object."
+    }
+   ],
+   "id": "B04p217l006s1",
+   "part_estimate": 2,
+   "pdf": 217
+  },
+  {
+   "ref": [
+    "218.2-218.3"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 3. Looking after farm animals",
+   "topic": "animal_care",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the “Last sentence” game and speak about looking after domestic animals.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner makes a relevant statement about caring for domestic animals and continues the partner game.",
+     "review": "Open speaking game; accept accurate animal-care ideas and assess turn-taking."
+    }
+   ],
+   "id": "B04p218l002s1",
+   "part_estimate": 2,
+   "pdf": 218
+  },
+  {
+   "ref": [
+    "218.4-218.21"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "218.24-218.30"
+   ],
+   "section": "Lesson 3. Looking after farm animals",
+   "topic": "animal_care",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 218,
+     "label": "zoo schedule pictures and time labels",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete blank 1 in the zoo story with the appropriate time or time range.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story’s six time blanks must be matched with details shown in the missing pictures.",
+     "review": "The schedule pictures are absent and the extracted time labels do not preserve their mapping; do not infer the answers from their order."
+    },
+    {
+     "label": "2",
+     "q": "Complete blank 2 in the zoo story with the appropriate time or time range.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story’s six time blanks must be matched with details shown in the missing pictures.",
+     "review": "The schedule pictures are absent and the extracted time labels do not preserve their mapping; do not infer the answers from their order."
+    },
+    {
+     "label": "3",
+     "q": "Complete blank 3 in the zoo story with the appropriate time or time range.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story’s six time blanks must be matched with details shown in the missing pictures.",
+     "review": "The schedule pictures are absent and the extracted time labels do not preserve their mapping; do not infer the answers from their order."
+    },
+    {
+     "label": "4",
+     "q": "Complete blank 4 in the zoo story with the appropriate time or time range.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story’s six time blanks must be matched with details shown in the missing pictures.",
+     "review": "The schedule pictures are absent and the extracted time labels do not preserve their mapping; do not infer the answers from their order."
+    },
+    {
+     "label": "5",
+     "q": "Complete blank 5 in the zoo story with the appropriate time or time range.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story’s six time blanks must be matched with details shown in the missing pictures.",
+     "review": "The schedule pictures are absent and the extracted time labels do not preserve their mapping; do not infer the answers from their order."
+    },
+    {
+     "label": "6",
+     "q": "Complete blank 6 in the zoo story with the appropriate time or time range.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story’s six time blanks must be matched with details shown in the missing pictures.",
+     "review": "The schedule pictures are absent and the extracted time labels do not preserve their mapping; do not infer the answers from their order."
+    }
+   ],
+   "id": "B04p218l004s1",
+   "part_estimate": 2,
+   "pdf": 218
+  },
+  {
+   "ref": [
+    "218.22-218.30"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 3. Looking after farm animals",
+   "topic": "animal_care",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 218,
+     "label": "zoo keeper schedule story",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the story, compare it with your own, and answer the time questions.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner compares their completed schedule with the story and answers questions about when activities happen.",
+     "review": "The audio story is unavailable; check its recording before verifying any times."
+    }
+   ],
+   "id": "B04p218l022s1",
+   "part_estimate": 2,
+   "pdf": 218
+  }
+ ]
+}
