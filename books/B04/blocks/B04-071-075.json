@@ -1,0 +1,688 @@
+{
+ "batch": "B04-071-075",
+ "pages": {
+  "71": [
+   "review",
+   66,
+   "text",
+   "2a–2c доступны по тексту; 3a требует отсутствующие изображения и аудио для порядка."
+  ],
+  "72": [
+   "review",
+   67,
+   "text",
+   "3b зависит от отсутствующего аудио; 3c — ролевая игра (метка 3с в текстовом слое не выделена отдельно); 4–5 — открытые проектные задания."
+  ],
+  "73": [
+   "tasks",
+   68,
+   "text",
+   "Рассказ упражнения 1 продолжается на странице 74."
+  ],
+  "74": [
+   "review",
+   69,
+   "text",
+   "Для упражнения 2 нужны отсутствующие изображения динозавров."
+  ],
+  "75": [
+   "review",
+   70,
+   "text",
+   "В упражнении 4 не извлеклись части для сопоставления; в письме 5a имя напечатано как Rooty, хотя ранее в рассказе — Rotty; письмо продолжается на странице 76."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "71.2-71.4",
+    "71.12-71.41"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 8. Project “Interview at the school radio station”",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Match the question “Who did you go there with?” to the answer.",
+     "kind": "short",
+     "options": [],
+     "a": "With my brother",
+     "accept": [
+      "My brother"
+     ],
+     "why": "The answer text says that Liz went with her brother.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Match the question “Where did you stay?” to the answer.",
+     "kind": "short",
+     "options": [],
+     "a": "In a castle",
+     "accept": [],
+     "why": "Liz says that they stayed in a castle.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Match the question “Why did you go there?” to the answer.",
+     "kind": "short",
+     "options": [],
+     "a": "Because we wanted to visit our aunt",
+     "accept": [],
+     "why": "The answer gives visiting their aunt as the reason.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Match the question “What did you do there?” to the answer.",
+     "kind": "short",
+     "options": [],
+     "a": "Helped our aunt, explored the museum collections and listened to my aunt’s stories",
+     "accept": [],
+     "why": "This is the answer text describing the activities in Devon.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Match the question “How many days did you spend there?” to the answer.",
+     "kind": "short",
+     "options": [],
+     "a": "Seven days",
+     "accept": [
+      "Seven"
+     ],
+     "why": "The answer text says seven days.",
+     "review": ""
+    }
+   ],
+   "id": "B04p071l002s1",
+   "part_estimate": 1,
+   "pdf": 71
+  },
+  {
+   "ref": [
+    "71.5-71.6"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "70.2-70.17"
+   ],
+   "section": "Lesson 8. Project “Interview at the school radio station”",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs and check your answers to exercise 2a.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners compare their matching answers with a partner.",
+     "review": "Open pair-checking activity. A reviewer should verify that the learners compare the matches from exercise 2a."
+    }
+   ],
+   "id": "B04p071l005s1",
+   "part_estimate": 1,
+   "pdf": 71
+  },
+  {
+   "ref": [
+    "71.5-71.6"
+   ],
+   "slot": 2,
+   "number": "2c",
+   "shared": [
+    "70.2-70.17"
+   ],
+   "section": "Lesson 8. Project “Interview at the school radio station”",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play the interview. One learner is the reporter and the other is Liz or Liz’s brother.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners use details from Liz’s story in the reporter role-play.",
+     "review": "Open role-play. Check that answers match the story."
+    }
+   ],
+   "id": "B04p071l005s2",
+   "part_estimate": 1,
+   "pdf": 71
+  },
+  {
+   "ref": [
+    "71.7-71.10",
+    "71.11-71.43"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 8. Project “Interview at the school radio station”",
+   "topic": "past_wh_do",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 71,
+     "label": "Listening about Jacob’s school holidays",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 71,
+     "label": "Pictures to put in the order from the recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the school reporter interview Jacob about his best school-holiday experience. Put the pictures in the order heard.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The required ordering depends on the recording and pictures.",
+     "review": "The audio and picture layout are not present in the text extract. Check them before entering an order."
+    }
+   ],
+   "id": "B04p071l007s1",
+   "part_estimate": 1,
+   "pdf": 71
+  },
+  {
+   "ref": [
+    "72.2-72.8"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 8. Project “Interview at the school radio station”",
+   "topic": "past_wh_do",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 72,
+     "label": "Jacob’s interview recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen again and answer: (1) What was the best thing Jacob did during his summer holidays? (2) When did he go to the sports camp? (3) What did he do there? (4) Why did he like it? (5) Is he going to the sports camp again?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answers depend on details from Jacob’s interview.",
+     "review": "The audio is unavailable in the text extract. Check the recording before supplying the five answers."
+    }
+   ],
+   "id": "B04p072l002s1",
+   "part_estimate": 1,
+   "pdf": 72
+  },
+  {
+   "ref": [
+    "72.2-72.8"
+   ],
+   "slot": 2,
+   "number": "3c",
+   "shared": [],
+   "section": "Lesson 8. Project “Interview at the school radio station”",
+   "topic": "past_wh_do",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 72,
+     "label": "Jacob’s interview recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play the interview. The roles are Reporter and Liz’s classmates.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners practise asking and answering about a classmate’s best school-holiday experience.",
+     "review": "The example answers depend on the unavailable recording. Check the recording or teacher guidance before setting answer criteria."
+    }
+   ],
+   "id": "B04p072l002s2",
+   "part_estimate": 1,
+   "pdf": 72
+  },
+  {
+   "ref": [
+    "72.9-72.15"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "71.12-71.24"
+   ],
+   "section": "Lesson 8. Project “Interview at the school radio station”",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs and record two interviews for the school radio station, swapping reporter and interviewee roles. Use the questions from exercise 2a and add one question; answer using exercise 4 from Lesson 7.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a learner-created interview using the specified questions and personal or Lesson 7 answers.",
+     "review": "Open speaking project. Assess whether each learner asks and answers the required questions and adds one relevant question."
+    }
+   ],
+   "id": "B04p072l009s1",
+   "part_estimate": 1,
+   "pdf": 72
+  },
+  {
+   "ref": [
+    "72.16-72.20"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [
+    "72.9-72.15"
+   ],
+   "section": "Lesson 8. Project “Interview at the school radio station”",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Rehearse the interview. Speak loudly and clearly.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner practises the interview aloud using a clear, audible voice.",
+     "review": "Practical speaking step; a reviewer should assess completion and clarity."
+    },
+    {
+     "label": "2",
+     "q": "Use a voice recorder on a mobile phone to record the interview.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner makes a recording of the rehearsed interview.",
+     "review": "Practical recording step; a reviewer should check that a recording was made."
+    }
+   ],
+   "id": "B04p072l016s1",
+   "part_estimate": 1,
+   "pdf": 72
+  },
+  {
+   "ref": [
+    "73.3-73.5"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [
+    "73.6-73.21",
+    "74.2-74.4"
+   ],
+   "section": "Lesson 9. The first pearl",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read and listen to the story about Mike and Elfin at the museum. Who made a mess there?",
+     "kind": "short",
+     "options": [],
+     "a": "The Tree Monsters",
+     "accept": [
+      "Moldy and Rotty",
+      "Moldy and Rooty"
+     ],
+     "why": "The text on page 74 says that the Tree Monsters made a mess in the museum.",
+     "review": ""
+    }
+   ],
+   "id": "B04p073l003s1",
+   "part_estimate": 1,
+   "pdf": 73
+  },
+  {
+   "ref": [
+    "74.5-74.13"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 9. The first pearl",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 74,
+     "label": "Pictures of three dinosaurs to match with descriptions A–C",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Match descriptions A, B and C to the dinosaur pictures (1, 2 and 3).",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task explicitly depends on identifying the three pictures.",
+     "review": "The picture content and layout are absent from the text extract. Check which picture is the brontosaurus, diplodocus and compsognathus before assigning matches."
+    }
+   ],
+   "id": "B04p074l005s1",
+   "part_estimate": 1,
+   "pdf": 74
+  },
+  {
+   "ref": [
+    "75.2-75.6"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "73.6-73.21",
+    "74.2-74.4"
+   ],
+   "section": "Lesson 9. The first pearl",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Complete: “Mike isn’t an elf. He …”",
+     "kind": "short",
+     "options": [],
+     "a": "is a boy",
+     "accept": [],
+     "why": "Mike is identified as a boy in the story, while Elfin is an elf.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete: “Moldy and Rotty aren’t elves. They …”",
+     "kind": "short",
+     "options": [],
+     "a": "are Tree Monsters",
+     "accept": [
+      "are monsters"
+     ],
+     "why": "The story identifies Moldy and Rotty as Tree Monsters.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete: “Moldy and Rotty aren’t people. They …”",
+     "kind": "short",
+     "options": [],
+     "a": "are monsters",
+     "accept": [
+      "are Tree Monsters"
+     ],
+     "why": "Moldy and Rotty are monsters, not people.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete: “A brontosaurus wasn’t a horse. It …”",
+     "kind": "short",
+     "options": [],
+     "a": "was a dinosaur",
+     "accept": [],
+     "why": "The passage describes the brontosaurus as a dinosaur.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete: “It wasn’t a dinosaur’s tooth. It …”",
+     "kind": "short",
+     "options": [],
+     "a": "was a pearl from Elfin’s dad’s crown",
+     "accept": [
+      "was a pearl from Elfin's dad's crown"
+     ],
+     "why": "Elfin says that the object was a pearl from his dad’s crown.",
+     "review": ""
+    }
+   ],
+   "id": "B04p075l002s1",
+   "part_estimate": 1,
+   "pdf": 75
+  },
+  {
+   "ref": [
+    "75.7-75.8"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 9. The first pearl",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "text",
+     "page": 75,
+     "label": "Sentence parts and answer choices for matching exercise 4",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Match parts of the sentences to make up a story. The printed example is 1–B.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The sentence parts and answer choices are not present in the text extract.",
+     "review": "Check the page image to recover all sentence parts and the remaining matches."
+    }
+   ],
+   "id": "B04p075l007s1",
+   "part_estimate": 1,
+   "pdf": 75
+  },
+  {
+   "ref": [
+    "75.9-75.10"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [
+    "76.10-76.25"
+   ],
+   "section": "Lesson 9. The first pearl",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Complete Elfin’s letter in the Past Simple: “My friend Mike … (2) me there.”",
+     "kind": "short",
+     "options": [],
+     "a": "took",
+     "accept": [],
+     "why": "The story says Mike took Elfin to the Dinosaur Museum.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete Elfin’s letter in the Past Simple: “First, we … (3) to stories about dinosaurs.”",
+     "kind": "short",
+     "options": [],
+     "a": "listened",
+     "accept": [],
+     "why": "The verb from the box is listen; its Past Simple form is listened.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete Elfin’s letter in the Past Simple: “They … (4) millions of years ago.”",
+     "kind": "short",
+     "options": [],
+     "a": "lived",
+     "accept": [],
+     "why": "The sentence describes when dinosaurs lived.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete Elfin’s letter in the Past Simple: “They … (5) big and small.”",
+     "kind": "short",
+     "options": [],
+     "a": "were",
+     "accept": [],
+     "why": "The plural subject takes the Past Simple form were.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete Elfin’s letter in the Past Simple: “Some dinosaurs … (6) leaves and grass.”",
+     "kind": "short",
+     "options": [],
+     "a": "ate",
+     "accept": [],
+     "why": "The verb eat has the Past Simple form ate.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete Elfin’s letter in the Past Simple: “Some … (7) small animals.”",
+     "kind": "short",
+     "options": [],
+     "a": "ate",
+     "accept": [],
+     "why": "The verb eat has the Past Simple form ate.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Complete Elfin’s letter in the Past Simple: “Then we … (8) around the museum …”",
+     "kind": "short",
+     "options": [],
+     "a": "walked",
+     "accept": [],
+     "why": "The verb walk takes -ed in the Past Simple.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Complete Elfin’s letter in the Past Simple: “… and … (9) at dinosaurs.”",
+     "kind": "short",
+     "options": [],
+     "a": "looked",
+     "accept": [],
+     "why": "The sentence uses the verb look in its Past Simple form looked.",
+     "review": ""
+    },
+    {
+     "label": "10",
+     "q": "Complete Elfin’s letter in the Past Simple: “Then I … (10) the Tree Monsters.”",
+     "kind": "short",
+     "options": [],
+     "a": "saw",
+     "accept": [],
+     "why": "The verb see has the Past Simple form saw.",
+     "review": ""
+    },
+    {
+     "label": "11",
+     "q": "Complete Elfin’s letter in the Past Simple: “They … (11) noisy.”",
+     "kind": "short",
+     "options": [],
+     "a": "were",
+     "accept": [],
+     "why": "The plural subject takes the Past Simple form were.",
+     "review": ""
+    },
+    {
+     "label": "12",
+     "q": "Complete Elfin’s letter in the Past Simple: “Then Mike … (12) a white dinosaur tooth on the floor.”",
+     "kind": "short",
+     "options": [],
+     "a": "found",
+     "accept": [],
+     "why": "The verb find has the Past Simple form found.",
+     "review": ""
+    },
+    {
+     "label": "13",
+     "q": "Complete Elfin’s letter in the Past Simple: “No, it wasn’t a tooth, it … (13) a pearl from your crown!”",
+     "kind": "short",
+     "options": [],
+     "a": "was",
+     "accept": [],
+     "why": "The singular subject it takes the Past Simple form was.",
+     "review": ""
+    },
+    {
+     "label": "14",
+     "q": "Complete Elfin’s letter in the Past Simple: “The Tree Monsters … (14) to the museum …”",
+     "kind": "short",
+     "options": [],
+     "a": "came",
+     "accept": [],
+     "why": "The verb come has the Past Simple form came.",
+     "review": ""
+    },
+    {
+     "label": "15",
+     "q": "Complete Elfin’s letter in the Past Simple: “… because they … (15) the pearl.”",
+     "kind": "short",
+     "options": [],
+     "a": "wanted",
+     "accept": [],
+     "why": "The verb want takes -ed in the Past Simple.",
+     "review": ""
+    },
+    {
+     "label": "16",
+     "q": "Complete Elfin’s letter in the Past Simple: “Moldy and Rooty … (16) the pearl too …”",
+     "kind": "short",
+     "options": [],
+     "a": "found",
+     "accept": [],
+     "why": "The verb find has the Past Simple form found.",
+     "review": ""
+    },
+    {
+     "label": "17",
+     "q": "Complete Elfin’s letter in the Past Simple: “… but we … (17) faster than the Tree Monsters.”",
+     "kind": "short",
+     "options": [],
+     "a": "were",
+     "accept": [],
+     "why": "The plural subject we takes the Past Simple form were.",
+     "review": ""
+    }
+   ],
+   "id": "B04p075l009s1",
+   "part_estimate": 1,
+   "pdf": 75
+  }
+ ]
+}
