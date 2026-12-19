@@ -1,0 +1,838 @@
+{
+ "batch": "B04-187-191",
+ "pages": {
+  "187": [
+   "tasks",
+   33,
+   "text",
+   "2a — определить место, где находится Микита, по разговору и карте; аудиозапись и карта недоступны."
+  ],
+  "188": [
+   "tasks",
+   34,
+   "text",
+   "2b — сопоставить 15 названий мест с транскрипциями; 2c — разгадать места по описаниям и показать их на карте."
+  ],
+  "189": [
+   "tasks",
+   35,
+   "text",
+   "Продолжение загадок 2c; 2d–2e — придумать и записать загадки; Lesson 2 — picture dictionary выражений направления."
+  ],
+  "190": [
+   "tasks",
+   36,
+   "text",
+   "2 — устно описать собственные маршруты; 3a — найти дом Майка по карте и диалогу; 3b — объяснить маршрут по диалогу."
+  ],
+  "191": [
+   "tasks",
+   37,
+   "text",
+   "4 и 5a–5b — маршруты на отсутствующей карте; подпись In the city (crossword) не содержит сетки или инструкции."
+  ]
+ },
+ "topics": [
+  {
+   "key": "city_places",
+   "page": 187,
+   "lang": "en",
+   "title": "Places in a city",
+   "term": "city place",
+   "definition": "A city place is a building or location where people can go for a service or activity.",
+   "brief": "A city map can show a school, hospital, library, shop or other places. Each name tells you what you can do there.",
+   "detail": "The lesson names places such as a supermarket, hospital, post office, bookshop, church, museum, library, school, swimming pool, bank, theatre, bridge, bus stop and bus station. The riddles use clues about what people do there: people learn at school, swim at a swimming pool, send letters at a post office and borrow books from a library. Use the map to identify exact locations.",
+   "hint": "What activity or service does the clue describe?",
+   "hint2": "Find the place name that fits that activity, then check the map if a location is needed.",
+   "guide": "Read a clue and underline the action word, such as learn, swim or send. Choose the matching place from the vocabulary list. If the task asks where it is, point to that place on the map."
+  },
+  {
+   "key": "directions",
+   "page": 189,
+   "lang": "en",
+   "title": "Giving directions around a city",
+   "term": "go straight ahead",
+   "definition": "Go straight ahead means continue forward without turning left or right.",
+   "brief": "To help someone reach a place, say what to do next: go straight ahead, turn left or right, or cross the street.",
+   "detail": "The picture dictionary introduces “go straight ahead”, “turn left”, “turn right” and “cross the street”. Use these phrases in the order of the route. Place words such as next to, opposite and behind help say where the destination is. Check each turn against the map before giving the route.",
+   "hint": "What is the next action on the route: continue, turn or cross?",
+   "hint2": "Look at the direction of the route before choosing left or right.",
+   "guide": "Start at the named place on the map. Follow the streets one step at a time, say each turn or crossing, and check that the last instruction reaches the destination."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "187.2-187.7"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "187.8-187.21"
+   ],
+   "section": "Lesson 1. Map of the city",
+   "topic": "city_places",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 187,
+     "label": "Telephone conversation with Mikita",
+     "needed": true
+    },
+    {
+     "type": "map",
+     "page": 187,
+     "label": "City map with labelled places",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Mikita wanted to post a letter and got lost. Listen to the telephone conversation and look at the map. Where is Mikita now?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The location depends on the telephone conversation and the map.",
+     "review": "Neither the recording nor the map is present in the text extract. Check both before identifying Mikita’s location."
+    }
+   ],
+   "id": "B04p187l002s1",
+   "part_estimate": 2,
+   "pdf": 187
+  },
+  {
+   "ref": [
+    "188.2-188.4",
+    "188.11-188.70"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 1. Map of the city",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Match “hospital” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "C",
+     "accept": [],
+     "why": "The transcription in C begins with /h/ and matches the sounds in “hospital”.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Match “supermarket” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "A",
+     "accept": [],
+     "why": "A gives the transcription for “supermarket”.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Match “post office” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "E",
+     "accept": [],
+     "why": "E gives the transcription for “post office”.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Match “bookshop” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "B",
+     "accept": [],
+     "why": "B gives the transcription for “bookshop”.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Match “museum” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "D",
+     "accept": [],
+     "why": "D gives the transcription for “museum”.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Match “church” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "F",
+     "accept": [],
+     "why": "F gives the transcription for “church”.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Match “traffic lights” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "N",
+     "accept": [],
+     "why": "N gives the transcription for “traffic lights”.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Match “school” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "I",
+     "accept": [],
+     "why": "I gives the transcription for “school”.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Match “library” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "G",
+     "accept": [],
+     "why": "G gives the transcription for “library”.",
+     "review": ""
+    },
+    {
+     "label": "10",
+     "q": "Match “theatre” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "H",
+     "accept": [],
+     "why": "H gives the transcription for “theatre”.",
+     "review": ""
+    },
+    {
+     "label": "11",
+     "q": "Match “swimming pool” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "J",
+     "accept": [],
+     "why": "J gives the transcription for “swimming pool”.",
+     "review": ""
+    },
+    {
+     "label": "12",
+     "q": "Match “bridge” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "L",
+     "accept": [],
+     "why": "L gives the transcription for “bridge”.",
+     "review": ""
+    },
+    {
+     "label": "13",
+     "q": "Match “bank” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "O",
+     "accept": [],
+     "why": "O gives the transcription for “bank”.",
+     "review": ""
+    },
+    {
+     "label": "14",
+     "q": "Match “bus stop” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "K",
+     "accept": [],
+     "why": "K gives the transcription for “bus stop”.",
+     "review": ""
+    },
+    {
+     "label": "15",
+     "q": "Match “bus station” with its transcription. Give the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "M",
+     "accept": [],
+     "why": "M gives the transcription for “bus station”.",
+     "review": ""
+    }
+   ],
+   "id": "B04p188l002s1",
+   "part_estimate": 2,
+   "pdf": 188
+  },
+  {
+   "ref": [
+    "188.5-188.10",
+    "189.2-189.3"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [],
+   "section": "Lesson 1. Map of the city",
+   "topic": "position_words",
+   "assets": [
+    {
+     "type": "map",
+     "page": 187,
+     "label": "City map used to solve location riddles",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Read the location clue: “It’s opposite the hospital next to the church.” Which place is it? Show it on the city map.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This riddle is solved by locating places in relation to the hospital and church on the map.",
+     "review": "The map is absent from the text extract. Check it to identify the place and show its location."
+    },
+    {
+     "label": "2",
+     "q": "Read the location clue: “It’s opposite the bus stop.” Which place is it? Show it on the city map.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The riddle depends on the relative locations shown on the map.",
+     "review": "The map is absent from the text extract. Check it to identify the place and show its location."
+    },
+    {
+     "label": "3",
+     "q": "Read the location clue: “It’s between the swimming pool and the library.” Which place is it? Show it on the city map.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The riddle depends on the relative locations shown on the map.",
+     "review": "The map is absent from the text extract. Check it to identify the place and show its location."
+    },
+    {
+     "label": "4",
+     "q": "Read the location clue: “It’s next to the church.” Which place is it? Show it on the city map.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The riddle depends on the relative locations shown on the map.",
+     "review": "The map is absent from the text extract. Check it to identify the place and show its location."
+    },
+    {
+     "label": "5",
+     "q": "Read the location clue: “It’s behind the cinema.” Which place is it? Show it on the city map.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The riddle depends on the relative locations shown on the map.",
+     "review": "The map is absent from the text extract. Check it to identify the place and show its location."
+    }
+   ],
+   "id": "B04p188l005s1",
+   "part_estimate": 2,
+   "pdf": 188
+  },
+  {
+   "ref": [
+    "189.4-189.13"
+   ],
+   "slot": 2,
+   "number": "2c",
+   "shared": [],
+   "section": "Lesson 1. Map of the city",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "6",
+     "q": "Guess the place: “You can learn Russian, English and Maths there.”",
+     "kind": "short",
+     "options": [],
+     "a": "School.",
+     "accept": [
+      "A school."
+     ],
+     "why": "A school is where pupils learn subjects such as languages and Maths.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Guess the place: “You can swim there.”",
+     "kind": "short",
+     "options": [],
+     "a": "Swimming pool.",
+     "accept": [
+      "A swimming pool."
+     ],
+     "why": "A swimming pool is a place where people can swim.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Guess the place: “You can watch a film there.”",
+     "kind": "short",
+     "options": [],
+     "a": "Cinema.",
+     "accept": [
+      "The cinema."
+     ],
+     "why": "A cinema is a place where people watch films.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Guess the place: “You can watch plays and concerts there.”",
+     "kind": "short",
+     "options": [],
+     "a": "Theatre.",
+     "accept": [
+      "A theatre."
+     ],
+     "why": "A theatre is where plays and concerts can be watched.",
+     "review": ""
+    },
+    {
+     "label": "10",
+     "q": "Guess the place: “You can send a card there.”",
+     "kind": "short",
+     "options": [],
+     "a": "Post office.",
+     "accept": [
+      "The post office."
+     ],
+     "why": "A post office is a place where people can send letters and cards.",
+     "review": ""
+    },
+    {
+     "label": "11",
+     "q": "Guess the place: “You can buy food and clothes there.”",
+     "kind": "short",
+     "options": [],
+     "a": "Supermarket.",
+     "accept": [
+      "A supermarket."
+     ],
+     "why": "The clue describes a supermarket.",
+     "review": ""
+    },
+    {
+     "label": "12",
+     "q": "Guess the place: “There you can take a book to read.”",
+     "kind": "short",
+     "options": [],
+     "a": "Library.",
+     "accept": [
+      "The library."
+     ],
+     "why": "People can borrow a book to read from a library.",
+     "review": ""
+    },
+    {
+     "label": "13",
+     "q": "Guess the place: “You can buy books there.”",
+     "kind": "short",
+     "options": [],
+     "a": "Bookshop.",
+     "accept": [
+      "A bookshop."
+     ],
+     "why": "A bookshop is where people buy books.",
+     "review": ""
+    },
+    {
+     "label": "14",
+     "q": "Guess the place: “You are there if you are ill.”",
+     "kind": "short",
+     "options": [],
+     "a": "Hospital.",
+     "accept": [
+      "A hospital."
+     ],
+     "why": "The clue describes a hospital.",
+     "review": ""
+    },
+    {
+     "label": "15",
+     "q": "Guess the place: “You can learn history there.”",
+     "kind": "short",
+     "options": [],
+     "a": "Museum.",
+     "accept": [
+      "A museum."
+     ],
+     "why": "Museums show historical objects and information.",
+     "review": ""
+    }
+   ],
+   "id": "B04p189l004s2",
+   "part_estimate": 2,
+   "pdf": 189
+  },
+  {
+   "ref": [
+    "189.14-189.14"
+   ],
+   "slot": 1,
+   "number": "2d",
+   "shared": [
+    "187.8-187.21",
+    "188.6-188.10",
+    "189.2-189.13"
+   ],
+   "section": "Lesson 1. Map of the city",
+   "topic": "city_places",
+   "assets": [
+    {
+     "type": "map",
+     "page": 187,
+     "label": "City map and place names for making riddles",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make up riddles about places in the city and tell them to your class. Use exercises 1 and 2a.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners create their own location or function clues using the map vocabulary.",
+     "review": "The map is absent from the text extract. Check any location clues against the page image; assess whether each riddle points clearly to a city place."
+    }
+   ],
+   "id": "B04p189l014s1",
+   "part_estimate": 2,
+   "pdf": 189
+  },
+  {
+   "ref": [
+    "189.15-189.16"
+   ],
+   "slot": 1,
+   "number": "2e",
+   "shared": [
+    "187.8-187.21",
+    "188.6-188.10",
+    "189.2-189.13"
+   ],
+   "section": "Lesson 1. Map of the city",
+   "topic": "city_places",
+   "assets": [
+    {
+     "type": "map",
+     "page": 187,
+     "label": "City map and place names for writing riddles",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write five riddles about places in the city.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes five original riddles; answers depend on the chosen places.",
+     "review": "Check that the learner writes five clear riddles and that map-based clues agree with the missing city map."
+    }
+   ],
+   "id": "B04p189l015s1",
+   "part_estimate": 2,
+   "pdf": 189
+  },
+  {
+   "ref": [
+    "189.18-189.24"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 2. Getting around the city",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 189,
+     "label": "Picture dictionary illustrations for direction phrases",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Picture dictionary: learn the direction phrases shown on the page.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The section introduces direction phrases with pictures and labels.",
+     "review": "Check the page image to match each phrase to its illustration; the pictures are absent from the text extract."
+    }
+   ],
+   "id": "B04p189l018s1",
+   "part_estimate": 2,
+   "pdf": 189
+  },
+  {
+   "ref": [
+    "190.2-190.15"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 2. Getting around the city",
+   "topic": "directions",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Speak about your way to the swimming pool, your friend’s house, school, the shop and the bus stop. Make true sentences about yourself. Say who lives farther from or nearer to these places.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Routes and distances depend on where each learner lives.",
+     "review": "Check that the learner gives true route sentences and uses direction phrases from the lesson."
+    }
+   ],
+   "id": "B04p190l002s1",
+   "part_estimate": 2,
+   "pdf": 190
+  },
+  {
+   "ref": [
+    "190.16-190.18"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "190.21-190.29",
+    "191.2-191.9"
+   ],
+   "section": "Lesson 2. Getting around the city",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 186,
+     "label": "City map from Lesson 1 for locating Mike’s house",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Mike tells Mikita the way back. Listen and look at the map in Lesson 1. Where is Mike’s house?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The dialogue gives a route, but the destination must be identified on the city map.",
+     "review": "Check the map from Lesson 1 to locate Mike’s house; the map is absent from the text extract."
+    }
+   ],
+   "id": "B04p190l016s1",
+   "part_estimate": 2,
+   "pdf": 190
+  },
+  {
+   "ref": [
+    "190.19-190.23",
+    "191.2-191.9"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 2. Getting around the city",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 186,
+     "label": "City map for explaining the route to Mike’s house",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the conversation and explain the way to Mike’s house.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner restates the route in the printed dialogue and follows it on the map.",
+     "review": "Check the route against the missing map and assess whether the learner gives the turns in the correct order."
+    }
+   ],
+   "id": "B04p190l019s1",
+   "part_estimate": 2,
+   "pdf": 190
+  },
+  {
+   "ref": [
+    "191.10-191.15"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 2. Getting around the city",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 186,
+     "label": "City map from Lesson 1 for locating Liz’s house",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Mike is helping Mikita get to Liz’s place. Where is Liz’s house on the map? Follow the written directions.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The directions describe a route, but the destination must be located on the map.",
+     "review": "Check the map from Lesson 1 to locate Liz’s house; the map is absent from the text extract."
+    }
+   ],
+   "id": "B04p191l010s1",
+   "part_estimate": 2,
+   "pdf": 191
+  },
+  {
+   "ref": [
+    "191.16-191.22"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [],
+   "section": "Lesson 2. Getting around the city",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 186,
+     "label": "City map from Lesson 1 for planning the three routes",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Give directions from Liz’s house to Mayflower School.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The route depends on the street layout and place locations on the map.",
+     "review": "The city map is absent from the text extract. Check it to verify the route."
+    },
+    {
+     "label": "2",
+     "q": "Give directions from the school to the museum.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The route depends on the street layout and place locations on the map.",
+     "review": "The city map is absent from the text extract. Check it to verify the route."
+    },
+    {
+     "label": "3",
+     "q": "Give directions from the museum to the post office.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The route depends on the street layout and place locations on the map.",
+     "review": "The city map is absent from the text extract. Check it to verify the route."
+    }
+   ],
+   "id": "B04p191l016s1",
+   "part_estimate": 2,
+   "pdf": 191
+  },
+  {
+   "ref": [
+    "191.23-191.25"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [],
+   "section": "Lesson 2. Getting around the city",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 186,
+     "label": "City map from Lesson 1 for the bus-stop-to-supermarket route",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write how you can get from the bus stop to the supermarket.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The route depends on the street layout and place locations on the map.",
+     "review": "The city map is absent from the text extract. Check it to verify the route from the bus stop to the supermarket."
+    }
+   ],
+   "id": "B04p191l023s1",
+   "part_estimate": 2,
+   "pdf": 191
+  },
+  {
+   "ref": [
+    "191.27-191.27"
+   ],
+   "slot": 1,
+   "number": "",
+   "shared": [],
+   "section": "Lesson 2. Getting around the city",
+   "topic": "city_places",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 191,
+     "label": "In the city crossword grid",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "In the city (crossword).",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text extract identifies a crossword but does not include the grid or clues.",
+     "review": "Check the page image or supplementary material to determine the crossword clues and layout."
+    }
+   ],
+   "id": "B04p191l027s1",
+   "part_estimate": 2,
+   "pdf": 191
+  }
+ ]
+}
