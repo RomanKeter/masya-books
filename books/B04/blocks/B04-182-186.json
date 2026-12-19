@@ -1,0 +1,704 @@
+{
+ "batch": "B04-182-186",
+ "pages": {
+  "182": [
+   "tasks",
+   28,
+   "text",
+   "2b — нумерация food groups и вопрос об их пользе; 2c — дополнить восемь предложений по тексту."
+  ],
+  "183": [
+   "tasks",
+   29,
+   "text",
+   "3 — Grammar secret о a lot of/much/many, записан как тема; 4a–4b — устные и письменные советы о питании; 1a — настольная игра."
+  ],
+  "184": [
+   "tasks",
+   30,
+   "text",
+   "1b — вопросы по отсутствующей аудиозаписи; 1c — письмо Эльфина с банком слов; 2 — командный конкурс идей."
+  ],
+  "185": [
+   "tasks",
+   31,
+   "text",
+   "3–4 — подготовка листовки; Lesson 11 — презентация и ранжирование листовок."
+  ],
+  "186": [
+   "tasks",
+   32,
+   "text",
+   "1 — picture dictionary слов о расположении объектов на карте города; иллюстрации отсутствуют в текстовом извлечении."
+  ]
+ },
+ "topics": [
+  {
+   "key": "a_lot_much_many",
+   "page": 183,
+   "lang": "en",
+   "title": "A lot of, much and many",
+   "term": "many",
+   "definition": "Use many with plural countable nouns and much with uncountable nouns; a lot of can be used with both.",
+   "brief": "You can count apples: “How many apples?” You do not count juice as separate items: “How much juice?” You can say “a lot of vegetables” and “a lot of fruit.”",
+   "detail": "Use how many and many with plural countable nouns, as in “How many apples?” and “many crisps”. Use how much and much with uncountable nouns, as in “How much juice?” and “much ice cream”. Use a lot of with either plural countable nouns or uncountable nouns: “a lot of vegetables”, “a lot of fruit”. For an amount of juice, name a measure such as two glasses.",
+   "hint": "Can you count the noun as separate items, or is it an amount?",
+   "hint2": "Use many with plural countable nouns and much with uncountable nouns.",
+   "guide": "Try “apples” and “juice”. Ask a question with how many for apples and how much for juice. Then make a sentence with a lot of for each and check the examples in the grammar box."
+  },
+  {
+   "key": "position_words",
+   "page": 186,
+   "lang": "en",
+   "title": "Position words on a city map",
+   "term": "preposition of place",
+   "definition": "A preposition of place tells where one thing is in relation to another.",
+   "brief": "When you look at a map, position words help you explain where a place is. For example, a shop can be next to a school or opposite a park.",
+   "detail": "The picture dictionary introduces “next to”, “opposite”, “behind”, “in front of” and “between”. Use next to for something beside another place, opposite for a place across from it, behind for something at its back, in front of for something before it, and between when it is in the space separating two things. Check the map before describing a real location.",
+   "hint": "Which two places are being compared?",
+   "hint2": "Look at their positions on the map before choosing a phrase.",
+   "guide": "Choose two places on a map. Point to each one, say their positions using one phrase from the list, and check that the map supports your sentence."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "182.6-182.7"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 8. Healthy habits",
+   "topic": "healthy_habits",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 182,
+     "label": "Food-group images to number",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the text again and number the food groups in the exercise.",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text gives the order and descriptions of four food groups, but the items to number are not visible in the text extract.",
+     "review": "Check the page image to see what needs numbering and verify the group-to-number matches."
+    }
+   ],
+   "id": "B04p182l006s1",
+   "part_estimate": 2,
+   "pdf": 182
+  },
+  {
+   "ref": [
+    "182.6-182.7"
+   ],
+   "slot": 2,
+   "number": "2b",
+   "shared": [
+    "181.20-181.22",
+    "182.2-182.5"
+   ],
+   "section": "Lesson 8. Healthy habits",
+   "topic": "healthy_habits",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Why are fruit and vegetables important, according to the text?",
+     "kind": "short",
+     "options": [],
+     "a": "They help the eyes, skin and teeth because they contain many vitamins.",
+     "accept": [
+      "They help your eyes, skin and teeth because they have many vitamins."
+     ],
+     "why": "The first group is described as helping the eyes, skin and teeth because it contains many vitamins.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Why are milk and cheese important, according to the text?",
+     "kind": "short",
+     "options": [],
+     "a": "They are good for the teeth and bones.",
+     "accept": [
+      "They help your teeth and bones."
+     ],
+     "why": "The passage says the second group is good for teeth and bones.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Why are eggs, meat and fish important, according to the text?",
+     "kind": "short",
+     "options": [],
+     "a": "They help to build your body.",
+     "accept": [
+      "They help build your body."
+     ],
+     "why": "The passage says the third group helps to build the body.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Why are bread and cereal important, according to the text?",
+     "kind": "short",
+     "options": [],
+     "a": "They give you energy.",
+     "accept": [
+      "They give us energy."
+     ],
+     "why": "The passage says the fourth group gives energy.",
+     "review": ""
+    }
+   ],
+   "id": "B04p182l006s2",
+   "part_estimate": 2,
+   "pdf": 182
+  },
+  {
+   "ref": [
+    "182.8-182.17"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "181.8-181.19",
+    "181.20-181.22",
+    "182.2-182.5"
+   ],
+   "section": "Lesson 8. Healthy habits",
+   "topic": "should_advice",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete: You should do your morning exercises …",
+     "kind": "short",
+     "options": [],
+     "a": "Every day.",
+     "accept": [
+      "You should do your morning exercises every day."
+     ],
+     "why": "The text recommends doing morning exercises every day.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete: You shouldn’t miss …",
+     "kind": "short",
+     "options": [],
+     "a": "PE lessons at school.",
+     "accept": [
+      "You shouldn’t miss PE lessons."
+     ],
+     "why": "The text says not to miss PE lessons at school.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete: You should brush …",
+     "kind": "short",
+     "options": [],
+     "a": "Your teeth in the morning and in the evening.",
+     "accept": [
+      "Your teeth in the morning and evening."
+     ],
+     "why": "The passage recommends brushing teeth in the morning and evening.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete: You should take a shower and wash your hair …",
+     "kind": "short",
+     "options": [],
+     "a": "Take a shower every day and wash your hair 2–3 times every week.",
+     "accept": [
+      "Every day; wash your hair 2–3 times every week."
+     ],
+     "why": "The text gives separate frequencies for showering and washing hair.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete: You should eat fruit and vegetables because …",
+     "kind": "short",
+     "options": [],
+     "a": "They contain many vitamins and help your eyes, skin and teeth.",
+     "accept": [
+      "They have lots of vitamins and help your eyes, skin and teeth."
+     ],
+     "why": "The passage explains that vitamins in fruit and vegetables help the eyes, skin and teeth.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete: You should drink milk and eat cheese because …",
+     "kind": "short",
+     "options": [],
+     "a": "They are good for your teeth and bones.",
+     "accept": [
+      "They help your teeth and bones."
+     ],
+     "why": "The text says milk and cheese are good for teeth and bones.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete: You should eat meat and fish because …",
+     "kind": "short",
+     "options": [],
+     "a": "They help to build your body.",
+     "accept": [
+      "They help build your body."
+     ],
+     "why": "The passage says meat and fish help build the body.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Complete: You should eat bread and cereal because …",
+     "kind": "short",
+     "options": [],
+     "a": "They give you energy.",
+     "accept": [
+      "They give us energy."
+     ],
+     "why": "The passage says bread and cereal give energy.",
+     "review": ""
+    }
+   ],
+   "id": "B04p182l008s1",
+   "part_estimate": 2,
+   "pdf": 182
+  },
+  {
+   "ref": [
+    "183.24-183.28"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [
+    "183.6-183.23"
+   ],
+   "section": "Lesson 8. Healthy habits",
+   "topic": "a_lot_much_many",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Give a classmate advice on a healthy diet. Use as many words as you can from Lesson 1 and explain why. Use the sentence starters with a lot of, much and many.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners give their own advice and reasons using vocabulary from the earlier food lesson.",
+     "review": "Answers vary. Check that the learner uses food words and the a lot of/much/many patterns correctly; do not treat personal dietary advice as a fixed medical answer."
+    }
+   ],
+   "id": "B04p183l024s1",
+   "part_estimate": 2,
+   "pdf": 183
+  },
+  {
+   "ref": [
+    "183.29-183.30"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "183.6-183.23"
+   ],
+   "section": "Lesson 8. Healthy habits",
+   "topic": "a_lot_much_many",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write 6–8 pieces of advice on a healthy diet.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a short writing task with multiple possible pieces of advice.",
+     "review": "Check that the learner writes 6–8 clear pieces of advice and uses the target quantity expressions correctly."
+    }
+   ],
+   "id": "B04p183l029s1",
+   "part_estimate": 2,
+   "pdf": 183
+  },
+  {
+   "ref": [
+    "183.33-183.35"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 9. The fourth pearl and project “Be healthy! leaflet”",
+   "topic": "healthy_habits",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 183,
+     "label": "Board game for the Good health game",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the board game.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task refers to a board game whose layout and rules are shown visually.",
+     "review": "The board and its instructions are absent from the text extract. Check the page image before describing how to play."
+    }
+   ],
+   "id": "B04p183l033s1",
+   "part_estimate": 2,
+   "pdf": 183
+  },
+  {
+   "ref": [
+    "184.2-184.5"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 9. The fourth pearl and project “Be healthy! leaflet”",
+   "topic": "healthy_habits",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 184,
+     "label": "Children playing the Good health game",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Does Elfin have healthy habits?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on what the children say in the recording.",
+     "review": "The recording is not included. Check the answer against the actual audio."
+    },
+    {
+     "label": "2",
+     "q": "Why do you think so?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a reason based on the recording.",
+     "review": "The recording is not included. Check the learner’s reason against the children’s statements in the audio."
+    },
+    {
+     "label": "3",
+     "q": "What’s his prize?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The prize is mentioned in the recording.",
+     "review": "The recording is not included. Check the answer against the actual audio."
+    }
+   ],
+   "id": "B04p184l002s1",
+   "part_estimate": 2,
+   "pdf": 184
+  },
+  {
+   "ref": [
+    "184.6-184.13"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "184.14-184.20"
+   ],
+   "section": "Lesson 9. The fourth pearl and project “Be healthy! leaflet”",
+   "topic": "healthy_habits",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete Elfin’s letter: “Yesterday we … the ‘Good health’ game.”",
+     "kind": "short",
+     "options": [],
+     "a": "played",
+     "accept": [],
+     "why": "The sentence describes the game Elfin took part in yesterday; “played” is in the word bank.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete: “I was very happy because I … the fourth magic pearl.”",
+     "kind": "short",
+     "options": [],
+     "a": "got",
+     "accept": [],
+     "why": "“Got” is the past form in the word bank and completes the sentence.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete: “It … my prize!”",
+     "kind": "short",
+     "options": [],
+     "a": "was",
+     "accept": [],
+     "why": "The subject “It” takes “was” in the Past Simple.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete: “I … find three more magic pearls.”",
+     "kind": "short",
+     "options": [],
+     "a": "should",
+     "accept": [],
+     "why": "“Should” completes the sentence with the word-bank item expressing what Elfin needs to do.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete: “The Tree Monsters want to find … too.”",
+     "kind": "short",
+     "options": [],
+     "a": "them",
+     "accept": [],
+     "why": "“Them” refers back to the magic pearls.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete: “They have a headache, a … and toothache.”",
+     "kind": "short",
+     "options": [],
+     "a": "stomach ache",
+     "accept": [],
+     "why": "“Stomach ache” is the matching symptom from the word bank.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete the sign-off: “Your …, Elfin.”",
+     "kind": "short",
+     "options": [],
+     "a": "son",
+     "accept": [],
+     "why": "“Son” completes Elfin’s sign-off to his parents.",
+     "review": ""
+    }
+   ],
+   "id": "B04p184l006s1",
+   "part_estimate": 2,
+   "pdf": 184
+  },
+  {
+   "ref": [
+    "184.7-184.13"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 9. The fourth pearl and project “Be healthy! leaflet”",
+   "topic": "healthy_habits",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "In two teams, make a list of ideas about what people should and shouldn’t do to be healthy. Work for 10 minutes, then take turns reading the ideas; the team with more ideas wins.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task is a timed team brainstorm with many possible ideas.",
+     "review": "Check that each team contributes relevant ideas and uses should/shouldn’t clearly; answers are not fixed."
+    }
+   ],
+   "id": "B04p184l007s1",
+   "part_estimate": 2,
+   "pdf": 184
+  },
+  {
+   "ref": [
+    "185.2-185.5"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 9. The fourth pearl and project “Be healthy! leaflet”",
+   "topic": "healthy_habits",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write text for a “Be healthy!” leaflet for younger children. Say what they should and shouldn’t do to be healthy and explain why, using ideas from Lesson 8.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a leaflet text for a younger audience, giving advice and reasons.",
+     "review": "Check that the text addresses younger children, includes should/shouldn’t advice and gives reasons linked to Lesson 8."
+    }
+   ],
+   "id": "B04p185l002s1",
+   "part_estimate": 2,
+   "pdf": 185
+  },
+  {
+   "ref": [
+    "185.6-185.13"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 9. The fourth pearl and project “Be healthy! leaflet”",
+   "topic": "healthy_habits",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Take an A4 sheet of paper.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is the first preparation step for the leaflet.",
+     "review": "Check that the learner starts with an A4 sheet of paper."
+    },
+    {
+     "label": "2",
+     "q": "Fold the sheet twice to get three parts.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The leaflet is made by folding the sheet twice into three parts.",
+     "review": "Check that the sheet is folded twice to form three parts."
+    },
+    {
+     "label": "3",
+     "q": "Write the title “Be healthy!” on the front page.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project instructions specify the title and its location.",
+     "review": "Check that “Be healthy!” appears on the front page."
+    },
+    {
+     "label": "4",
+     "q": "Draw or stick pictures in the leaflet, leaving some space for a short text.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The leaflet needs pictures and space for the text.",
+     "review": "Check that the learner adds or attaches pictures and leaves room for a short text."
+    }
+   ],
+   "id": "B04p185l006s1",
+   "part_estimate": 2,
+   "pdf": 185
+  },
+  {
+   "ref": [
+    "185.14-185.17"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "healthy_habits",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Present your leaflet to the class.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner presents the completed project to classmates.",
+     "review": "Check that the learner explains the leaflet clearly to the class."
+    }
+   ],
+   "id": "B04p185l014s1",
+   "part_estimate": 2,
+   "pdf": 185
+  },
+  {
+   "ref": [
+    "185.18-185.22"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "healthy_habits",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to your classmates and rank the leaflets as the most informative, the best illustrated and the best presented.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The rankings depend on the classmates’ projects and the learner’s judgement.",
+     "review": "Check that the learner listens to the presentations and ranks the leaflets in all three categories."
+    }
+   ],
+   "id": "B04p185l018s1",
+   "part_estimate": 2,
+   "pdf": 185
+  },
+  {
+   "ref": [
+    "186.4-186.11"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 1. Map of the city",
+   "topic": "position_words",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 186,
+     "label": "Picture dictionary illustrations for map position words",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Picture dictionary: learn the words used to describe where places are on a map.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The section introduces position words through pictures and labels.",
+     "review": "Check the page image to match each phrase to its illustration; the pictures are absent from the text extract."
+    }
+   ],
+   "id": "B04p186l004s1",
+   "part_estimate": 2,
+   "pdf": 186
+  }
+ ]
+}
