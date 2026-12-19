@@ -1,0 +1,768 @@
+{
+ "batch": "B04-258-262",
+ "pages": {
+  "258": [
+   "tasks",
+   104,
+   "text",
+   "Lesson 11 project presentation: 1 — подготовить изображения, сувениры или музыку; 2 — рассказать о необычном острове; 3 — выбрать проект одноклассника."
+  ],
+  "259": [
+   "tasks",
+   105,
+   "text",
+   "1a — найти англоязычные страны на отсутствующей карте и назвать их расположение."
+  ],
+  "260": [
+   "tasks",
+   106,
+   "text",
+   "1b зависит от карты океанов; 1c — отсутствующие флаги; 2a — сопоставить варианты British/American English."
+  ],
+  "261": [
+   "tasks",
+   107,
+   "text",
+   "2b — аудио-проверка слов; 3a — символы стран сопоставляются с животными."
+  ],
+  "262": [
+   "tasks",
+   108,
+   "text",
+   "3b — радио-проверка символов; 4a — образование прилагательных; 4b — парная беседа; 5a разделено по доступности источников; 5b — текст о стране."
+  ]
+ },
+ "topics": [
+  {
+   "key": "english_speaking_countries",
+   "page": 259,
+   "lang": "en",
+   "title": "English-speaking countries",
+   "term": "English-speaking country",
+   "definition": "A country where English is one of the official languages.",
+   "brief": "The lesson names the UK, the USA, Australia, Canada and India as large English-speaking countries.",
+   "detail": "English is an official language in countries such as Canada and India, which also have French or Hindi as an official language. Check whether a question asks for the country, its language or its symbol; these are different kinds of information.",
+   "hint": "Is the question asking where a country is, what language people speak or what represents it?",
+   "hint2": "Find the matching kind of fact in the lesson.",
+   "guide": "Identify whether the prompt asks for location, language, flag or symbol. Use the corresponding map, text or matching list, then check that your answer fits the question."
+  },
+  {
+   "key": "british_american_english",
+   "page": 260,
+   "lang": "en",
+   "title": "British and American English words",
+   "term": "English variety",
+   "definition": "A form of English used in a particular region, with some words that differ from other varieties.",
+   "brief": "Some British English words have different American English equivalents.",
+   "detail": "British English “flat” matches American English “apartment”; “autumn” matches “fall”. Use the pairs shown in the lesson. A common mistake is matching two words that are related but do not mean the same thing; check the meaning of both.",
+   "hint": "Which word means the same thing in the other variety of English?",
+   "hint2": "Compare each British English word with the American English list.",
+   "guide": "Read the British word and each possible American equivalent. Choose the pair with the same meaning, then check it against the lesson’s matching list."
+  },
+  {
+   "key": "nationality_adjectives",
+   "page": 262,
+   "lang": "en",
+   "title": "Adjectives made from place names",
+   "term": "Nationality adjective",
+   "definition": "An adjective formed from a country or region name and used to describe a related person, thing or idea.",
+   "brief": "The lesson shows America → American and Canada → Canadian.",
+   "detail": "We can say “American cars” and “Canadian ice hockey”. Other examples in the lesson include Australian animals and Indian films. Endings vary, so learn the form shown for each place rather than adding the same ending to every name.",
+   "hint": "Which place name is the adjective based on?",
+   "hint2": "Check the adjective form shown for that place.",
+   "guide": "Find the country or region name. Look at the example ending, form its adjective and use it before the noun it describes."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "258.4-258.5"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Prepare pictures, souvenirs or music to make your island presentation more exciting.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner selects supporting material for the project presentation.",
+     "review": "Preparation task; assess whether the material supports the unusual-island project."
+    }
+   ],
+   "id": "B04p258l004s1",
+   "part_estimate": 2,
+   "pdf": 258
+  },
+  {
+   "ref": [
+    "258.6-258.6"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Speak about your unusual island.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner presents the island project and its main features.",
+     "review": "Open presentation; assess clear organisation and relevant details."
+    }
+   ],
+   "id": "B04p258l006s1",
+   "part_estimate": 2,
+   "pdf": 258
+  },
+  {
+   "ref": [
+    "258.7-258.8"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Listen to your classmates and choose an island you would like to visit.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner chooses an island based on classmates’ presentations.",
+     "review": "Requires classmates’ presentations; accept any choice based on what the learner heard."
+    },
+    {
+     "label": "2",
+     "q": "Explain why you want to visit that island.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a relevant reason for the choice.",
+     "review": "Open personal response; accept different supported reasons."
+    }
+   ],
+   "id": "B04p258l007s1",
+   "part_estimate": 2,
+   "pdf": 258
+  },
+  {
+   "ref": [
+    "259.3-259.9"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "english_speaking_countries",
+   "assets": [
+    {
+     "type": "map",
+     "page": 259,
+     "label": "map of English-speaking countries",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read about English-speaking countries, find them on the map and say where they are.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task requires locating countries on the map; the text lists several country names.",
+     "review": "The map is not included in TURN. Check the printed map before verifying locations."
+    }
+   ],
+   "id": "B04p259l003s1",
+   "part_estimate": 2,
+   "pdf": 259
+  },
+  {
+   "ref": [
+    "260.2-260.4"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "english_speaking_countries",
+   "assets": [
+    {
+     "type": "map",
+     "page": 259,
+     "label": "map showing oceans and countries",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say which countries border the oceans shown in the map.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The oceans and countries to match are shown on a map that is not included in TURN.",
+     "review": "Check the printed map before listing which countries border each ocean."
+    }
+   ],
+   "id": "B04p260l002s1",
+   "part_estimate": 2,
+   "pdf": 260
+  },
+  {
+   "ref": [
+    "260.5-260.7",
+    "260.8-260.19"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "english_speaking_countries",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 260,
+     "label": "country flags for exercise 1c",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the flags and say which country each one is from.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The country and nationality words are printed, but the flag images are not.",
+     "review": "The flag pictures are missing from TURN; inspect them before matching countries."
+    }
+   ],
+   "id": "B04p260l005s1",
+   "part_estimate": 2,
+   "pdf": 260
+  },
+  {
+   "ref": [
+    "260.20-260.28",
+    "261.7-261.48"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "260.10-260.19"
+   ],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "british_american_english",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Choose the letter of the American English equivalent of “autumn”.",
+     "kind": "short",
+     "options": [],
+     "a": "E",
+     "accept": [],
+     "why": "“Autumn” corresponds to “fall” in the matching list.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Choose the letter of the American English equivalent of “biscuits”.",
+     "kind": "short",
+     "options": [],
+     "a": "C",
+     "accept": [],
+     "why": "“Biscuits” corresponds to “cookies” in the matching list.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Choose the letter of the American English equivalent of “chips”.",
+     "kind": "short",
+     "options": [],
+     "a": "F",
+     "accept": [],
+     "why": "“Chips” corresponds to “fries, French fries” in the matching list.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Choose the letter of the American English equivalent of “crisps”.",
+     "kind": "short",
+     "options": [],
+     "a": "G",
+     "accept": [],
+     "why": "“Crisps” corresponds to “potato chips” in the matching list.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Choose the letter of the American English equivalent of “flat”.",
+     "kind": "short",
+     "options": [],
+     "a": "A",
+     "accept": [],
+     "why": "“Flat” corresponds to “apartment” in the matching list.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Choose the letter of the American English equivalent of “lift”.",
+     "kind": "short",
+     "options": [],
+     "a": "D",
+     "accept": [],
+     "why": "“Lift” corresponds to “elevator” in the matching list.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Choose the letter of the American English equivalent of “shop”.",
+     "kind": "short",
+     "options": [],
+     "a": "J",
+     "accept": [],
+     "why": "“Shop” corresponds to “store” in the matching list.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Choose the letter of the American English equivalent of “sweet”.",
+     "kind": "short",
+     "options": [],
+     "a": "B",
+     "accept": [],
+     "why": "“Sweet” corresponds to “candy” in the matching list.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Choose the letter of the American English equivalent of “the cinema”.",
+     "kind": "short",
+     "options": [],
+     "a": "I",
+     "accept": [],
+     "why": "“The cinema” corresponds to “the movies” in the matching list.",
+     "review": ""
+    },
+    {
+     "label": "10",
+     "q": "Choose the letter of the American English equivalent of “bathroom”.",
+     "kind": "short",
+     "options": [],
+     "a": "H",
+     "accept": [],
+     "why": "“Bathroom” corresponds to “restroom” in the matching list.",
+     "review": ""
+    }
+   ],
+   "id": "B04p260l020s1",
+   "part_estimate": 2,
+   "pdf": 260
+  },
+  {
+   "ref": [
+    "261.2-261.3"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "british_american_english",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 261,
+     "label": "British and American English word pairs",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and check your matches in exercise 2a.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The instruction requires checking the word matches against an audio recording.",
+     "review": "The recording is unavailable; do not infer audio feedback."
+    }
+   ],
+   "id": "B04p261l002s1",
+   "part_estimate": 2,
+   "pdf": 261
+  },
+  {
+   "ref": [
+    "261.4-261.6",
+    "261.49-261.55"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "260.10-260.14"
+   ],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "english_speaking_countries",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Which country is represented by a beaver?",
+     "kind": "short",
+     "options": [],
+     "a": "Canada.",
+     "accept": [
+      "Canada"
+     ],
+     "why": "The beaver is matched with Canada.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Which country is represented by a bald eagle?",
+     "kind": "short",
+     "options": [],
+     "a": "The USA.",
+     "accept": [
+      "USA.",
+      "The United States."
+     ],
+     "why": "The bald eagle is matched with the USA.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Which country is represented by a lion?",
+     "kind": "short",
+     "options": [],
+     "a": "The UK.",
+     "accept": [
+      "UK.",
+      "The United Kingdom."
+     ],
+     "why": "The lion is matched with the UK.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Which country is represented by a kangaroo?",
+     "kind": "short",
+     "options": [],
+     "a": "Australia.",
+     "accept": [
+      "Australia"
+     ],
+     "why": "The kangaroo is matched with Australia.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Which country is represented by a tiger?",
+     "kind": "short",
+     "options": [],
+     "a": "India.",
+     "accept": [
+      "India"
+     ],
+     "why": "The tiger is matched with India.",
+     "review": ""
+    }
+   ],
+   "id": "B04p261l004s1",
+   "part_estimate": 2,
+   "pdf": 261
+  },
+  {
+   "ref": [
+    "262.2-262.3"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "english_speaking_countries",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 262,
+     "label": "radio programme about animal symbols",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the radio programme and check your guesses about the animals and countries.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise requires checking the matches against a radio programme.",
+     "review": "The radio recording is unavailable; verify the animal-country matches against it if needed."
+    }
+   ],
+   "id": "B04p262l002s1",
+   "part_estimate": 2,
+   "pdf": 262
+  },
+  {
+   "ref": [
+    "262.4-262.5",
+    "262.21-262.30"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "nationality_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Study the “Word secrets” examples showing how country or region names form adjectives.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The section introduces word endings with examples but has no separate response prompt in the extracted text.",
+     "review": "The adjective formation rule is captured in the topic; check whether the printed page adds a learner task."
+    }
+   ],
+   "id": "B04p262l004s1",
+   "part_estimate": 2,
+   "pdf": 262
+  },
+  {
+   "ref": [
+    "262.6-262.8"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "262.21-262.30"
+   ],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "nationality_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Ask your classmate what you both like, using the model and the phrase list.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner asks and answers about shared likes using the model question pattern.",
+     "review": "Open pair conversation; accept different preferences and assess question-and-answer formation."
+    }
+   ],
+   "id": "B04p262l006s1",
+   "part_estimate": 2,
+   "pdf": 262
+  },
+  {
+   "ref": [
+    "262.9-262.16"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "english_speaking_countries",
+   "assets": [
+    {
+     "type": "map",
+     "page": 259,
+     "label": "map showing Canada and bordering oceans",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 260,
+     "label": "Canadian flag",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete: “Canada is an English-speaking country in …”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The expected location is shown on the country map.",
+     "review": "The map is unavailable in TURN; check it before naming the continent."
+    },
+    {
+     "label": "2",
+     "q": "Complete: “It borders the … Ocean.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The sentence has three ocean blanks and depends on the map.",
+     "review": "The map is unavailable in TURN; verify each bordering ocean."
+    },
+    {
+     "label": "3",
+     "q": "Complete the remaining two ocean names in the sentence.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The sentence has three ocean blanks and depends on the map.",
+     "review": "The map is unavailable in TURN; verify each bordering ocean."
+    },
+    {
+     "label": "4",
+     "q": "Complete the final ocean name in the sentence.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The sentence has three ocean blanks and depends on the map.",
+     "review": "The map is unavailable in TURN; verify each bordering ocean."
+    },
+    {
+     "label": "5",
+     "q": "Complete: “The Canadian flag is … and white with a maple leaf on it.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The flag colours depend on seeing the flag.",
+     "review": "The Canadian flag image is not included; verify its colours from the printed page."
+    }
+   ],
+   "id": "B04p262l009s1",
+   "part_estimate": 2,
+   "pdf": 262
+  },
+  {
+   "ref": [
+    "262.9-262.16"
+   ],
+   "slot": 2,
+   "number": "5a",
+   "shared": [
+    "260.25-260.28"
+   ],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "english_speaking_countries",
+   "assets": [],
+   "parts": [
+    {
+     "label": "6",
+     "q": "Complete: “The official languages are … and French.”",
+     "kind": "short",
+     "options": [],
+     "a": "English.",
+     "accept": [
+      "English"
+     ],
+     "why": "The lesson states that Canada’s official languages are English and French.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete: “People speak a mixture of British and … English.”",
+     "kind": "short",
+     "options": [],
+     "a": "American.",
+     "accept": [
+      "American English."
+     ],
+     "why": "The lesson says Canadian English is a mixture of American and British English.",
+     "review": ""
+    }
+   ],
+   "id": "B04p262l009s2",
+   "part_estimate": 2,
+   "pdf": 262
+  },
+  {
+   "ref": [
+    "262.9-262.16"
+   ],
+   "slot": 3,
+   "number": "5a",
+   "shared": [
+    "261.49-261.55"
+   ],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "english_speaking_countries",
+   "assets": [],
+   "parts": [
+    {
+     "label": "8",
+     "q": "Complete: “The symbol of Canada is the …”",
+     "kind": "short",
+     "options": [],
+     "a": "beaver.",
+     "accept": [
+      "beaver"
+     ],
+     "why": "The lesson’s animal-symbol matching pairs the beaver with Canada.",
+     "review": ""
+    }
+   ],
+   "id": "B04p262l009s3",
+   "part_estimate": 2,
+   "pdf": 262
+  },
+  {
+   "ref": [
+    "262.17-262.18"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [
+    "259.6-259.9",
+    "260.20-260.28",
+    "261.49-261.55"
+   ],
+   "section": "Lesson 1. English-speaking countries",
+   "topic": "english_speaking_countries",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write a story about another English-speaking country.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story should describe a different English-speaking country using relevant facts and vocabulary from the lesson.",
+     "review": "Open writing; accept different countries and well-organised, relevant descriptions."
+    }
+   ],
+   "id": "B04p262l017s1",
+   "part_estimate": 2,
+   "pdf": 262
+  }
+ ]
+}
