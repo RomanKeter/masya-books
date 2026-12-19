@@ -1,0 +1,451 @@
+{
+ "batch": "B04-279-282",
+ "pages": {
+  "279": [
+   "tasks",
+   125,
+   "text",
+   "4 — указать страны по дневнику; пункт 1 о дельфинах не называет страну прямо; 5a–5b — вопросы и интервью; 1a — длительность путешествия Jason Lewis."
+  ],
+  "280": [
+   "tasks",
+   126,
+   "text",
+   "1b — нарисовать маршрут по статье; 1c — описать его устно."
+  ],
+  "281": [
+   "tasks",
+   127,
+   "text",
+   "1d — обсудить опасности поездки Jason Lewis; 2–3 — проект дневника и изображения; 1a — сцена о последней жемчужине продолжается на странице 282."
+  ],
+  "282": [
+   "carry",
+   128,
+   "text",
+   "Продолжение диалога Lesson 9, exercise 1a со страницы 281; отдельного номера задания на странице нет."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "279.2-279.8"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 7. A traveller’s diary",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Say in which country Jane saw dolphins.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The diary says Jane saw dolphins near the ship while travelling to Australia, but does not state a country for the encounter.",
+     "review": "The location is not explicitly named; check the intended answer in the printed lesson before scoring."
+    },
+    {
+     "label": "2",
+     "q": "Say in which country there are many lakes, meadows and hills.",
+     "kind": "short",
+     "options": [],
+     "a": "Britain.",
+     "accept": [
+      "The UK.",
+      "In Britain."
+     ],
+     "why": "The diary places these lakes, meadows and hills in the north of Britain.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Say in which country there was a festival.",
+     "kind": "short",
+     "options": [],
+     "a": "Canada.",
+     "accept": [
+      "In Canada."
+     ],
+     "why": "Jane writes about a festival in the park while in Canada.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Say in which country Jane made friends with two girls.",
+     "kind": "short",
+     "options": [],
+     "a": "Canada.",
+     "accept": [
+      "In Canada."
+     ],
+     "why": "The diary says she made friends with two Canadian girls.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Say in which country Jane had a stomach ache.",
+     "kind": "short",
+     "options": [],
+     "a": "India.",
+     "accept": [
+      "In India."
+     ],
+     "why": "The diary describes her stomach ache during her stay in India.",
+     "review": ""
+    }
+   ],
+   "id": "B04p279l002s1",
+   "part_estimate": 2,
+   "pdf": 279
+  },
+  {
+   "ref": [
+    "279.9-279.11"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [],
+   "section": "Lesson 7. A traveller’s diary",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write questions to Jane about her trip, following the model.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes appropriate interview questions about Jane’s trip.",
+     "review": "Open question-writing task; accept relevant, grammatically correct questions about the diary."
+    }
+   ],
+   "id": "B04p279l009s1",
+   "part_estimate": 2,
+   "pdf": 279
+  },
+  {
+   "ref": [
+    "279.12-279.14"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [],
+   "section": "Lesson 7. A traveller’s diary",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Prepare to role-play a TV interview with Jane using the reporter’s phrases. Decide whose interview is most interesting.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner prepares relevant questions and conducts an interview about Jane’s trip.",
+     "review": "Open role-play; assess relevant questions, answers and participation."
+    }
+   ],
+   "id": "B04p279l012s1",
+   "part_estimate": 2,
+   "pdf": 279
+  },
+  {
+   "ref": [
+    "279.17-279.22"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 8. Project “A traveller’s diary of around-the-world journey”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read the article about Jason Lewis. How long did he travel around the world?",
+     "kind": "short",
+     "options": [],
+     "a": "13 years.",
+     "accept": [
+      "Thirteen years."
+     ],
+     "why": "The article says he returned to London 13 years after starting his journey.",
+     "review": ""
+    }
+   ],
+   "id": "B04p279l017s1",
+   "part_estimate": 2,
+   "pdf": 279
+  },
+  {
+   "ref": [
+    "280.19-280.19"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "280.2-280.18"
+   ],
+   "section": "Lesson 8. Project “A traveller’s diary of around-the-world journey”",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 280,
+     "label": "world map or route drawing area",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the article again and draw Jason Lewis’s route.",
+     "kind": "drawing",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The route should follow the countries and crossings described in the article.",
+     "review": "The route map or drawing area is not represented in TURN; check the printed page and verify the route against the article."
+    }
+   ],
+   "id": "B04p280l019s1",
+   "part_estimate": 2,
+   "pdf": 280
+  },
+  {
+   "ref": [
+    "280.20-280.22"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "280.2-280.18"
+   ],
+   "section": "Lesson 8. Project “A traveller’s diary of around-the-world journey”",
+   "topic": "directions",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Describe Jason Lewis’s route, following the model.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The description should recount the route through Europe, Central America, the USA, Australia, Asia, Africa and back to Europe.",
+     "review": "Open oral description; accept a coherent route using the article’s details."
+    }
+   ],
+   "id": "B04p280l020s1",
+   "part_estimate": 2,
+   "pdf": 280
+  },
+  {
+   "ref": [
+    "281.2-281.5"
+   ],
+   "slot": 1,
+   "number": "1d",
+   "shared": [
+    "280.2-280.18"
+   ],
+   "section": "Lesson 8. Project “A traveller’s diary of around-the-world journey”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Was Jason’s journey dangerous?",
+     "kind": "short",
+     "options": [],
+     "a": "Yes.",
+     "accept": [],
+     "why": "The article describes an accident, a long hospital stay, a shark attack on the boat propeller and malaria.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "What happened to Jason during his journey?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The article says he broke both legs in an accident, spent nine months in hospital, faced a shark attack on the boat’s propeller and got malaria.",
+     "review": "Open reading response; accept relevant incidents from the article."
+    },
+    {
+     "label": "3",
+     "q": "Would you like to travel like Jason Lewis? Explain your answer.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a personal opinion and a relevant reason.",
+     "review": "Personal response; accept either opinion with a reason."
+    }
+   ],
+   "id": "B04p281l002s1",
+   "part_estimate": 2,
+   "pdf": 281
+  },
+  {
+   "ref": [
+    "281.6-281.17"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 8. Project “A traveller’s diary of around-the-world journey”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "When did you travel?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project should answer this planning question as part of an imagined around-the-world diary.",
+     "review": "Creative project; accept different coherent journeys and assess whether each prompt is addressed."
+    },
+    {
+     "label": "2",
+     "q": "Who did you travel with?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project should answer this planning question as part of an imagined around-the-world diary.",
+     "review": "Creative project; accept different coherent journeys and assess whether each prompt is addressed."
+    },
+    {
+     "label": "3",
+     "q": "What did you see?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project should answer this planning question as part of an imagined around-the-world diary.",
+     "review": "Creative project; accept different coherent journeys and assess whether each prompt is addressed."
+    },
+    {
+     "label": "4",
+     "q": "What food did you eat?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project should answer this planning question as part of an imagined around-the-world diary.",
+     "review": "Creative project; accept different coherent journeys and assess whether each prompt is addressed."
+    },
+    {
+     "label": "5",
+     "q": "What continents did you visit?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project should answer this planning question as part of an imagined around-the-world diary.",
+     "review": "Creative project; accept different coherent journeys and assess whether each prompt is addressed."
+    },
+    {
+     "label": "6",
+     "q": "What oceans did you cross?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project should answer this planning question as part of an imagined around-the-world diary.",
+     "review": "Creative project; accept different coherent journeys and assess whether each prompt is addressed."
+    },
+    {
+     "label": "7",
+     "q": "How did you travel?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project should answer this planning question as part of an imagined around-the-world diary.",
+     "review": "Creative project; accept different coherent journeys and assess whether each prompt is addressed."
+    },
+    {
+     "label": "8",
+     "q": "What happened to you during your journey?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project should answer this planning question as part of an imagined around-the-world diary.",
+     "review": "Creative project; accept different coherent journeys and assess whether each prompt is addressed."
+    }
+   ],
+   "id": "B04p281l006s1",
+   "part_estimate": 2,
+   "pdf": 281
+  },
+  {
+   "ref": [
+    "281.18-281.19"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 8. Project “A traveller’s diary of around-the-world journey”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Draw pictures or choose photographs for your project.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The pictures or photographs should support the around-the-world diary presentation.",
+     "review": "Project preparation; assess whether the selected or drawn visuals relate to the journey."
+    }
+   ],
+   "id": "B04p281l018s1",
+   "part_estimate": 2,
+   "pdf": 281
+  },
+  {
+   "ref": [
+    "281.20-281.25"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "282.2-282.25"
+   ],
+   "section": "Lesson 9. The last pearl",
+   "topic": "future_simple",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the scene and answer: What happened to the Tree Monsters?",
+     "kind": "short",
+     "options": [],
+     "a": "The King caught them and said he would send them to Antarctica, but they promised to be good and work in his garden.",
+     "accept": [
+      "They were caught and agreed to work in the King’s garden.",
+      "They promised to be good and work in the King’s garden."
+     ],
+     "why": "The printed dialogue shows the King plans to send them away, then accepts their offer to work in his garden.",
+     "review": ""
+    }
+   ],
+   "id": "B04p281l020s1",
+   "part_estimate": 2,
+   "pdf": 281
+  }
+ ]
+}
