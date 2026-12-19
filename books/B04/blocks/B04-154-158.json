@@ -1,0 +1,173 @@
+{
+ "batch": "B04-154-158",
+ "pages": {
+  "154": [
+   "review",
+   null,
+   "text",
+   "Продолжение таблицы неправильных глаголов. В извлечённом тексте есть разрывы слов и неясные символы в переводах; нужна сверка с изображением."
+  ],
+  "155": [
+   "other",
+   1,
+   "text",
+   "Страница с обозначением правообладателя; упражнений нет."
+  ],
+  "156": [
+   "other",
+   2,
+   "text",
+   "Условные обозначения и выходные сведения; упражнений нет."
+  ],
+  "157": [
+   "other",
+   3,
+   "text",
+   "Оглавление второй части; упражнений нет."
+  ],
+  "158": [
+   "tasks",
+   4,
+   "text",
+   "1a–1b — вопросы по аудиозаписи о телефонном разговоре; записи нет. 2 — picture dictionary с изображениями продуктов, которых нет в текстовом извлечении."
+  ]
+ },
+ "topics": [
+  {
+   "key": "breakfast_food",
+   "page": 158,
+   "lang": "en",
+   "title": "Food words for breakfast",
+   "term": "breakfast",
+   "definition": "Breakfast is the meal people have in the morning.",
+   "brief": "You might have breakfast before school. The picture dictionary introduces English words for food and drinks, such as cereal and honey. Match each word to the item it names.",
+   "detail": "The page lists honey, toast, a roll, bacon and eggs, sugar, a biscuit, cereal, pasta, butter, crisps, rice, vegetables and fruit. Use the picture dictionary to connect each written word with its picture. Some foods may be eaten at different meals, so use the word and picture together rather than guessing from the time of day.",
+   "hint": "Look at one word at a time. What does its picture show?",
+   "hint2": "Say the word, then point to the picture that matches it.",
+   "guide": "Choose a word such as toast. Find the matching picture and say the word aloud. Cover the word and try to remember it from the picture, then uncover it to check. Repeat with another item."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "158.4-158.5"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 1. What’s for breakfast?",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 158,
+     "label": "Mikita's phone call",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and answer: Why is Mikita phoning?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The question depends on the phone-call recording.",
+     "review": "The recording is not included in the available materials. Check the answer against the actual recording; do not infer it from unrelated dialogue."
+    }
+   ],
+   "id": "B04p158l004s1",
+   "part_estimate": 2,
+   "pdf": 158
+  },
+  {
+   "ref": [
+    "158.6-158.10"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 1. What’s for breakfast?",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 158,
+     "label": "Mikita's phone call",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Listen again and answer: When is Mikita coming to Britain?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the phone-call recording.",
+     "review": "The recording is not included in the available materials. Check the answer against the actual recording."
+    },
+    {
+     "label": "2",
+     "q": "Listen again and answer: Who is Mikita going on holiday with?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the phone-call recording.",
+     "review": "The recording is not included in the available materials. Check the answer against the actual recording."
+    },
+    {
+     "label": "3",
+     "q": "Listen again and answer: Where is Mikita going to stay?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the phone-call recording.",
+     "review": "The recording is not included in the available materials. Check the answer against the actual recording."
+    }
+   ],
+   "id": "B04p158l006s1",
+   "part_estimate": 2,
+   "pdf": 158
+  },
+  {
+   "ref": [
+    "158.11-158.12"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "158.13-158.29"
+   ],
+   "section": "Lesson 1. What’s for breakfast?",
+   "topic": "breakfast_food",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 158,
+     "label": "Pictures in the breakfast picture dictionary",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Picture dictionary: learn the food and drink words shown on the page.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This section introduces vocabulary; the extracted text lists words but does not include their pictures.",
+     "review": "Check the page image to match the listed words to the pictures. The illustrations are not available in the text extract."
+    }
+   ],
+   "id": "B04p158l011s1",
+   "part_estimate": 2,
+   "pdf": 158
+  }
+ ]
+}
