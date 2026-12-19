@@ -1,0 +1,667 @@
+{
+ "batch": "B04-224-227",
+ "pages": {
+  "224": [
+   "tasks",
+   70,
+   "text",
+   "1b — вопросы по буклету Cotswold Farm Park; 2 — игра на память; 3a–3b — выбор активности и текст; 1a — прослушивание без доступной записи."
+  ],
+  "225": [
+   "tasks",
+   71,
+   "text",
+   "1b — восемь пропусков в аудио-маршруте; 1c — три маршрута по отсутствующей карте фермы."
+  ],
+  "226": [
+   "tasks",
+   72,
+   "text",
+   "2a–2e — рассказ о Rotty и Moldy; аудио недоступно для 2b и 2d; метка напечатана как «2с» и размечена как 2c (вероятно, кириллическая с)."
+  ],
+  "227": [
+   "tasks",
+   73,
+   "text",
+   "1a — вопрос о поиске пятой жемчужины; сцена напечатана на странице, ответ подтверждён текстом диалога."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "224.2-224.9"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Can you visit the farm on Saturday, 8th March?",
+     "kind": "short",
+     "options": [],
+     "a": "Yes.",
+     "accept": [],
+     "why": "March is within the stated opening season, and the brochure lists weekend opening hours.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "How much are tickets for two children and their mum and dad? Enter the total in pounds (£).",
+     "kind": "number",
+     "options": [],
+     "a": "14",
+     "accept": [],
+     "why": "Two children cost £6 and two adults cost £8, for a total of £14.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Can you celebrate Christmas on the farm?",
+     "kind": "short",
+     "options": [],
+     "a": "No.",
+     "accept": [],
+     "why": "The brochure says the farm is open from February to November.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Where can you touch small animals?",
+     "kind": "short",
+     "options": [],
+     "a": "The Touch Barn.",
+     "accept": [],
+     "why": "The brochure lists touching small animals as an activity and names the Touch Barn.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Can you phone the farm?",
+     "kind": "short",
+     "options": [],
+     "a": "Yes.",
+     "accept": [],
+     "why": "The brochure provides a telephone contact; its number is not repeated here.",
+     "review": ""
+    }
+   ],
+   "id": "B04p224l002s1",
+   "part_estimate": 2,
+   "pdf": 224
+  },
+  {
+   "ref": [
+    "224.10-224.19"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "A1",
+     "q": "Complete: “You can see … on the farm.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Use one or more animals listed in the brochure.",
+     "review": "Several brochure animals are valid answers; assess whether the completed sentence names an animal shown or listed."
+    },
+    {
+     "label": "A2",
+     "q": "Complete: “You can go to … on the farm.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Use a destination listed in the brochure.",
+     "review": "Several brochure destinations are valid; accept any listed place with a grammatical sentence."
+    },
+    {
+     "label": "A3",
+     "q": "Complete: “Children can play in …”",
+     "kind": "short",
+     "options": [],
+     "a": "the Playground",
+     "accept": [
+      "Playground.",
+      "the Playground."
+     ],
+     "why": "The brochure lists a Playground as a place to visit.",
+     "review": ""
+    },
+    {
+     "label": "A4",
+     "q": "Complete: “You can buy gifts at …”",
+     "kind": "short",
+     "options": [],
+     "a": "the Gift Shop",
+     "accept": [
+      "Gift Shop.",
+      "the Gift Shop."
+     ],
+     "why": "The brochure lists a Gift Shop.",
+     "review": ""
+    },
+    {
+     "label": "A5",
+     "q": "Complete: “You can drive a tractor at …”",
+     "kind": "short",
+     "options": [],
+     "a": "the Tractor School",
+     "accept": [
+      "Tractor School.",
+      "the Tractor School."
+     ],
+     "why": "The brochure lists driving a tractor and the Tractor School.",
+     "review": ""
+    },
+    {
+     "label": "A6",
+     "q": "Complete: “You can collect eggs in …”",
+     "kind": "short",
+     "options": [],
+     "a": "the Hen House",
+     "accept": [
+      "Hen House.",
+      "the Hen House."
+     ],
+     "why": "The brochure lists collecting eggs and the Hen House.",
+     "review": ""
+    },
+    {
+     "label": "A7.1",
+     "q": "Complete: “You can … lambs.”",
+     "kind": "short",
+     "options": [],
+     "a": "bottle-feed",
+     "accept": [],
+     "why": "The brochure says visitors can bottle-feed lambs.",
+     "review": ""
+    },
+    {
+     "label": "A7.2",
+     "q": "Complete: “You can … small animals.”",
+     "kind": "short",
+     "options": [],
+     "a": "touch",
+     "accept": [],
+     "why": "The brochure says visitors can touch small animals.",
+     "review": ""
+    },
+    {
+     "label": "B1",
+     "q": "Answer your partner: What can you see on the farm?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Name one or more animals from the brochure.",
+     "review": "Open pair response; accept any relevant farm animals from the brochure."
+    },
+    {
+     "label": "B2",
+     "q": "Answer your partner: What can you do on the farm?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Name one or more activities from the brochure.",
+     "review": "Open pair response; accept any relevant activities from the brochure."
+    }
+   ],
+   "id": "B04p224l010s1",
+   "part_estimate": 2,
+   "pdf": 224
+  },
+  {
+   "ref": [
+    "224.20-224.22"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say what you would like to do at Cotswold Farm.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner names an activity they would like to do at the farm.",
+     "review": "Personal choice; accept an activity offered in the brochure or another suitable farm activity."
+    }
+   ],
+   "id": "B04p224l020s1",
+   "part_estimate": 2,
+   "pdf": 224
+  },
+  {
+   "ref": [
+    "224.23-224.24"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write 6–8 sentences answering what you would like to do at Cotswold Farm.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response should contain 6–8 relevant sentences about activities the learner would like to do there.",
+     "review": "Open writing; assess the requested length, relevance and clear reasons or details."
+    }
+   ],
+   "id": "B04p224l023s1",
+   "part_estimate": 2,
+   "pdf": 224
+  },
+  {
+   "ref": [
+    "224.26-224.29"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 224,
+     "label": "woman describing the Tree Monsters’ destination",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the woman. Where did the Tree Monsters want to get?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The destination is stated in an audio recording that is not present in the extracted text.",
+     "review": "No recording or confirmed transcript is available for this listening question; do not infer the destination."
+    }
+   ],
+   "id": "B04p224l026s1",
+   "part_estimate": 2,
+   "pdf": 224
+  },
+  {
+   "ref": [
+    "225.2-225.9"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 225,
+     "label": "farm directions recording",
+     "needed": true
+    },
+    {
+     "type": "map",
+     "page": 225,
+     "label": "Cotswold Farm Park map",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Listen again and complete blank 1 in the directions to the farm locations.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each direction blank depends on the route description in the audio and the farm layout.",
+     "review": "The audio and map are unavailable; do not reconstruct the missing direction word."
+    },
+    {
+     "label": "2",
+     "q": "Listen again and complete blank 2 in the directions to the farm locations.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each direction blank depends on the route description in the audio and the farm layout.",
+     "review": "The audio and map are unavailable; do not reconstruct the missing direction word."
+    },
+    {
+     "label": "3",
+     "q": "Listen again and complete blank 3 in the directions to the farm locations.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each direction blank depends on the route description in the audio and the farm layout.",
+     "review": "The audio and map are unavailable; do not reconstruct the missing direction word."
+    },
+    {
+     "label": "4",
+     "q": "Listen again and complete blank 4 in the directions to the farm locations.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each direction blank depends on the route description in the audio and the farm layout.",
+     "review": "The audio and map are unavailable; do not reconstruct the missing direction word."
+    },
+    {
+     "label": "5",
+     "q": "Listen again and complete blank 5 in the directions to the farm locations.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each direction blank depends on the route description in the audio and the farm layout.",
+     "review": "The audio and map are unavailable; do not reconstruct the missing direction word."
+    },
+    {
+     "label": "6",
+     "q": "Listen again and complete blank 6 in the directions to the farm locations.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each direction blank depends on the route description in the audio and the farm layout.",
+     "review": "The audio and map are unavailable; do not reconstruct the missing direction word."
+    },
+    {
+     "label": "7",
+     "q": "Listen again and complete blank 7 in the directions to the farm locations.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each direction blank depends on the route description in the audio and the farm layout.",
+     "review": "The audio and map are unavailable; do not reconstruct the missing direction word."
+    },
+    {
+     "label": "8",
+     "q": "Listen again and complete blank 8 in the directions to the farm locations.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each direction blank depends on the route description in the audio and the farm layout.",
+     "review": "The audio and map are unavailable; do not reconstruct the missing direction word."
+    }
+   ],
+   "id": "B04p225l002s1",
+   "part_estimate": 2,
+   "pdf": 225
+  },
+  {
+   "ref": [
+    "225.10-225.14"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 225,
+     "label": "Cotswold Farm Park route map",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Give directions from the Hen House to the Gift Shop.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Directions should form a usable route between the two named places.",
+     "review": "The route map is missing; check it before assessing route steps."
+    },
+    {
+     "label": "2",
+     "q": "Give directions from the cows to the Tractor School.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Directions should form a usable route between the two named places.",
+     "review": "The route map is missing; check it before assessing route steps."
+    },
+    {
+     "label": "3",
+     "q": "Give directions from the Tractor School to the horses.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Directions should form a usable route between the two named places.",
+     "review": "The route map is missing; check it before assessing route steps."
+    }
+   ],
+   "id": "B04p225l010s1",
+   "part_estimate": 2,
+   "pdf": 225
+  },
+  {
+   "ref": [
+    "226.2-226.4"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "226.16-226.24"
+   ],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make up a story about what happened to Rotty and Moldy on the farm.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner creates a coherent story about the characters and events at the farm.",
+     "review": "Creative story; accept different plausible events and assess understandable sequence and past-tense narration."
+    }
+   ],
+   "id": "B04p226l002s1",
+   "part_estimate": 2,
+   "pdf": 226
+  },
+  {
+   "ref": [
+    "226.5-226.7"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 226,
+     "label": "story about Rotty and Moldy on the farm",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the story and compare it with yours. Whose story was closest to the recording?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response depends on an unavailable story recording and classmates’ stories.",
+     "review": "The audio and class responses are unavailable; do not infer which story was closest."
+    }
+   ],
+   "id": "B04p226l005s1",
+   "part_estimate": 2,
+   "pdf": 226
+  },
+  {
+   "ref": [
+    "226.8-226.11"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "226.16-226.24"
+   ],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Finish the story about Rotty and Moldy on the farm using the story prompts.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner continues the story using relevant events from the farm prompts.",
+     "review": "Creative writing and storytelling; accept different coherent continuations based on the prompts."
+    },
+    {
+     "label": "2",
+     "q": "Tell your story to the class.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner presents the completed story clearly.",
+     "review": "Open oral retelling; assess clarity and a coherent sequence."
+    },
+    {
+     "label": "3",
+     "q": "After hearing the stories, say whose is most interesting and whose is funniest.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner makes a choice based on the stories heard.",
+     "review": "Requires classmates’ stories; accept any choice supported by the learner’s opinion."
+    }
+   ],
+   "id": "B04p226l008s1",
+   "part_estimate": 2,
+   "pdf": 226
+  },
+  {
+   "ref": [
+    "226.12-226.13"
+   ],
+   "slot": 1,
+   "number": "2d",
+   "shared": [],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 226,
+     "label": "ending of the Rotty and Moldy story",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the end of the story and compare it with your version.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task depends on the missing audio ending.",
+     "review": "No recording or confirmed transcript of the story ending is available."
+    }
+   ],
+   "id": "B04p226l012s1",
+   "part_estimate": 2,
+   "pdf": 226
+  },
+  {
+   "ref": [
+    "226.14-226.24"
+   ],
+   "slot": 1,
+   "number": "2e",
+   "shared": [],
+   "section": "Lesson 6. Rotty and Moldy on the farm",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write the story about Rotty and Moldy on the farm, using the supplied words and events.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story should use relevant supplied events and suitable past-tense forms, including the provided irregular verbs where appropriate.",
+     "review": "Open writing; assess a coherent sequence and suitable Past Simple use. Accept different complete story versions."
+    }
+   ],
+   "id": "B04p226l014s1",
+   "part_estimate": 2,
+   "pdf": 226
+  },
+  {
+   "ref": [
+    "227.3-227.24"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 7. The fifth pearl",
+   "topic": "farm_animals",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "The Tree Monsters wanted the fifth pearl. Listen to the scene and answer: Did they find it?",
+     "kind": "short",
+     "options": [],
+     "a": "No.",
+     "accept": [],
+     "why": "Liz says there is a pearl in the nest and that the Tree Monsters did not find it.",
+     "review": ""
+    }
+   ],
+   "id": "B04p227l003s1",
+   "part_estimate": 2,
+   "pdf": 227
+  }
+ ]
+}
