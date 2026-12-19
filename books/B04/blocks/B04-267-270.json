@@ -1,0 +1,553 @@
+{
+ "batch": "B04-267-270",
+ "pages": {
+  "267": [
+   "tasks",
+   113,
+   "text",
+   "2b–2d зависят от аудио и карты маршрутов; 3a — аргументы за/против, фрагмент 12 неполон."
+  ],
+  "268": [
+   "tasks",
+   114,
+   "text",
+   "3b — парное планирование маршрута; 1 — предпочтения детей по недоступной аудиозаписи."
+  ],
+  "269": [
+   "tasks",
+   115,
+   "text",
+   "2a — диалог-приглашение; 2b — результаты зависят от ответов одноклассников; 3a — сопоставить правила поведения с причинами."
+  ],
+  "270": [
+   "tasks",
+   116,
+   "text",
+   "Продолжение таблицы 3a; 3b — устный ответ о поведении в поездке; 4a — творческий рассказ о Rotty и Moldy."
+  ]
+ },
+ "topics": [
+  {
+   "key": "travel_arguments",
+   "page": 267,
+   "lang": "en",
+   "title": "Reasons for and against a trip",
+   "term": "Argument for or against",
+   "definition": "A reason that supports a choice or gives a reason not to choose it.",
+   "brief": "A beautiful place or interesting animals can support a trip; bad weather or a long distance may count against it.",
+   "detail": "“There are interesting animals there” is a reason for a visit. “It is far away” can be a reason against it. Some reasons depend on the traveller: hot weather may be enjoyable for one person and uncomfortable for another. Decide whose viewpoint the argument supports.",
+   "hint": "Does this reason support the trip or make someone less willing to go?",
+   "hint2": "Look for a benefit or a concern, and consider whose preference it expresses.",
+   "guide": "Read the statement. Decide whether it describes a benefit or a concern for the traveller, then place it in the matching group."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "267.2-267.4"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 3. Planning a route",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 267,
+     "label": "route story about the children",
+     "needed": true
+    },
+    {
+     "type": "map",
+     "page": 266,
+     "label": "red and blue route map",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen again and say how the children are going to travel.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the route recording.",
+     "review": "The route recording is unavailable; do not infer the children’s transport."
+    }
+   ],
+   "id": "B04p267l002s1",
+   "part_estimate": 2,
+   "pdf": 267
+  },
+  {
+   "ref": [
+    "267.5-267.6"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [],
+   "section": "Lesson 3. Planning a route",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 266,
+     "label": "route map for the monsters",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the other route and say how the monsters are going to travel.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The route and transport depend on the map layout.",
+     "review": "The other route is not visible in TURN; inspect the printed map before describing it."
+    }
+   ],
+   "id": "B04p267l005s1",
+   "part_estimate": 2,
+   "pdf": 267
+  },
+  {
+   "ref": [
+    "267.7-267.8"
+   ],
+   "slot": 1,
+   "number": "2d",
+   "shared": [],
+   "section": "Lesson 3. Planning a route",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 267,
+     "label": "route story about the children",
+     "needed": true
+    },
+    {
+     "type": "map",
+     "page": 266,
+     "label": "routes for the children and monsters",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write how the children and the monsters are going to travel.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response depends on the children’s audio route and the monsters’ map route.",
+     "review": "The audio and route map are unavailable; verify both journeys before writing them."
+    }
+   ],
+   "id": "B04p267l007s1",
+   "part_estimate": 2,
+   "pdf": 267
+  },
+  {
+   "ref": [
+    "267.9-267.23"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 3. Planning a route",
+   "topic": "travel_arguments",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Is this an argument for or against travelling to another country? “It’s a very beautiful country.”",
+     "kind": "short",
+     "options": [],
+     "a": "For",
+     "accept": [],
+     "why": "The statement gives a positive reason in favour of travel.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Is this an argument for or against travelling to another country? “I like Asian food. It’s delicious.”",
+     "kind": "short",
+     "options": [],
+     "a": "For",
+     "accept": [],
+     "why": "The statement gives a positive reason in favour of travel.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Is this an argument for or against travelling to another country? “It’s very wet there.”",
+     "kind": "short",
+     "options": [],
+     "a": "Against",
+     "accept": [],
+     "why": "The statement gives a concern or negative reason against travel.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Is this an argument for or against travelling to another country? “I can’t stand hot weather.”",
+     "kind": "short",
+     "options": [],
+     "a": "Against",
+     "accept": [],
+     "why": "The statement gives a concern or negative reason against travel.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Is this an argument for or against travelling to another country? “It’s far away.”",
+     "kind": "short",
+     "options": [],
+     "a": "Against",
+     "accept": [],
+     "why": "The statement gives a concern or negative reason against travel.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Is this an argument for or against travelling to another country? “We can see interesting animals there.”",
+     "kind": "short",
+     "options": [],
+     "a": "For",
+     "accept": [],
+     "why": "The statement gives a positive reason in favour of travel.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Is this an argument for or against travelling to another country? “There are a lot of museums or beautiful parks.”",
+     "kind": "short",
+     "options": [],
+     "a": "For",
+     "accept": [],
+     "why": "The statement gives a positive reason in favour of travel.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Is this an argument for or against travelling to another country? “The nature is fantastic!”",
+     "kind": "short",
+     "options": [],
+     "a": "For",
+     "accept": [],
+     "why": "The statement gives a positive reason in favour of travel.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Is this an argument for or against travelling to another country? “I don’t like noisy cities.”",
+     "kind": "short",
+     "options": [],
+     "a": "Against",
+     "accept": [],
+     "why": "The statement gives a concern or negative reason against travel.",
+     "review": ""
+    },
+    {
+     "label": "10",
+     "q": "Is this an argument for or against travelling to another country? “I think it’s boring there.”",
+     "kind": "short",
+     "options": [],
+     "a": "Against",
+     "accept": [],
+     "why": "The statement gives a concern or negative reason against travel.",
+     "review": ""
+    },
+    {
+     "label": "11",
+     "q": "Is this an argument for or against travelling to another country? “It’s great or exciting!”",
+     "kind": "short",
+     "options": [],
+     "a": "For",
+     "accept": [],
+     "why": "The statement gives a positive reason in favour of travel.",
+     "review": ""
+    },
+    {
+     "label": "12",
+     "q": "Classify the fragment: “There are old / … there.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The statement is incomplete and its intended argument cannot be determined.",
+     "review": "The missing word or phrase could change whether this is for or against travel; check the printed page."
+    }
+   ],
+   "id": "B04p267l009s1",
+   "part_estimate": 2,
+   "pdf": 267
+  },
+  {
+   "ref": [
+    "268.2-268.19"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 3. Planning a route",
+   "topic": "travel_arguments",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "In pairs, choose a country and plan a route. Suggest destinations, agree or disagree, and give arguments for and against.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The pair plans a trip and supports or rejects suggestions with reasons.",
+     "review": "Open pair discussion; accept different countries, routes and reasons, and assess turn-taking."
+    }
+   ],
+   "id": "B04p268l002s1",
+   "part_estimate": 2,
+   "pdf": 268
+  },
+  {
+   "ref": [
+    "268.21-268.42"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 4. Invite your friend on a trip",
+   "topic": "transport_modes",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 268,
+     "label": "children discussing ways to travel",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the children. How would they like to travel, and why? Use the numbered activity ideas as clues.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The preferences and reasons are given in a listening recording that is unavailable.",
+     "review": "No recording or confirmed transcript is available; do not infer the children’s preferences."
+    }
+   ],
+   "id": "B04p268l021s1",
+   "part_estimate": 2,
+   "pdf": 268
+  },
+  {
+   "ref": [
+    "269.2-269.17"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 4. Invite your friend on a trip",
+   "topic": "travel_arguments",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Invite a friend on a trip. Suggest a country and a way of travelling, agree or disagree, and give arguments for and against.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The dialogue should make and respond to a travel suggestion and support opinions with reasons.",
+     "review": "Open paired role-play; accept different destinations and transport choices with relevant arguments."
+    }
+   ],
+   "id": "B04p269l002s1",
+   "part_estimate": 2,
+   "pdf": 269
+  },
+  {
+   "ref": [
+    "269.18-269.19"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 4. Invite your friend on a trip",
+   "topic": "travel_arguments",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "After listening to classmates’ dialogues, name the most popular countries in your class.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on which countries classmates chose.",
+     "review": "Requires classmates’ dialogues; record the class result rather than infer it."
+    },
+    {
+     "label": "2",
+     "q": "Name the most popular ways of travelling in your class.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on transport choices classmates made.",
+     "review": "Requires classmates’ dialogues; record the class result rather than infer it."
+    },
+    {
+     "label": "3",
+     "q": "Explain why those choices were popular.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives reasons heard in classmates’ dialogues.",
+     "review": "Open response; base reasons on the class discussion."
+    }
+   ],
+   "id": "B04p269l018s1",
+   "part_estimate": 2,
+   "pdf": 269
+  },
+  {
+   "ref": [
+    "269.20-269.21",
+    "270.2-270.37"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 4. Invite your friend on a trip",
+   "topic": "must_obligation",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Match “You shouldn’t listen to loud music” with its reason. Choose the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "B",
+     "accept": [],
+     "why": "Some people on the bus may want to sleep.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Match “You mustn’t run on the bus” with its reason. Choose the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "D",
+     "accept": [],
+     "why": "Running can make someone fall down.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Match “You mustn’t throw litter out of the train window” with its reason. Choose the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "E",
+     "accept": [],
+     "why": "Littering makes the countryside dirty.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Match “You mustn’t drink water from a river or a lake” with its reason. Choose the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "A",
+     "accept": [],
+     "why": "Unsafe water can cause a stomach ache.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Match “When you travel, you should send cards to your parents” with its reason. Choose the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "C",
+     "accept": [],
+     "why": "The parents will be happy to get a card.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Match “You shouldn’t leave your bags” with its reason. Choose the letter.",
+     "kind": "short",
+     "options": [],
+     "a": "F",
+     "accept": [],
+     "why": "Someone can steal unattended bags.",
+     "review": ""
+    }
+   ],
+   "id": "B04p269l020s1",
+   "part_estimate": 2,
+   "pdf": 269
+  },
+  {
+   "ref": [
+    "270.38-270.39"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 4. Invite your friend on a trip",
+   "topic": "must_obligation",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say how you will behave during a trip.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes appropriate behaviour while travelling.",
+     "review": "Open personal response; accept suitable rules or advice using should/shouldn’t or must/mustn’t."
+    }
+   ],
+   "id": "B04p270l038s1",
+   "part_estimate": 2,
+   "pdf": 270
+  },
+  {
+   "ref": [
+    "270.40-270.45"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 4. Invite your friend on a trip",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make up a story about what happened to Rotty and Moldy, using the supplied events.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story should connect the supplied events into a plausible sequence about the Tree Monsters.",
+     "review": "Creative storytelling; accept different coherent past-tense versions using the prompt events."
+    }
+   ],
+   "id": "B04p270l040s1",
+   "part_estimate": 2,
+   "pdf": 270
+  }
+ ]
+}
