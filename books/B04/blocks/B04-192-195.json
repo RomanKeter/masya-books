@@ -1,0 +1,654 @@
+{
+ "batch": "B04-192-195",
+ "pages": {
+  "192": [
+   "tasks",
+   38,
+   "text",
+   "1a — вопросы о местах на карте; 1b — классная игра Last sentence."
+  ],
+  "193": [
+   "tasks",
+   39,
+   "text",
+   "2 — исполнение песни; 3a–3b — диалог с пропусками, картой и аудиопроверкой; 3c–3d — ролевая игра и собственный диалог."
+  ],
+  "194": [
+   "tasks",
+   40,
+   "text",
+   "4 — проект с картой из рабочей тетради; 1a — сопоставление девяти правил дорожной безопасности с отсутствующими картинками."
+  ],
+  "195": [
+   "tasks",
+   41,
+   "text",
+   "1b — личная самооценка соблюдения правил; 2 — Grammar secret о must/mustn’t, записан как тема; 3a–3b — устные инструкции Tree Monsters."
+  ]
+ },
+ "topics": [
+  {
+   "key": "must_obligation",
+   "page": 195,
+   "lang": "en",
+   "title": "Must and mustn’t for rules and instructions",
+   "term": "must",
+   "definition": "Use must + the base form of a verb to say that something is necessary; use mustn’t to say that it is not allowed.",
+   "brief": "A rule can tell you what to do: “You must stop when the traffic lights are red.” A rule can also say what not to do: “You mustn’t cross when the lights are red.”",
+   "detail": "Put must or mustn’t before the base verb: must stop, mustn’t cross. Do not add to after must. The form stays the same with different subjects: I must stop; you must stop. The lesson uses these forms for safety rules and instructions in a game.",
+   "hint": "Does the rule tell someone to do something or forbid an action?",
+   "hint2": "Put must or mustn’t before the base form of the action verb.",
+   "guide": "Choose an action such as stop. Make one rule with must and one with mustn’t. Check that the verb stays in its base form and that there is no to after must."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "192.3-192.8"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 3. How do I get to the nearest bank?",
+   "topic": "city_places",
+   "assets": [
+    {
+     "type": "map",
+     "page": 186,
+     "label": "City map for asking where places are",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the map. Ask and answer questions about what places there are and where they are.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners ask about places shown on the city map and describe their locations.",
+     "review": "The map is absent from the text extract. Check the page image before assessing place names or locations."
+    }
+   ],
+   "id": "B04p192l003s1",
+   "part_estimate": 2,
+   "pdf": 192
+  },
+  {
+   "ref": [
+    "192.9-192.9"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 3. How do I get to the nearest bank?",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the “Last sentence” game with your class.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a speaking game played with classmates.",
+     "review": "Check the class’s agreed game rules and that learners take turns contributing a relevant sentence."
+    }
+   ],
+   "id": "B04p192l009s1",
+   "part_estimate": 2,
+   "pdf": 192
+  },
+  {
+   "ref": [
+    "193.2-193.15"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 3. How do I get to the nearest bank?",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 193,
+     "label": "Song asking for directions to a bank and bus stop",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and sing the song.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner sings the printed song about asking for directions.",
+     "review": "The recording is not included. Check the tune and rhythm against the actual audio."
+    }
+   ],
+   "id": "B04p193l002s1",
+   "part_estimate": 2,
+   "pdf": 193
+  },
+  {
+   "ref": [
+    "193.16-193.23"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 3. How do I get to the nearest bank?",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 186,
+     "label": "City map for finding the destination in the conversation",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the conversation and find the place on the map. Tourist: “Excuse me! How do I get to the …?” Police officer: “Go straight ahead. Then turn left at the traffic lights. Go along High Street, over the bridge. Go past the church. The … is next to the church, just opposite the bank.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing place names and the destination depend on the city map.",
+     "review": "The map is absent from the text extract. Check the page image to identify the destination and complete both blanks."
+    }
+   ],
+   "id": "B04p193l016s1",
+   "part_estimate": 2,
+   "pdf": 193
+  },
+  {
+   "ref": [
+    "193.24-193.25"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "193.16-193.23"
+   ],
+   "section": "Lesson 3. How do I get to the nearest bank?",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 193,
+     "label": "Answer-check recording for the directions conversation",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and check your answer.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise asks learners to check the completed dialogue against the recording.",
+     "review": "The recording is not included. Check the completed dialogue against the actual audio."
+    }
+   ],
+   "id": "B04p193l024s1",
+   "part_estimate": 2,
+   "pdf": 193
+  },
+  {
+   "ref": [
+    "193.26-193.27"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [
+    "193.16-193.23"
+   ],
+   "section": "Lesson 3. How do I get to the nearest bank?",
+   "topic": "directions",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play the dialogue. Listen to your classmates and answer: Who is the best police officer?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The role-play and choice depend on the classmates’ performances.",
+     "review": "Check that learners perform the dialogue and give a relevant choice after listening to their classmates."
+    }
+   ],
+   "id": "B04p193l026s1",
+   "part_estimate": 2,
+   "pdf": 193
+  },
+  {
+   "ref": [
+    "193.28-193.30"
+   ],
+   "slot": 1,
+   "number": "3d",
+   "shared": [
+    "193.8-193.23"
+   ],
+   "section": "Lesson 3. How do I get to the nearest bank?",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 186,
+     "label": "City map for an original directions dialogue",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make up a dialogue: (a) about the city in exercise 1, or (b) about your city, town or village.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners create their own directions conversation about a chosen place.",
+     "review": "Check that the dialogue gives a clear route. If it uses the textbook city, verify the route against the missing map."
+    }
+   ],
+   "id": "B04p193l028s1",
+   "part_estimate": 2,
+   "pdf": 193
+  },
+  {
+   "ref": [
+    "194.2-194.6"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 3. How do I get to the nearest bank?",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 194,
+     "label": "Map cut from the workbook for the Hide a pearl project",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Cut out the map from your workbook.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project begins with the workbook map.",
+     "review": "Check that the learner has cut out the correct map from the workbook."
+    },
+    {
+     "label": "2",
+     "q": "Complete the map.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner adds the required information to the map before hiding the pearl.",
+     "review": "Check the completed workbook map and its added details."
+    },
+    {
+     "label": "3",
+     "q": "Hide a pearl in a building.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project requires the learner to choose a building and hide a pearl there.",
+     "review": "Check that a building is selected and the pearl is hidden there on the project map."
+    },
+    {
+     "label": "4",
+     "q": "Write instructions on how to find the pearl.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes directions that lead to the hidden pearl.",
+     "review": "Check that the instructions give a clear route to the selected building."
+    }
+   ],
+   "id": "B04p194l002s1",
+   "part_estimate": 2,
+   "pdf": 194
+  },
+  {
+   "ref": [
+    "194.8-194.17",
+    "195.2-195.11"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 4. Safety rules",
+   "topic": "must_obligation",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 194,
+     "label": "Nine road-safety pictures to match with the rules",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Match rule 1 with a picture: You must stop when the traffic lights are red.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The rule must be matched to its corresponding safety picture.",
+     "review": "The pictures are absent from the text extract. Check the page image to verify the match."
+    },
+    {
+     "label": "2",
+     "q": "Match rule 2 with a picture: You must cross the street when the traffic lights are green.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The rule must be matched to its corresponding safety picture.",
+     "review": "The pictures are absent from the text extract. Check the page image to verify the match."
+    },
+    {
+     "label": "3",
+     "q": "Match rule 3 with a picture: First look left and then right when you cross the street.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The rule must be matched to its corresponding safety picture.",
+     "review": "The pictures are absent from the text extract. Check the page image to verify the match."
+    },
+    {
+     "label": "4",
+     "q": "Match rule 4 with a picture: You must cross the street in front of a tram, but behind a bus.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The rule must be matched to its corresponding safety picture.",
+     "review": "The pictures are absent from the text extract. Check the page image to verify the match."
+    },
+    {
+     "label": "5",
+     "q": "Match rule 5 with a picture: You must wear a flicker when it’s dark.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The rule must be matched to its corresponding safety picture.",
+     "review": "The pictures are absent from the text extract. Check the page image to verify the match."
+    },
+    {
+     "label": "6",
+     "q": "Match rule 6 with a picture: You must wear a seat belt in a car.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The rule must be matched to its corresponding safety picture.",
+     "review": "The pictures are absent from the text extract. Check the page image to verify the match."
+    },
+    {
+     "label": "7",
+     "q": "Match rule 7 with a picture: You mustn’t play on the road.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The rule must be matched to its corresponding safety picture.",
+     "review": "The pictures are absent from the text extract. Check the page image to verify the match."
+    },
+    {
+     "label": "8",
+     "q": "Match rule 8 with a picture: You mustn’t ride a bike on the road if you’re under 14.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The rule must be matched to its corresponding safety picture.",
+     "review": "The pictures are absent from the text extract. Check the page image to verify the match."
+    },
+    {
+     "label": "9",
+     "q": "Match rule 9 with a picture: You mustn’t drive a car if you’re under 18.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The rule must be matched to its corresponding safety picture.",
+     "review": "The pictures are absent from the text extract. Check the page image to verify the match."
+    }
+   ],
+   "id": "B04p194l008s1",
+   "part_estimate": 2,
+   "pdf": 194
+  },
+  {
+   "ref": [
+    "195.12-195.14"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "194.10-194.17",
+    "195.2-195.11"
+   ],
+   "section": "Lesson 4. Safety rules",
+   "topic": "must_obligation",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "How often do you follow this rule? “You must stop when the traffic lights are red.”",
+     "kind": "single",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Rarely",
+      "Never"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal self-assessment about following a safety rule.",
+     "review": "Answers vary by learner. Do not set a fixed answer; check that the learner chooses a frequency honestly."
+    },
+    {
+     "label": "2",
+     "q": "How often do you follow this rule? “You must cross the street when the traffic lights are green.”",
+     "kind": "single",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Rarely",
+      "Never"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal self-assessment about following a safety rule.",
+     "review": "Answers vary by learner. Do not set a fixed answer; check that the learner chooses a frequency honestly."
+    },
+    {
+     "label": "3",
+     "q": "How often do you follow this rule? “First you must look left and then right when you cross the street.”",
+     "kind": "single",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Rarely",
+      "Never"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal self-assessment about following a safety rule.",
+     "review": "Answers vary by learner. Do not set a fixed answer; check that the learner chooses a frequency honestly."
+    },
+    {
+     "label": "4",
+     "q": "How often do you follow this rule? “You must cross the street in front of a tram, but behind a bus.”",
+     "kind": "single",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Rarely",
+      "Never"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal self-assessment about following a safety rule.",
+     "review": "Answers vary by learner. Do not set a fixed answer; check that the learner chooses a frequency honestly."
+    },
+    {
+     "label": "5",
+     "q": "How often do you follow this rule? “You must wear a flicker when it’s dark.”",
+     "kind": "single",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Rarely",
+      "Never"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal self-assessment about following a safety rule.",
+     "review": "Answers vary by learner. Do not set a fixed answer; check that the learner chooses a frequency honestly."
+    },
+    {
+     "label": "6",
+     "q": "How often do you follow this rule? “You must wear a seat belt in a car.”",
+     "kind": "single",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Rarely",
+      "Never"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal self-assessment about following a safety rule.",
+     "review": "Answers vary by learner. Do not set a fixed answer; check that the learner chooses a frequency honestly."
+    },
+    {
+     "label": "7",
+     "q": "How often do you follow this rule? “You mustn’t play on the road.”",
+     "kind": "single",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Rarely",
+      "Never"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal self-assessment about following a safety rule.",
+     "review": "Answers vary by learner. Do not set a fixed answer; check that the learner chooses a frequency honestly."
+    },
+    {
+     "label": "8",
+     "q": "How often do you follow this rule? “You mustn’t ride a bike on the road if you’re under 14.”",
+     "kind": "single",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Rarely",
+      "Never"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal self-assessment about following a safety rule.",
+     "review": "Answers vary by learner. Do not set a fixed answer; check that the learner chooses a frequency honestly."
+    },
+    {
+     "label": "9",
+     "q": "How often do you follow this rule? “You mustn’t drive a car if you’re under 18.”",
+     "kind": "single",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Rarely",
+      "Never"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal self-assessment about following a safety rule.",
+     "review": "Answers vary by learner. Do not set a fixed answer; check that the learner chooses a frequency honestly."
+    }
+   ],
+   "id": "B04p195l012s1",
+   "part_estimate": 2,
+   "pdf": 195
+  },
+  {
+   "ref": [
+    "195.21-195.37"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 4. Safety rules",
+   "topic": "must_obligation",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play Rotty giving Moldy instructions to find a pearl. Choose must or mustn’t for each action and use the printed responses.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learners practise instructions and responses in a role-play using must/mustn’t.",
+     "review": "Check that the speakers use must/mustn’t with the action phrases. The text extract does not preserve the exact pairing of actions and responses."
+    }
+   ],
+   "id": "B04p195l021s1",
+   "part_estimate": 2,
+   "pdf": 195
+  },
+  {
+   "ref": [
+    "195.38-195.39"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "194.2-194.6"
+   ],
+   "section": "Lesson 4. Safety rules",
+   "topic": "must_obligation",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Give your instructions to Rotty and Moldy.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives original instructions using the lesson’s must/mustn’t patterns.",
+     "review": "Check that the learner gives clear instructions using must or mustn’t with a base verb."
+    }
+   ],
+   "id": "B04p195l038s1",
+   "part_estimate": 2,
+   "pdf": 195
+  }
+ ]
+}
