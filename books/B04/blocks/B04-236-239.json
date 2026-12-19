@@ -1,0 +1,655 @@
+{
+ "batch": "B04-236-239",
+ "pages": {
+  "236": [
+   "tasks",
+   82,
+   "text",
+   "2a — парное обсуждение ландшафтов; 2b — сверка по печатным текстам и недоступной аудиозаписи."
+  ],
+  "237": [
+   "tasks",
+   83,
+   "text",
+   "2c — вопросы по чтению; 2d зависит от фотографий; 2e — определить ландшафт по описаниям; 3 — игра на память; 4a–4b — высказывания и текст о природе Беларуси."
+  ],
+  "238": [
+   "tasks",
+   84,
+   "text",
+   "1a — Picture dictionary животных; отсутствуют иллюстрации."
+  ],
+  "239": [
+   "tasks",
+   85,
+   "text",
+   "1b — места обитания животных и недоступная запись; 1c — вопрос извлечён не полностью; 2 — описанная птица; 3 — правило наречий; 4 — парные вопросы по таблице."
+  ]
+ },
+ "topics": [
+  {
+   "key": "animals_continents",
+   "page": 238,
+   "lang": "en",
+   "title": "Animals on different continents",
+   "term": "Animal habitat",
+   "definition": "The natural place where an animal lives.",
+   "brief": "Different animals live in different parts of the world and in different environments.",
+   "detail": "The printed example says ostriches live in Africa. A habitat is the place an animal lives; do not assume that every animal has only one habitat. Check the text, map or recording the exercise asks you to use.",
+   "hint": "Which place or environment is named for this animal?",
+   "hint2": "Use the source given in the task to check its habitat.",
+   "guide": "Read the animal name and the available clue. Find the matching place in the text, map or recording, then check whether the task allows more than one habitat."
+  },
+  {
+   "key": "adverbs_manner",
+   "page": 239,
+   "lang": "en",
+   "title": "Adverbs for how animals move",
+   "term": "Adverb of manner",
+   "definition": "A word that tells how an action is done.",
+   "brief": "Many adverbs are made by adding -ly to an adjective; fast stays fast and good changes to well.",
+   "detail": "A tortoise walks slowly, a lizard climbs quickly, and a penguin swims very well. Many adjectives add -ly, as in slow → slowly and beautiful → beautifully. Do not say “fastly”; check for special forms such as fast and well.",
+   "hint": "Does the word describe an animal or tell how it moves?",
+   "hint2": "Choose the adverb form that describes the action.",
+   "guide": "Find the action first. Ask how it happens, then choose the matching adverb. Add -ly when the example follows that pattern, and check for special forms like fast or well."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "236.2-236.15"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 2. Different places",
+   "topic": "landscapes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "In pairs, say what you think about mountains. Choose suitable words from the list and explain your choice.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes mountains with a suitable adjective and discusses the choice.",
+     "review": "Open pair response; accept plausible descriptions and assess whether the adjective fits."
+    },
+    {
+     "label": "2",
+     "q": "In pairs, say what you think about oceans. Choose suitable words from the list and explain your choice.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes oceans with a suitable adjective and discusses the choice.",
+     "review": "Open pair response; accept plausible descriptions and assess whether the adjective fits."
+    },
+    {
+     "label": "3",
+     "q": "In pairs, say what you think about deserts. Choose suitable words from the list and explain your choice.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes deserts with a suitable adjective and discusses the choice.",
+     "review": "Open pair response; accept plausible descriptions and assess whether the adjective fits."
+    },
+    {
+     "label": "4",
+     "q": "In pairs, say what you think about grasslands. Choose suitable words from the list and explain your choice.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes grasslands with a suitable adjective and discusses the choice.",
+     "review": "Open pair response; accept plausible descriptions and assess whether the adjective fits."
+    },
+    {
+     "label": "5",
+     "q": "In pairs, say what you think about jungles. Choose suitable words from the list and explain your choice.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes jungles with a suitable adjective and discusses the choice.",
+     "review": "Open pair response; accept plausible descriptions and assess whether the adjective fits."
+    }
+   ],
+   "id": "B04p236l002s1",
+   "part_estimate": 2,
+   "pdf": 236
+  },
+  {
+   "ref": [
+    "236.16-236.40",
+    "237.2-237.5"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 2. Different places",
+   "topic": "landscapes",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 236,
+     "label": "readings about deserts, seas and oceans, mountains, jungles and grasslands",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to and read the landscape texts, then check your answers to exercise 2a.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Compare the descriptions in the reading with the ideas given in exercise 2a.",
+     "review": "The printed texts are present, but the audio is unavailable; verify the listening component if required."
+    }
+   ],
+   "id": "B04p236l016s1",
+   "part_estimate": 2,
+   "pdf": 236
+  },
+  {
+   "ref": [
+    "237.6-237.10"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "236.18-236.35"
+   ],
+   "section": "Lesson 2. Different places",
+   "topic": "landscapes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "What is the biggest desert in the world?",
+     "kind": "short",
+     "options": [],
+     "a": "The Sahara.",
+     "accept": [
+      "Sahara.",
+      "The Sahara"
+     ],
+     "why": "The text identifies the Sahara as the biggest desert.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Where is the biggest desert in the world?",
+     "kind": "short",
+     "options": [],
+     "a": "Africa.",
+     "accept": [
+      "In Africa."
+     ],
+     "why": "The text says the Sahara is in Africa.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "What is the highest mountain in the world?",
+     "kind": "short",
+     "options": [],
+     "a": "Everest.",
+     "accept": [
+      "Mount Everest."
+     ],
+     "why": "The text identifies Everest as the highest mountain.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Where is the highest mountain in the world?",
+     "kind": "short",
+     "options": [],
+     "a": "Asia.",
+     "accept": [
+      "In Asia."
+     ],
+     "why": "The text says Everest is in Asia.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Where is the biggest jungle in the world?",
+     "kind": "short",
+     "options": [],
+     "a": "South America.",
+     "accept": [
+      "In South America."
+     ],
+     "why": "The text says the biggest jungle is in South America.",
+     "review": ""
+    }
+   ],
+   "id": "B04p237l006s1",
+   "part_estimate": 2,
+   "pdf": 237
+  },
+  {
+   "ref": [
+    "237.11-237.11"
+   ],
+   "slot": 1,
+   "number": "2d",
+   "shared": [
+    "235.8-235.20"
+   ],
+   "section": "Lesson 2. Different places",
+   "topic": "landscapes",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 235,
+     "label": "landscape photos for exercise 1",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Find and read aloud the sentences that describe the photos in exercise 1.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task requires matching text to photos from exercise 1.",
+     "review": "The photos in exercise 1 are unavailable in TURN; check the printed images before identifying which sentences match."
+    }
+   ],
+   "id": "B04p237l011s1",
+   "part_estimate": 2,
+   "pdf": 237
+  },
+  {
+   "ref": [
+    "237.12-237.18"
+   ],
+   "slot": 1,
+   "number": "2e",
+   "shared": [
+    "236.18-236.35",
+    "237.2-237.5"
+   ],
+   "section": "Lesson 2. Different places",
+   "topic": "landscapes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "What kind of place is described by “You can see snow there”?",
+     "kind": "short",
+     "options": [],
+     "a": "Mountains.",
+     "accept": [
+      "A mountain.",
+      "The mountains."
+     ],
+     "why": "The text says mountain tops are usually covered in snow.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "What kind of place is described by “There’s a lot of grass there”?",
+     "kind": "short",
+     "options": [],
+     "a": "Grasslands.",
+     "accept": [
+      "Grassland."
+     ],
+     "why": "The text says there is a lot of grass in grasslands.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "What kind of place is described by “There’s no water there”?",
+     "kind": "short",
+     "options": [],
+     "a": "Deserts.",
+     "accept": [
+      "A desert.",
+      "The desert."
+     ],
+     "why": "The desert text says only plants and animals needing very little water can live there.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "What kind of place is described by “A lot of animals live there”?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Both grasslands and jungles are described as homes for many different animals.",
+     "review": "The clue can describe grasslands or jungles in the reading; check the associated photo or accept both supported answers."
+    },
+    {
+     "label": "5",
+     "q": "What kind of place is described by “You can find beautiful seaweed there”?",
+     "kind": "short",
+     "options": [],
+     "a": "Seas and oceans.",
+     "accept": [
+      "Oceans.",
+      "Seas.",
+      "Seas and oceans."
+     ],
+     "why": "The reading says seaweeds grow in seas and oceans.",
+     "review": ""
+    }
+   ],
+   "id": "B04p237l012s1",
+   "part_estimate": 2,
+   "pdf": 237
+  },
+  {
+   "ref": [
+    "237.19-237.20"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "236.18-236.35",
+    "237.2-237.5"
+   ],
+   "section": "Lesson 2. Different places",
+   "topic": "landscapes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "In the memory game, say what you remember about seas and oceans.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner recalls a relevant fact about seas or oceans from the reading.",
+     "review": "Open recall game; accept relevant details from the text."
+    },
+    {
+     "label": "2",
+     "q": "Say what you remember about deserts.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner recalls a relevant fact about deserts from the reading.",
+     "review": "Open recall game; accept relevant details from the text."
+    },
+    {
+     "label": "3",
+     "q": "Say what you remember about mountains.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner recalls a relevant fact about mountains from the reading.",
+     "review": "Open recall game; accept relevant details from the text."
+    },
+    {
+     "label": "4",
+     "q": "Say what you remember about jungles.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner recalls a relevant fact about jungles from the reading.",
+     "review": "Open recall game; accept relevant details from the text."
+    },
+    {
+     "label": "5",
+     "q": "Say what you remember about grasslands.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner recalls a relevant fact about grasslands from the reading.",
+     "review": "Open recall game; accept relevant details from the text."
+    }
+   ],
+   "id": "B04p237l019s1",
+   "part_estimate": 2,
+   "pdf": 237
+  },
+  {
+   "ref": [
+    "237.21-237.33"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 2. Different places",
+   "topic": "landscapes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Use the sentence starts and place descriptions to make sentences about Belarusian nature, then say them aloud.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner combines a suitable quantity phrase with a landscape feature and completes the sentence about Belarus.",
+     "review": "Open speaking task; check whether the quantity phrase and factual claim are suitable for Belarus. Accept different correct combinations."
+    }
+   ],
+   "id": "B04p237l021s1",
+   "part_estimate": 2,
+   "pdf": 237
+  },
+  {
+   "ref": [
+    "237.34-237.36"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [],
+   "section": "Lesson 2. Different places",
+   "topic": "landscapes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write 6–8 sentences about Belarusian nature.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The writing should contain 6–8 relevant sentences about nature in Belarus.",
+     "review": "Open writing; assess the requested length and clear, relevant descriptions."
+    }
+   ],
+   "id": "B04p237l034s1",
+   "part_estimate": 2,
+   "pdf": 237
+  },
+  {
+   "ref": [
+    "238.4-238.21"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 3. Animals and birds on different continents",
+   "topic": "animals_continents",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 238,
+     "label": "animals and birds picture dictionary",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Study the picture dictionary of animals and birds on different continents.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted text lists animal names and transcriptions but not their dictionary pictures.",
+     "review": "Check the printed pictures and word-to-image layout before verifying this dictionary task."
+    }
+   ],
+   "id": "B04p238l004s1",
+   "part_estimate": 2,
+   "pdf": 238
+  },
+  {
+   "ref": [
+    "239.2-239.5"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 3. Animals and birds on different continents",
+   "topic": "animals_continents",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 239,
+     "label": "animal habitats recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say where the listed animals live, then listen and check your answers.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Some animals live in more than one region, and the exercise asks learners to check with a recording.",
+     "review": "The audio is unavailable and several animals can have multiple habitats; do not infer the exercise’s expected answers."
+    }
+   ],
+   "id": "B04p239l002s1",
+   "part_estimate": 2,
+   "pdf": 239
+  },
+  {
+   "ref": [
+    "239.6-239.6"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [],
+   "section": "Lesson 3. Animals and birds on different continents",
+   "topic": "animals_continents",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 239,
+     "label": "continuation or visual prompt for exercise 1c",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Answer the question “Which animals are …?” using the rest of the printed prompt.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The prompt stops after “Which animals are …?” in the extracted text.",
+     "review": "The rest of the question is missing; inspect the printed page before creating answer choices."
+    }
+   ],
+   "id": "B04p239l006s1",
+   "part_estimate": 2,
+   "pdf": 239
+  },
+  {
+   "ref": [
+    "239.7-239.13"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 3. Animals and birds on different continents",
+   "topic": "animals_continents",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Guess the bird from the clues: it is black and white, lives in Antarctica, cannot fly, swims and dives well, eats fish, and lives in large groups.",
+     "kind": "short",
+     "options": [],
+     "a": "Penguins.",
+     "accept": [
+      "A penguin.",
+      "Penguin."
+     ],
+     "why": "The printed description identifies penguins.",
+     "review": ""
+    }
+   ],
+   "id": "B04p239l007s1",
+   "part_estimate": 2,
+   "pdf": 239
+  },
+  {
+   "ref": [
+    "239.14-239.19"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 3. Animals and birds on different continents",
+   "topic": "adverbs_manner",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the Grammar secret about describing how animals move or act.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This numbered Grammar secret presents examples and a spelling pattern for adverbs rather than a response prompt.",
+     "review": "The rule is captured in the topic; verify that the printed examples are complete, including the special forms fast and well."
+    }
+   ],
+   "id": "B04p239l014s1",
+   "part_estimate": 2,
+   "pdf": 239
+  },
+  {
+   "ref": [
+    "239.20-239.49"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 3. Animals and birds on different continents",
+   "topic": "adverbs_manner",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "In pairs, ask and answer questions about the animals, actions and adverbs in the table. Use the printed answer frames.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The pair forms questions from the table and answers using the given opinion frames.",
+     "review": "Open pair speaking; assess question formation, suitable adverbs and use of the printed response frames."
+    }
+   ],
+   "id": "B04p239l020s1",
+   "part_estimate": 2,
+   "pdf": 239
+  }
+ ]
+}
