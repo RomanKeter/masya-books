@@ -1,0 +1,244 @@
+{
+ "batch": "B04-029-033",
+ "pages": {
+  "29": [
+   "review",
+   24,
+   "text",
+   "2c — грамматическая таблица, раскладка не сохранена; 3 — групповая игра с выбором кубиков и открытым сюжетом."
+  ],
+  "30": [
+   "review",
+   25,
+   "text",
+   "4 — дневник с пропусками и банком форм на странице 31. Проверяемые ответы предварительные."
+  ],
+  "31": [
+   "review",
+   26,
+   "text",
+   "1a — чтение шести объявлений и ответы по каждой записи; часть объявлений продолжается на страницах 32–34, группировку строк надо сверить."
+  ],
+  "32": [
+   "carry",
+   27,
+   "text",
+   "Продолжение объявлений о лагерях из упражнения 1a страницы 31."
+  ],
+  "33": [
+   "carry",
+   28,
+   "text",
+   "Продолжение объявлений о лагерях из упражнения 1a страницы 31."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "29.2-29.18"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [],
+   "section": "Lesson 6. A day in town",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "table",
+     "page": 29,
+     "label": "Grammar table for positive Past Simple sentences with irregular verbs",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the grammar table for positive Past Simple sentences with irregular verbs. Examples show go → went, drink → drank and have → had.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table connects subjects with irregular Past Simple verb forms and sentence endings.",
+     "review": "The table layout and blanks are not preserved in the text layer. Check the original before determining expected entries."
+    }
+   ],
+   "id": "B04p029l002s1",
+   "part_estimate": 1,
+   "pdf": 29
+  },
+  {
+   "ref": [
+    "29.19-29.36",
+    "30.5-30.22"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 6. A day in town",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in groups. Throw a dice three times for Rounds 1, 2 and 3. Use the selected time, activity and event to make complete sentences about an imaginary summer. The model uses “Last summer I visited my granny. There, I ate a crocodile. I also met a queen.” Decide whose story is the most unusual.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Dice rolls create many possible sentences and stories.",
+     "review": "Open creative group task. A reviewer should check that learners combine the selected phrases into grammatical sentences, not whether the imaginary events are realistic."
+    }
+   ],
+   "id": "B04p029l019s1",
+   "part_estimate": 1,
+   "pdf": 29
+  },
+  {
+   "ref": [
+    "30.2-30.3",
+    "30.23-30.26",
+    "31.16-31.20"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "31.19-31.20"
+   ],
+   "section": "Lesson 6. A day in town",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete the Tree Monsters’ diary with a past form from the word bank: Yesterday Elfin ___ to the park with Mike and Liz.",
+     "kind": "short",
+     "options": [],
+     "a": "went",
+     "accept": [],
+     "why": "The word bank gives go → went, and the sentence describes a completed past action.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete the Tree Monsters’ diary with a past form from the word bank: In the morning, they ___ on the swing with Elfin.",
+     "kind": "short",
+     "options": [],
+     "a": "played",
+     "accept": [],
+     "why": "The word bank includes played, and the story describes playing on the swing.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete the Tree Monsters’ diary with a past form from the word bank: Then Elfin ___ on the slide.",
+     "kind": "short",
+     "options": [],
+     "a": "played",
+     "accept": [],
+     "why": "The word bank includes played, and the story describes Elfin playing on the slide.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete the Tree Monsters’ diary with a past form from the word bank: At 12 o’clock they all ___ pizza.",
+     "kind": "short",
+     "options": [],
+     "a": "ate",
+     "accept": [],
+     "why": "The word bank gives eat → ate.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete the Tree Monsters’ diary with a past form from the word bank: Elfin ___ orange juice at the café.",
+     "kind": "short",
+     "options": [],
+     "a": "drank",
+     "accept": [],
+     "why": "The word bank gives drink → drank.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete the Tree Monsters’ diary with a past form from the word bank: Then they ___ bikes.",
+     "kind": "short",
+     "options": [],
+     "a": "rode",
+     "accept": [],
+     "why": "The word bank gives ride → rode.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete the Tree Monsters’ diary with a past form from the word bank: They ___ a lot of fun.",
+     "kind": "short",
+     "options": [],
+     "a": "had",
+     "accept": [],
+     "why": "The word bank gives have → had.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Complete the Tree Monsters’ diary with a past form from the word bank: At 4 o’clock they ___ home.",
+     "kind": "short",
+     "options": [],
+     "a": "went",
+     "accept": [],
+     "why": "The word bank gives go → went.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Complete the Tree Monsters’ diary with a past form from the word bank: They ___ tired but happy.",
+     "kind": "short",
+     "options": [],
+     "a": "were",
+     "accept": [],
+     "why": "The word bank includes were, used here with the plural subject they.",
+     "review": ""
+    }
+   ],
+   "id": "B04p030l002s1",
+   "part_estimate": 1,
+   "pdf": 30
+  },
+  {
+   "ref": [
+    "31.3-31.12",
+    "32.2-32.25",
+    "33.2-33.20",
+    "34.2-34.27"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 7. Camps abroad",
+   "topic": "",
+   "assets": [
+    {
+     "type": "table",
+     "page": 32,
+     "label": "Six camp advertisements with names, locations, dates, ages and activities",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the six camp advertisements. Student 1 reads ads 1–3 and Student 2 reads ads 4–6. Answer and take notes: What is each camp called? Where is it? When is it? How many days does it last? What age group is it for? What do children do there?",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners read different advertisements and exchange six kinds of information about each camp.",
+     "review": "The text layer does not preserve the layout that groups names, locations, dates, ages and activities into six advertisements. Check the grouping and duration calculations before extracting answers."
+    }
+   ],
+   "id": "B04p031l003s1",
+   "part_estimate": 1,
+   "pdf": 31
+  }
+ ]
+}
