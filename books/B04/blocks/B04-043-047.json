@@ -1,0 +1,535 @@
+{
+ "batch": "B04-043-047",
+ "pages": {
+  "43": [
+   "review",
+   38,
+   "text",
+   "1b — продолжение рассказа и набора предложений для упорядочивания на странице 44."
+  ],
+  "44": [
+   "review",
+   39,
+   "text",
+   "2 — вопросы по рассказу; 3–4 — открытый пересказ и презентация проекта; далее 1–2 относятся к презентации класса."
+  ],
+  "45": [
+   "review",
+   40,
+   "text",
+   "1 — picture dictionary с действиями и местами на природе; словарь продолжает тему country_places."
+  ],
+  "46": [
+   "review",
+   41,
+   "text",
+   "2a — аудиочант и упорядочивание недоступных иллюстраций."
+  ],
+  "47": [
+   "review",
+   42,
+   "text",
+   "2b — аудиочант; 3 — таблица общих вопросов, раскладка не сохранена; 4a продолжается вопросами на странице 48."
+  ]
+ },
+ "topics": [
+  {
+   "key": "past_yesno",
+   "page": 47,
+   "lang": "en",
+   "title": "Yes/no questions in the Past Simple",
+   "term": "short answer",
+   "definition": "A brief reply such as “Yes, I did” or “No, I didn’t.”",
+   "brief": "Ask about a past action with Did + subject + the base verb: “Did you go to the country?” Answer “Yes, I did” or “No, I didn’t.”",
+   "detail": "Start with Did. Then say who, then the base verb: “Did he stay in town?” Do not add -ed after did. A common mistake is “Did he stayed?” The did already marks the past, so use stay. In a short answer, use did or didn’t: “Yes, he did.” Check by reading the question and answer together.",
+   "hint": "Which word tells you this is a past yes/no question?",
+   "hint2": "Put Did first, then the subject and the base form of the verb.",
+   "guide": "Try a new question: “___ they play in the park?” Start with Did, then the subject, then the base verb play. Give a short answer with did or didn’t."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "43.14-43.18",
+    "44.2-44.5"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "42.8-42.22",
+    "43.2-43.13"
+   ],
+   "section": "Lesson 10. At the seaside",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Put these story sentences in the correct order: A. Liz’s dad gave Lucky and Elfin some ice cream. B. Lucky took the doll and Elfin picked up the ball. C. Liz’s family and her friends went to the seaside. D. They had lunch by the sea. E. Liz’s little brother played with Elfin. F. A big wave washed the toys into the sea. G. Nikki started crying. The model gives 1 – C.",
+     "kind": "order",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The seven events follow the seaside story printed on pages 42–44.",
+     "review": "The correct sequence is recoverable from the story, but the current interface does not support checking an ordered list."
+    }
+   ],
+   "id": "B04p043l014s1",
+   "part_estimate": 1,
+   "pdf": 43
+  },
+  {
+   "ref": [
+    "44.6-44.10"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "42.8-42.22",
+    "43.2-43.13"
+   ],
+   "section": "Lesson 10. At the seaside",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Who in the story went to the seaside?",
+     "kind": "short",
+     "options": [],
+     "a": "Liz’s family",
+     "accept": [
+      "Liz's family"
+     ],
+     "why": "The story begins with Liz’s family going to the seaside with their friends.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Who drove the minibus?",
+     "kind": "short",
+     "options": [],
+     "a": "Liz’s dad",
+     "accept": [
+      "Liz's dad",
+      "Liz’s father",
+      "Liz's father"
+     ],
+     "why": "The text says that Liz’s dad drove the minibus to the seaside.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Who helped Liz’s dad?",
+     "kind": "short",
+     "options": [],
+     "a": "Mike",
+     "accept": [],
+     "why": "The text says Mike helped Liz’s dad with the table and chairs.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Who helped Liz’s mum?",
+     "kind": "short",
+     "options": [],
+     "a": "Liz",
+     "accept": [],
+     "why": "The text says Liz helped her mum lay the table.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Who played with Elfin?",
+     "kind": "short",
+     "options": [],
+     "a": "Ken",
+     "accept": [
+      "Liz’s little brother",
+      "Liz's little brother"
+     ],
+     "why": "Elfin played ball with Ken, Liz’s little brother.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Who swam to take the doll?",
+     "kind": "short",
+     "options": [],
+     "a": "Lucky",
+     "accept": [],
+     "why": "Lucky swam to the doll and carried it back in his teeth.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Who flew to take the ball?",
+     "kind": "short",
+     "options": [],
+     "a": "Elfin",
+     "accept": [],
+     "why": "Elfin flew over the sea and picked up the ball.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Who gave some ice cream to Lucky and Elfin?",
+     "kind": "short",
+     "options": [],
+     "a": "Liz’s dad",
+     "accept": [
+      "Liz's dad",
+      "Liz’s father",
+      "Liz's father",
+      "dad"
+     ],
+     "why": "Liz’s dad gives them ice cream at the end of the story.",
+     "review": ""
+    }
+   ],
+   "id": "B04p044l006s1",
+   "part_estimate": 1,
+   "pdf": 44
+  },
+  {
+   "ref": [
+    "44.11-44.11"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "42.8-42.22",
+    "43.2-43.13"
+   ],
+   "section": "Lesson 10. At the seaside",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Take the role of Elfin, Liz or Lucky and tell the seaside story.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner retells the story from one character’s point of view.",
+     "review": "Open role-play. A reviewer should check that the retelling follows the story and uses a consistent point of view."
+    }
+   ],
+   "id": "B04p044l011s1",
+   "part_estimate": 1,
+   "pdf": 44
+  },
+  {
+   "ref": [
+    "44.12-44.13"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 10. At the seaside",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Get ready to present your “My summer in pictures” project to the class. See Lesson 9.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a project presentation based on the learner’s own summer pictures and writing.",
+     "review": "Open presentation. A reviewer should assess clear speaking and whether the learner presents the prepared project."
+    }
+   ],
+   "id": "B04p044l012s1",
+   "part_estimate": 1,
+   "pdf": 44
+  },
+  {
+   "ref": [
+    "44.15-44.15"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Speak about your summer holidays.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal oral presentation about the learner’s summer holidays.",
+     "review": "Open speaking and listening activity. Conclusions depend on classmates’ presentations."
+    }
+   ],
+   "id": "B04p044l015s1",
+   "part_estimate": 1,
+   "pdf": 44
+  },
+  {
+   "ref": [
+    "44.16-44.18"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to your classmates and take notes. Which summer holidays were interesting? What was the most popular place for summer holidays?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Answers depend on the presentations heard in class.",
+     "review": "The task depends on classmates’ oral presentations, which are not part of the source material."
+    }
+   ],
+   "id": "B04p044l016s1",
+   "part_estimate": 1,
+   "pdf": 44
+  },
+  {
+   "ref": [
+    "46.2-46.4",
+    "46.5-46.24"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 1. Go to the country and enjoy nature",
+   "topic": "country_places",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 46,
+     "label": "Chant about a summer holiday in the country",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 46,
+     "label": "Pictures to number in chant order",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the chant and number the pictures in the correct order. The printed chant describes going to a lake, fishing and swimming, while a brother stays in town, rides bikes and plays in the park.",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner orders pictures to follow the events in the chant.",
+     "review": "The recording and pictures are unavailable, so the intended picture order cannot be determined."
+    }
+   ],
+   "id": "B04p046l002s1",
+   "part_estimate": 1,
+   "pdf": 46
+  },
+  {
+   "ref": [
+    "47.2-47.3"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "46.5-46.24"
+   ],
+   "section": "Lesson 1. Go to the country and enjoy nature",
+   "topic": "country_places",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 47,
+     "label": "Chant about a summer holiday in the country",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and say the chant from exercise 2a.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This activity combines listening and reading aloud with the printed chant.",
+     "review": "The audio model is unavailable for checking pronunciation and listening."
+    }
+   ],
+   "id": "B04p047l002s1",
+   "part_estimate": 1,
+   "pdf": 47
+  },
+  {
+   "ref": [
+    "47.4-47.24"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 1. Go to the country and enjoy nature",
+   "topic": "past_yesno",
+   "assets": [
+    {
+     "type": "table",
+     "page": 47,
+     "label": "Grammar table for Past Simple general questions and short answers",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the grammar table for Past Simple general questions. It shows “Did + subject + V … ?” and short answers with did or didn’t.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table shows the order of did, subject and base verb in questions and short answers.",
+     "review": "The table’s columns and blank positions are not preserved in the text layer. Check the original layout before deciding expected combinations."
+    }
+   ],
+   "id": "B04p047l004s1",
+   "part_estimate": 1,
+   "pdf": 47
+  },
+  {
+   "ref": [
+    "47.25-47.33",
+    "48.2-48.6"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 1. Go to the country and enjoy nature",
+   "topic": "past_yesno",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete the questionnaire question: “___ you go ___ the country during the summer holidays?”",
+     "kind": "short",
+     "options": [],
+     "a": "Did you go to the country during the summer holidays?",
+     "accept": [],
+     "why": "A Past Simple yes/no question starts with Did and uses go to the country.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete the questionnaire question: “___ you stay ___ town during the summer holidays?”",
+     "kind": "short",
+     "options": [],
+     "a": "Did you stay in town during the summer holidays?",
+     "accept": [],
+     "why": "The question uses Did and the phrase stay in town.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete the questionnaire question: “___ you go ___ the woods during the summer holidays?”",
+     "kind": "short",
+     "options": [],
+     "a": "Did you go to the woods during the summer holidays?",
+     "accept": [],
+     "why": "The question uses Did and the phrase go to the woods.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete the questionnaire question: “___ you go ___ the river or ___ the lake during the summer holidays?”",
+     "kind": "short",
+     "options": [],
+     "a": "Did you go to the river or to the lake during the summer holidays?",
+     "accept": [],
+     "why": "The questionnaire asks about going to the river or to the lake.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete the questionnaire question: “___ you go ___ fishing during the summer holidays?”",
+     "kind": "short",
+     "options": [],
+     "a": "Did you go fishing during the summer holidays?",
+     "accept": [],
+     "why": "The phrase is go fishing without a preposition after go.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete the questionnaire question: “___ you go ___ a swim during the summer holidays?”",
+     "kind": "short",
+     "options": [],
+     "a": "Did you go for a swim during the summer holidays?",
+     "accept": [],
+     "why": "The phrase is go for a swim.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete the questionnaire question: “___ you go ___ a picnic in the country during the summer holidays?”",
+     "kind": "short",
+     "options": [],
+     "a": "Did you go for a picnic in the country during the summer holidays?",
+     "accept": [],
+     "why": "The phrase is go for a picnic in the country.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Complete the questionnaire question: “___ you go ___ a picnic in the park during the summer holidays?”",
+     "kind": "short",
+     "options": [],
+     "a": "Did you go for a picnic in the park during the summer holidays?",
+     "accept": [],
+     "why": "The phrase is go for a picnic in the park.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Complete the questionnaire question: “___ you go ___ a walk in the park during the summer holidays?”",
+     "kind": "short",
+     "options": [],
+     "a": "Did you go for a walk in the park during the summer holidays?",
+     "accept": [],
+     "why": "The phrase is go for a walk in the park.",
+     "review": ""
+    },
+    {
+     "label": "10",
+     "q": "Complete the questionnaire question: “___ you go ___ swimming in the swimming pool during the summer holidays?”",
+     "kind": "short",
+     "options": [],
+     "a": "Did you go swimming in the swimming pool during the summer holidays?",
+     "accept": [],
+     "why": "The phrase is go swimming in the swimming pool.",
+     "review": ""
+    }
+   ],
+   "id": "B04p047l025s1",
+   "part_estimate": 1,
+   "pdf": 47
+  }
+ ]
+}
