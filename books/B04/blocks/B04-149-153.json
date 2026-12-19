@@ -1,0 +1,51 @@
+{
+ "batch": "B04-149-153",
+ "pages": {
+  "149": [
+   "other",
+   144,
+   "text",
+   "Пустая учётная форма для владельца учебника; не содержит заданий или заполненных личных данных."
+  ],
+  "150": [
+   "review",
+   null,
+   "text",
+   "В текстовом слое нет строк. Без изображения нельзя определить, является ли страница пустой или разделительной."
+  ],
+  "151": [
+   "review",
+   null,
+   "text",
+   "Таблицы Past Simple: утвердительные предложения с правильными и неправильными глаголами и отрицания. Текстовый слой не сохраняет часть выравнивания ячеек; нужна проверка изображения."
+  ],
+  "152": [
+   "review",
+   null,
+   "text",
+   "Таблицы общих и Wh-вопросов в Past Simple и утвердительной формы Future Simple. Текстовый слой не сохраняет часть выравнивания ячеек; нужна проверка изображения."
+  ],
+  "153": [
+   "review",
+   null,
+   "text",
+   "Таблица неправильных глаголов. В извлечённом тексте несколько переводов и переносов выглядят повреждёнными; требуется сверка с изображением страницы."
+  ]
+ },
+ "topics": [
+  {
+   "key": "future_simple",
+   "page": 152,
+   "lang": "en",
+   "title": "The Future Simple Tense: positive sentences",
+   "term": "will + verb",
+   "definition": "We use will + the base form of a verb to talk about something that will happen in the future.",
+   "brief": "Think about something you may see later. You can say “I see a shark now” and “I will see a shark tomorrow.” The word will helps show that the action is in the future.",
+   "detail": "Put will after the subject and before the base verb: I will see a shark. Use the same pattern with other subjects: She will see a shark. You will see a shark. After will, use the base form see, not sees or saw. Check the sentence by finding will and the unchanged verb that follows it.",
+   "hint": "Which word in the example shows that the action is in the future?",
+   "hint2": "Find the subject first, then look for will and the verb that follows it.",
+   "guide": "Try another future idea: I will read a book tomorrow. Choose a subject, put will after it, and add the base verb. Check that the verb after will stays in its base form."
+  }
+ ],
+ "items": []
+}
