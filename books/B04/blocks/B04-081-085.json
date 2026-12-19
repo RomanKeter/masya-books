@@ -1,0 +1,499 @@
+{
+ "batch": "B04-081-085",
+ "pages": {
+  "81": [
+   "review",
+   76,
+   "text",
+   "1b — открытый разговор; 2a зависит от аудио; 2b можно разобрать по напечатанным интервью на страницах 81–82."
+  ],
+  "82": [
+   "carry",
+   77,
+   "text",
+   "Продолжение напечатанных интервью из упражнения 2b на странице 81."
+  ],
+  "83": [
+   "review",
+   78,
+   "text",
+   "2c — пересказ по памяти; 2d и 4 — личные предпочтения; в 3 возможны разные обоснованные варианты."
+  ],
+  "84": [
+   "tasks",
+   79,
+   "text",
+   "В 1a пример 1–C уже дан; остальные восемь названий сопоставляются по тексту."
+  ],
+  "85": [
+   "review",
+   80,
+   "text",
+   "1b — открытая проверка в классе; 2 — picture dictionary, изображения типов фильмов в текстовом извлечении отсутствуют."
+  ]
+ },
+ "topics": [
+  {
+   "key": "film_types",
+   "page": 85,
+   "lang": "en",
+   "title": "Types of films",
+   "term": "film type",
+   "definition": "A category for describing the kind of story a film tells, such as a horror or detective film.",
+   "brief": "Film types help describe a story. A horror film scares you; a detective film follows a detective solving a crime.",
+   "detail": "If the story is about love, the book calls it romantic. If it is about planets, stars and aliens, it is science fiction. A story with dragons or elves is fantasy. Don’t choose a type just from one character; use the main story. Check your choice by comparing the story with the short descriptions in the next exercise.",
+   "hint": "What is the main story about, and what does it make the viewer expect?",
+   "hint2": "Compare the plot with the descriptions of horror, romantic, science-fiction, fantasy and detective films.",
+   "guide": "Summarize the story in one sentence. Match its main idea to the descriptions, then check whether another type fits more closely."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "81.2-81.5"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 1. What’s on TV?",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Speak about the television programmes you and your family like.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes personal and family preferences using programme names.",
+     "review": "Open pair discussion. Check that the learner names programmes and says who likes them."
+    }
+   ],
+   "id": "B04p081l002s1",
+   "part_estimate": 1,
+   "pdf": 81
+  },
+  {
+   "ref": [
+    "81.6-81.7"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "81.8-81.15",
+    "82.2-82.27"
+   ],
+   "section": "Lesson 1. What’s on TV?",
+   "topic": "tv_programmes",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 81,
+     "label": "Interviews about favourite television programmes",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the interviews and say which television programme types the speakers do not mention.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on which programme types are mentioned in the recording.",
+     "review": "The audio is unavailable. Although related interviews are printed for exercise 2b, check whether they match the recording before listing unmentioned programme types."
+    }
+   ],
+   "id": "B04p081l006s1",
+   "part_estimate": 1,
+   "pdf": 81
+  },
+  {
+   "ref": [
+    "81.8-81.15"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "81.8-81.15",
+    "82.2-82.27"
+   ],
+   "section": "Lesson 1. What’s on TV?",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Read the interviews and say which TV channel Jenny likes.",
+     "kind": "short",
+     "options": [],
+     "a": "Discovery Channel",
+     "accept": [],
+     "why": "Jenny says she likes Discovery Channel.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Read the interviews and say which TV channel Fred likes.",
+     "kind": "short",
+     "options": [],
+     "a": "The Music Channel",
+     "accept": [
+      "Music Channel"
+     ],
+     "why": "Fred says he likes The Music Channel.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Read the interviews and say which TV channel Greg and Meg like.",
+     "kind": "short",
+     "options": [],
+     "a": "The Children’s Channel",
+     "accept": [
+      "Children’s Channel",
+      "Children's Channel"
+     ],
+     "why": "The reporter says Greg and Meg like the Children’s Channel, and they agree.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Read the interviews and say which TV channel Jason likes.",
+     "kind": "short",
+     "options": [],
+     "a": "Euronews Channel",
+     "accept": [
+      "Euronews"
+     ],
+     "why": "Jason says he watches the news on Euronews Channel every morning.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Read the interviews and say which TV channel Lilian likes.",
+     "kind": "short",
+     "options": [],
+     "a": "The Cinema Channel",
+     "accept": [
+      "Cinema Channel"
+     ],
+     "why": "Lilian says The Cinema Channel is her favourite.",
+     "review": ""
+    }
+   ],
+   "id": "B04p081l008s1",
+   "part_estimate": 1,
+   "pdf": 81
+  },
+  {
+   "ref": [
+    "83.2-83.5"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "81.8-81.15",
+    "82.2-82.27"
+   ],
+   "section": "Lesson 1. What’s on TV?",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Student 1 says what they remember about Jenny, Greg and Meg. Student 2 says what they remember about Fred, Jason and Lilian.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners recall and report details from the interviews.",
+     "review": "Open speaking task. Check recalled programme and channel details against the interviews."
+    }
+   ],
+   "id": "B04p083l002s1",
+   "part_estimate": 1,
+   "pdf": 83
+  },
+  {
+   "ref": [
+    "83.6-83.7"
+   ],
+   "slot": 1,
+   "number": "2d",
+   "shared": [
+    "81.8-81.15",
+    "82.2-82.27"
+   ],
+   "section": "Lesson 1. What’s on TV?",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Rank the channels from the interviews. Choose the best and worst channels for you.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The ranking and choice depend on the learner’s preferences.",
+     "review": "Open personal response. Check that the learner ranks channels from the interviews and gives their own best and worst choices."
+    }
+   ],
+   "id": "B04p083l006s1",
+   "part_estimate": 1,
+   "pdf": 83
+  },
+  {
+   "ref": [
+    "83.8-83.16"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 1. What’s on TV?",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Choose the odd one out and explain why: Eurosport, a talent show, a music programme, a music quiz.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The group contrasts a TV channel with programme types, but learners may justify another grouping.",
+     "review": "Open classification task. Check whether the learner gives a coherent reason for the selected item."
+    },
+    {
+     "label": "3",
+     "q": "Choose the odd one out and explain why: a documentary, a nature programme, a film, the news.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "More than one grouping may be reasonable depending on the distinction the learner explains.",
+     "review": "Open classification task. Check the reasoning and whether it consistently distinguishes the selected item."
+    },
+    {
+     "label": "4",
+     "q": "Choose the odd one out and explain why: a film, the news, a cartoon, a film for children.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner must explain the category used to identify the odd item.",
+     "review": "Open classification task. Check that the explanation supports the selected item."
+    }
+   ],
+   "id": "B04p083l008s1",
+   "part_estimate": 1,
+   "pdf": 83
+  },
+  {
+   "ref": [
+    "83.17-83.22"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 1. What’s on TV?",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Speak about your favourite and least favourite TV channels and programmes.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner expresses personal likes and dislikes about channels and programmes.",
+     "review": "Open pair discussion. Check that the learner names a favourite and a least favourite and communicates a reason or opinion."
+    }
+   ],
+   "id": "B04p083l017s1",
+   "part_estimate": 1,
+   "pdf": 83
+  },
+  {
+   "ref": [
+    "83.23-83.28"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "83.17-83.22"
+   ],
+   "section": "Lesson 1. What’s on TV?",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write about your partner’s favourite and least favourite TV channels and programmes.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner reports a partner’s preferences in writing.",
+     "review": "Open writing task. Check that the response reflects the partner’s answers and distinguishes favourite from least favourite."
+    }
+   ],
+   "id": "B04p083l023s1",
+   "part_estimate": 1,
+   "pdf": 83
+  },
+  {
+   "ref": [
+    "84.3-84.5",
+    "84.8-84.30"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 2. Films for you and me",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Match the title beginning “The Adventures” with its ending.",
+     "kind": "short",
+     "options": [],
+     "a": "of Sherlock Holmes",
+     "accept": [
+      "D",
+      "The Adventures of Sherlock Holmes"
+     ],
+     "why": "The complete title is The Adventures of Sherlock Holmes.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Match the title beginning “The Lord of the” with its ending.",
+     "kind": "short",
+     "options": [],
+     "a": "Rings",
+     "accept": [
+      "B",
+      "The Lord of the Rings"
+     ],
+     "why": "The complete title is The Lord of the Rings.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Match “Spy” with its ending.",
+     "kind": "short",
+     "options": [],
+     "a": "Kids",
+     "accept": [
+      "F",
+      "Spy Kids"
+     ],
+     "why": "The complete title is Spy Kids.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Match the title beginning “Mr Bean’s” with its ending.",
+     "kind": "short",
+     "options": [],
+     "a": "Holiday",
+     "accept": [
+      "G",
+      "Mr Bean’s Holiday"
+     ],
+     "why": "The complete title is Mr Bean’s Holiday.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Match the title beginning “The Fifth” with its ending.",
+     "kind": "short",
+     "options": [],
+     "a": "Element",
+     "accept": [
+      "H",
+      "The Fifth Element"
+     ],
+     "why": "The complete title is The Fifth Element.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Match the title beginning “The Pirates” with its ending.",
+     "kind": "short",
+     "options": [],
+     "a": "of the Caribbean",
+     "accept": [
+      "A",
+      "The Pirates of the Caribbean"
+     ],
+     "why": "The complete title is The Pirates of the Caribbean.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Match “Monster” with its ending.",
+     "kind": "short",
+     "options": [],
+     "a": "House",
+     "accept": [
+      "I",
+      "Monster House"
+     ],
+     "why": "The complete title is Monster House.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Match “Romeo” with its ending.",
+     "kind": "short",
+     "options": [],
+     "a": "and Juliet",
+     "accept": [
+      "E",
+      "Romeo and Juliet"
+     ],
+     "why": "The complete title is Romeo and Juliet.",
+     "review": ""
+    }
+   ],
+   "id": "B04p084l003s1",
+   "part_estimate": 1,
+   "pdf": 84
+  },
+  {
+   "ref": [
+    "85.2-85.3"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "84.3-84.30"
+   ],
+   "section": "Lesson 2. Films for you and me",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Check the title matches as a class. Say how many titles your group made correctly and which group is the film expert.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on each group’s work and the class comparison.",
+     "review": "Open class activity. Check each group against the title matches; the winning group depends on class results."
+    }
+   ],
+   "id": "B04p085l002s1",
+   "part_estimate": 1,
+   "pdf": 85
+  }
+ ]
+}
