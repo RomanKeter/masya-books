@@ -1,0 +1,547 @@
+{
+ "batch": "B04-015-018",
+ "pages": {
+  "15": [
+   "review",
+   10,
+   "text",
+   "3b зависит от выделения слов жирным, которое не сохранилось; 3c требует изображений с датами; 4–5 — открытые устные задания, таблица слов для 5 не сохраняет структуру."
+  ],
+  "16": [
+   "review",
+   11,
+   "text",
+   "6–7 — устный опрос и личный текст; 1a–1b связаны с чантом, аудиозапись отсутствует."
+  ],
+  "17": [
+   "review",
+   12,
+   "text",
+   "1c — грамматическая таблица, её раскладка не сохранена; 1d — устное исполнение чанту; 2a — открытая игра-угадывание."
+  ],
+  "18": [
+   "review",
+   13,
+   "text",
+   "2b — устное парное задание с табличными данными; 2c продолжено на странице 19 и опирается на таблицу с отметками. Проверить таблицу при просмотре оригинала."
+  ]
+ },
+ "topics": [
+  {
+   "key": "negative_be",
+   "page": 17,
+   "lang": "en",
+   "title": "Negative sentences with was and were",
+   "term": "negative form",
+   "definition": "A negative form says that something was not true or did not happen.",
+   "brief": "To say where someone was not, use wasn’t or weren’t. Say “I wasn’t at the seaside” or “We weren’t at the seaside.”",
+   "detail": "Find the subject first. Use wasn’t with I, he, she or it: “She wasn’t at home.” Use weren’t with we, you or they: “They weren’t at the zoo.” The longer forms are was not and were not. A common mistake is “They wasn’t”. Check by saying “They were not” and then shorten it to “They weren’t.”",
+   "hint": "Who is the sentence about? Is it one person or more than one?",
+   "hint2": "Choose wasn’t for I, he, she or it. Choose weren’t for we, you or they.",
+   "guide": "Try a different sentence: “My friends ___ at school yesterday.” Expand the negative form to was not or were not. Choose the form that agrees with the subject, then shorten it again."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "15.2-15.2"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "14.12-14.20"
+   ],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read exercise 3a again and guess the words printed in bold.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner uses context to infer words highlighted in the three texts.",
+     "review": "The bold formatting is absent from the text layer, so the target words cannot be identified."
+    }
+   ],
+   "id": "B04p015l002s1",
+   "part_estimate": 1,
+   "pdf": 15
+  },
+  {
+   "ref": [
+    "15.3-15.4"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [
+    "14.12-14.20"
+   ],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 15,
+     "label": "Pictures for matching dates to Mikita’s texts",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read and match the dates to the pictures. Say where Mikita was on those days.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner connects the dates in exercise 3a with pictures and says where Mikita was.",
+     "review": "The pictures are not present in the text layer, so the date-to-picture matches cannot be established."
+    }
+   ],
+   "id": "B04p015l003s1",
+   "part_estimate": 1,
+   "pdf": 15
+  },
+  {
+   "ref": [
+    "15.5-15.6"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the “I remember” game. Say where you were yesterday, last week, last month or two weeks ago.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a personal answer using a past time expression.",
+     "review": "Open speaking activity with personal answers. A reviewer should assess whether the place and time expression form a clear answer."
+    }
+   ],
+   "id": "B04p015l005s1",
+   "part_estimate": 1,
+   "pdf": 15
+  },
+  {
+   "ref": [
+    "15.7-15.40"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [
+    {
+     "type": "table",
+     "page": 15,
+     "label": "Family words, was/were, places and past time expressions for the Last sentence game",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "In pairs, play the “Last sentence” game and speak about your family. The model says “My mum was in the country last Sunday” and “My brothers were at summer camp in June.” Use the family words, was/were, places and time expressions listed on the page.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners create sentences by combining a family member, a place and a past time expression.",
+     "review": "Open pair activity. The text layer does not preserve the phrase-bank layout, and learner responses vary."
+    }
+   ],
+   "id": "B04p015l007s1",
+   "part_estimate": 1,
+   "pdf": 15
+  },
+  {
+   "ref": [
+    "16.2-16.6"
+   ],
+   "slot": 1,
+   "number": "6",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Carry out a class survey: “Where were you in summer?” Ask where classmates were in June, July and August. Find the most popular places for summer holidays.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Answers depend on the classmates’ responses. The learner summarizes the results of a survey.",
+     "review": "Open class survey. A reviewer should assess that the questions cover the summer months and the conclusion reflects collected responses."
+    }
+   ],
+   "id": "B04p016l002s1",
+   "part_estimate": 1,
+   "pdf": 16
+  },
+  {
+   "ref": [
+    "16.7-16.8"
+   ],
+   "slot": 1,
+   "number": "7",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write about your summer months.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal writing task with many possible answers.",
+     "review": "Open writing task. A reviewer should assess relevant details and appropriate use of the past forms studied in the lesson."
+    }
+   ],
+   "id": "B04p016l007s1",
+   "part_estimate": 1,
+   "pdf": 16
+  },
+  {
+   "ref": [
+    "16.10-16.24",
+    "17.2-17.9"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "past_be",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 16,
+     "label": "Chant “Where were you in summer?” recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the chant “Where were you in summer?” and say where the children were.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner listens for the places where the children spent the summer.",
+     "review": "The recording is unavailable. The printed chant provides text but cannot confirm listening comprehension."
+    }
+   ],
+   "id": "B04p016l010s1",
+   "part_estimate": 1,
+   "pdf": 16
+  },
+  {
+   "ref": [
+    "16.13-16.14",
+    "16.15-16.24",
+    "17.2-17.9"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "past_be",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 16,
+     "label": "Chant “Where were you in summer?” recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read the chant. It asks where someone was in summer, who they were with, when they were there, what the weather was like and how it was there.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The activity combines listening and reading aloud using the printed dialogue.",
+     "review": "The audio model is unavailable, so pronunciation and the listening component require a reviewer."
+    }
+   ],
+   "id": "B04p016l013s1",
+   "part_estimate": 1,
+   "pdf": 16
+  },
+  {
+   "ref": [
+    "17.10-17.23"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "negative_be",
+   "assets": [
+    {
+     "type": "table",
+     "page": 17,
+     "label": "Grammar table for negative sentences with was/were",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the grammar table for negative sentences with be in the Past Simple. The printed examples use was not and were not with the phrase “at the seaside.”",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The grammar table contrasts subjects with was not or were not.",
+     "review": "The columns and blank positions are not preserved. Check the original table before determining its expected matches."
+    }
+   ],
+   "id": "B04p017l010s1",
+   "part_estimate": 1,
+   "pdf": 17
+  },
+  {
+   "ref": [
+    "17.24-17.24"
+   ],
+   "slot": 1,
+   "number": "1d",
+   "shared": [
+    "16.15-16.24",
+    "17.2-17.9"
+   ],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "negative_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say the chant.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner says the chant printed in exercises 1a–1b.",
+     "review": "Oral performance requires a human assessment of pronunciation and intelligibility."
+    }
+   ],
+   "id": "B04p017l024s1",
+   "part_estimate": 1,
+   "pdf": 17
+  },
+  {
+   "ref": [
+    "17.25-17.30",
+    "18.2-18.5"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "negative_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play a guessing game. Use negative sentences about places where a character was not. Ask “Were you in Minsk?” and guess whether the character is Jimmy, Sally or Misha. The model guesses Misha.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a pair speaking game with a character to guess and questions about past locations.",
+     "review": "Open pair activity. The complete character information and speaking criteria are not provided in the text layer."
+    }
+   ],
+   "id": "B04p017l025s1",
+   "part_estimate": 1,
+   "pdf": 17
+  },
+  {
+   "ref": [
+    "18.6-18.37"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "past_be",
+   "assets": [
+    {
+     "type": "table",
+     "page": 18,
+     "label": "Character-by-place table with check and cross marks",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Take turns saying where the characters were or were not yesterday. Use the table for Mike and Liz, Mrs Read and Mikita with the zoo, circus, park, party and library.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners use the table’s check and cross marks to make positive and negative sentences.",
+     "review": "The row and column alignment of the table marks should be visually checked before using the information."
+    }
+   ],
+   "id": "B04p018l006s1",
+   "part_estimate": 1,
+   "pdf": 18
+  },
+  {
+   "ref": [
+    "18.38-18.43",
+    "19.2-19.5"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "18.10-18.37"
+   ],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "past_be",
+   "assets": [
+    {
+     "type": "table",
+     "page": 18,
+     "label": "Character-by-place table with check and cross marks",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: Mike and Liz ___ in the park.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table marks the park for Mike and Liz.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    },
+    {
+     "label": "2",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: They ___ at the zoo.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table marks the zoo for Mike and Liz.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    },
+    {
+     "label": "3",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: They ___ at a party or at the library.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table crosses the party and library for Mike and Liz.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    },
+    {
+     "label": "4a",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: Mrs Read ___ at the circus.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table crosses the circus for Mrs Read.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    },
+    {
+     "label": "4b",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: Mrs Read ___ at the library.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table marks the library for Mrs Read.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    },
+    {
+     "label": "5",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: Mrs Read, Mike and Liz ___ in the park.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table marks the park for Mrs Read, Mike and Liz.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    },
+    {
+     "label": "6a",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: Mikita ___ in the park.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table crosses the park for Mikita.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    },
+    {
+     "label": "6b",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: Mikita ___ at the circus.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table marks the circus for Mikita.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    },
+    {
+     "label": "6c",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: Mikita ___ at a party.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table marks the party for Mikita.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    },
+    {
+     "label": "7",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: Mikita and Mrs Read ___ at the zoo.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table crosses the zoo for Mikita and Mrs Read.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    },
+    {
+     "label": "8",
+     "q": "Complete the sentence with was, were, wasn’t or weren’t: Mike, Liz and Mikita ___ at the library.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table crosses the library for Mike and Liz and Mikita.",
+     "review": "The answer depends on the table marks. Their row and column alignment has not been visually verified, so the expected form remains unconfirmed."
+    }
+   ],
+   "id": "B04p018l038s1",
+   "part_estimate": 1,
+   "pdf": 18
+  }
+ ]
+}
