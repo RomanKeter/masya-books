@@ -1,0 +1,294 @@
+{
+ "batch": "B04-163-166",
+ "pages": {
+  "163": [
+   "tasks",
+   9,
+   "text",
+   "2b — сравнение приёмов пищи Майка и Микиты; 2c — сравнение с питанием в семье ученика."
+  ],
+  "164": [
+   "tasks",
+   10,
+   "text",
+   "3a–3b — личный рассказ и текст о питании в семье; 1a — аудиоигра с тремя пропусками; отдельная подпись сообщает о cloze test, но не содержит инструкции."
+  ],
+  "165": [
+   "review",
+   11,
+   "text",
+   "1b — справочная грамматическая таблица There is/There are, без отдельного задания на этой странице; требуется проверить макет таблицы."
+  ],
+  "166": [
+   "tasks",
+   12,
+   "text",
+   "1c — устная игра с учителем; 2a — описание еды в холодильниках по отсутствующим иллюстрациям."
+  ]
+ },
+ "topics": [
+  {
+   "key": "there_is_are",
+   "page": 165,
+   "lang": "en",
+   "title": "There is and There are",
+   "term": "There is / There are",
+   "definition": "Use there is with one countable item or an uncountable noun, and there are with plural countable nouns.",
+   "brief": "Imagine looking at a table. You can say “There’s a sweet” for one sweet, “There are some sweets” for several, and “There’s some jam” for jam. The verb changes to match the noun.",
+   "detail": "For a singular countable noun, use “There is a sweet” and ask “Is there a sweet?” Short answers are “Yes, there is” and “No, there isn’t.” For plural countable nouns, use “There are some sweets” and ask “Are there any sweets?” For an uncountable noun, use “There is some jam” and “Is there any jam?” Negative forms include “There isn’t any jam” and “There are no sweets.” Check whether the noun is singular, plural or uncountable before choosing is or are.",
+   "hint": "Is the food one item, more than one, or an amount you do not count as separate pieces?",
+   "hint2": "Choose is for a singular or uncountable noun and are for a plural noun.",
+   "guide": "Try one sweet, several sweets and some jam. Make a positive sentence, a question and a negative sentence for each. Check that is/are and a/some/any match the noun."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "163.20-163.25"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "162.2-162.17",
+    "163.2-163.19"
+   ],
+   "section": "Lesson 2. Meals in Britain",
+   "topic": "meals_in_britain",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Compare Mike’s and Mikita’s meals. Are they very different?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner compares details from both meal descriptions; different comparisons may be valid if they use the texts.",
+     "review": "Check that the response uses accurate details about both Mike’s and Mikita’s meals and states at least one similarity or difference."
+    }
+   ],
+   "id": "B04p163l020s1",
+   "part_estimate": 2,
+   "pdf": 163
+  },
+  {
+   "ref": [
+    "163.26-163.31"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "163.2-163.19"
+   ],
+   "section": "Lesson 2. Meals in Britain",
+   "topic": "meals_in_britain",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Compare the meals in Mikita’s family with the meals in your family.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner compares the printed example with personal family routines.",
+     "review": "Check that the response compares at least one meal or food from Mikita’s story with the learner’s own family."
+    }
+   ],
+   "id": "B04p163l026s1",
+   "part_estimate": 2,
+   "pdf": 163
+  },
+  {
+   "ref": [
+    "164.2-164.3"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 2. Meals in Britain",
+   "topic": "meals_in_britain",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Tell Mike and Mrs Smith about meals in your family.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a personal oral description of family meals.",
+     "review": "Check that the learner mentions meals and gives relevant information about their family’s food or meal times."
+    }
+   ],
+   "id": "B04p164l002s1",
+   "part_estimate": 2,
+   "pdf": 164
+  },
+  {
+   "ref": [
+    "164.4-164.5"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 2. Meals in Britain",
+   "topic": "meals_in_britain",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write about meals in your family.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a personal description; details vary by family.",
+     "review": "Check that the text describes at least one meal and gives relevant food or meal-time details."
+    }
+   ],
+   "id": "B04p164l004s1",
+   "part_estimate": 2,
+   "pdf": 164
+  },
+  {
+   "ref": [
+    "164.7-164.22",
+    "165.2-165.7"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 3. Is there any food in the fridge?",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 164,
+     "label": "Rotty and Moldy's guessing-game conversation",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete the dialogue: “There’s a … in the box.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing food is the answer in the guessing-game recording.",
+     "review": "The recording is not included. Check the spoken answer before filling the blank; the text alone does not identify the food."
+    },
+    {
+     "label": "2",
+     "q": "Complete the dialogue: “There are some … in the basket.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing food is the answer in the guessing-game recording.",
+     "review": "The recording is not included. Check the spoken answer before filling the blank; the text alone does not identify the food."
+    },
+    {
+     "label": "3",
+     "q": "Complete the dialogue: “There’s some … in the cup.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing food is the answer in the guessing-game recording.",
+     "review": "The recording is not included. Check the spoken answer before filling the blank; the text alone does not identify the food."
+    }
+   ],
+   "id": "B04p164l007s1",
+   "part_estimate": 2,
+   "pdf": 164
+  },
+  {
+   "ref": [
+    "164.27-164.27"
+   ],
+   "slot": 1,
+   "number": "",
+   "shared": [],
+   "section": "Lesson 2. Meals in Britain",
+   "topic": "meals_in_britain",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Meals in Britain (cloze test on vocabulary).",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The page names a cloze test but gives no visible directions or text to complete.",
+     "review": "Check the page image or accompanying material to determine whether this is a separate activity and where its cloze text appears."
+    }
+   ],
+   "id": "B04p164l027s1",
+   "part_estimate": 2,
+   "pdf": 164
+  },
+  {
+   "ref": [
+    "166.12-166.13"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [],
+   "section": "Lesson 3. Is there any food in the fridge?",
+   "topic": "there_is_are",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play a guessing game with your teacher. Guess what food the teacher has got.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner asks questions and makes guesses about food the teacher has.",
+     "review": "Check that the learner takes part in the guessing game and uses suitable questions about food."
+    }
+   ],
+   "id": "B04p166l012s1",
+   "part_estimate": 2,
+   "pdf": 166
+  },
+  {
+   "ref": [
+    "166.14-166.23"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 3. Is there any food in the fridge?",
+   "topic": "there_is_are",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 166,
+     "label": "Five fridges with food for the description task",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the pictures and take turns answering: What is there in the fridges?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task asks learners to describe food in numbered fridges, but the illustrations are absent from the text extract.",
+     "review": "Check the page image to identify the contents of fridges 1–5 before preparing answers."
+    }
+   ],
+   "id": "B04p166l014s1",
+   "part_estimate": 2,
+   "pdf": 166
+  }
+ ]
+}
