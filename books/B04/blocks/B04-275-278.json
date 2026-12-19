@@ -1,0 +1,410 @@
+{
+ "batch": "B04-275-278",
+ "pages": {
+  "275": [
+   "tasks",
+   121,
+   "text",
+   "1b — аудио-проверка интервью; 2a зависит от отсутствующего поля настольной игры; 2b — пересказать поездку классу."
+  ],
+  "276": [
+   "tasks",
+   122,
+   "text",
+   "2c–3b — интервью и рассказы о поездке; 1 — сопоставить дневник Джейн с отсутствующими картинками."
+  ],
+  "277": [
+   "carry",
+   123,
+   "text",
+   "Продолжение дневника Джейн из exercise 1 на странице 276; отдельного упражнения на странице нет."
+  ],
+  "278": [
+   "tasks",
+   124,
+   "text",
+   "2 — true/false по дневнику; 3 — пять вопросов с выбором по тому же тексту."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "275.2-275.3"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 6. Interview about a trip",
+   "topic": "past_wh_do",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 275,
+     "label": "interview answer check",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and check the completed interview.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise asks learners to check their answers against an audio recording.",
+     "review": "The recording is unavailable; do not infer audio feedback."
+    }
+   ],
+   "id": "B04p275l002s1",
+   "part_estimate": 2,
+   "pdf": 275
+  },
+  {
+   "ref": [
+    "275.4-275.50"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 6. Interview about a trip",
+   "topic": "past_wh_do",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 275,
+     "label": "trip interview board game",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the board game and make up a trip by following the interview prompts and choices.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The game depends on the board layout and the route through its prompts.",
+     "review": "The board layout is not represented in the extracted text; inspect the printed page before playing or scoring."
+    }
+   ],
+   "id": "B04p275l004s1",
+   "part_estimate": 2,
+   "pdf": 275
+  },
+  {
+   "ref": [
+    "275.51-275.52"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "275.6-275.50"
+   ],
+   "section": "Lesson 6. Interview about a trip",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Remember the sentences from the game and tell the class about your trip. Let classmates decide if it was funny.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner retells the trip generated in the board game.",
+     "review": "Open speaking task; assess a coherent retelling. The class decides whether it was funny."
+    }
+   ],
+   "id": "B04p275l051s1",
+   "part_estimate": 2,
+   "pdf": 275
+  },
+  {
+   "ref": [
+    "276.2-276.3"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [],
+   "section": "Lesson 6. Interview about a trip",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play an interview with a famous traveller.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner asks and answers questions about a traveller’s trip.",
+     "review": "Open role-play; accept different travellers and coherent past-tense interview answers."
+    }
+   ],
+   "id": "B04p276l002s1",
+   "part_estimate": 2,
+   "pdf": 276
+  },
+  {
+   "ref": [
+    "276.4-276.5"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 6. Interview about a trip",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Tell your classmate about your most interesting trip.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes a trip and gives relevant details.",
+     "review": "Personal or remembered trip; accept different experiences and assess clarity."
+    }
+   ],
+   "id": "B04p276l004s1",
+   "part_estimate": 2,
+   "pdf": 276
+  },
+  {
+   "ref": [
+    "276.6-276.7"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 6. Interview about a trip",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write about your most interesting trip.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The writing should describe a trip with relevant details in a clear sequence.",
+     "review": "Open personal writing; accept different experiences and assess understandable past-tense narration."
+    }
+   ],
+   "id": "B04p276l006s1",
+   "part_estimate": 2,
+   "pdf": 276
+  },
+  {
+   "ref": [
+    "276.9-276.35"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 7. A traveller’s diary",
+   "topic": "country_places",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 276,
+     "label": "pictures for Jane’s four diary entries",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read Jane’s diary and match the diary entries with the pictures.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task requires matching four diary entries to pictures.",
+     "review": "The pictures are absent from TURN; verify the diary-to-picture mapping in the printed book."
+    }
+   ],
+   "id": "B04p276l009s1",
+   "part_estimate": 2,
+   "pdf": 276
+  },
+  {
+   "ref": [
+    "278.11-278.17"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "276.13-276.32",
+    "277.2-277.19"
+   ],
+   "section": "Lesson 7. A traveller’s diary",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "True or false: “Jane made friends with two girls on the ship.”",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "On the ship she made friends with two dolphins.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "True or false: “Jane went to Australia in July.”",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "The first diary entry is dated Tuesday, July 7, and says her family is going to Australia.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "True or false: “She travelled to India by ship.”",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "Jane says she travelled to India by plane.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "True or false: “Jane went to the café in summer.”",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "The July 25 entry says they are going to a café for dinner.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "True or false: “Jane visited London on 2nd August.”",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "On Sunday, August 3, Jane says they are going to London tomorrow.",
+     "review": ""
+    }
+   ],
+   "id": "B04p278l011s1",
+   "part_estimate": 2,
+   "pdf": 278
+  },
+  {
+   "ref": [
+    "278.18-278.37"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "276.13-276.32",
+    "277.2-277.19"
+   ],
+   "section": "Lesson 7. A traveller’s diary",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Jane went to Britain by …",
+     "kind": "single",
+     "options": [
+      "plane.",
+      "car.",
+      "train."
+     ],
+     "a": "car.",
+     "accept": [],
+     "why": "The diary says the trip through northern Britain was by car.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Jane’s hotel in Belarus was opposite the …",
+     "kind": "single",
+     "options": [
+      "post office.",
+      "police office.",
+      "shopping centre."
+     ],
+     "a": "post office.",
+     "accept": [],
+     "why": "The Belarus entry says the hotel was opposite the post office.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Jane got a big … as a prize in the quiz show.",
+     "kind": "single",
+     "options": [
+      "dolphin",
+      "cheetah",
+      "beaver"
+     ],
+     "a": "cheetah",
+     "accept": [],
+     "why": "Jane says she got a big toy cheetah.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Jane rode a camel in …",
+     "kind": "single",
+     "options": [
+      "Britain.",
+      "India.",
+      "Australia."
+     ],
+     "a": "India.",
+     "accept": [],
+     "why": "The India entry says she rode a camel at the amusement park.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Jane saw a … in Britain.",
+     "kind": "single",
+     "options": [
+      "bison",
+      "wild boar",
+      "deer"
+     ],
+     "a": "deer",
+     "accept": [],
+     "why": "The diary says she saw a deer in northern Britain.",
+     "review": ""
+    }
+   ],
+   "id": "B04p278l018s1",
+   "part_estimate": 2,
+   "pdf": 278
+  }
+ ]
+}
