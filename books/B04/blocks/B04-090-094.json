@@ -1,0 +1,511 @@
+{
+ "batch": "B04-090-094",
+ "pages": {
+  "90": [
+   "review",
+   85,
+   "text",
+   "5a зависит от отсутствующего аудио; 5b–5d — открытые личные задания."
+  ],
+  "91": [
+   "review",
+   86,
+   "text",
+   "1 — picture dictionary выражений времени; 2a — chant, для которого отсутствует аудио."
+  ],
+  "92": [
+   "review",
+   87,
+   "text",
+   "2b зависит от отсутствующих изображений часов; 3a–3b используют текстовую телепрограмму на страницах 92–93."
+  ],
+  "93": [
+   "carry",
+   88,
+   "text",
+   "Продолжение TV guide из упражнения 3a на странице 92."
+  ],
+  "94": [
+   "review",
+   89,
+   "text",
+   "В 3c пункт 1 тип фильма для Captain Marvel прямо не указан; в 1a некоторые типы программ нельзя определить только по названию."
+  ]
+ },
+ "topics": [
+  {
+   "key": "telling_time",
+   "page": 91,
+   "lang": "en",
+   "title": "What time is it?",
+   "term": "past / to",
+   "definition": "In a clock time, past tells how many minutes have gone after the hour; to tells how many minutes remain before the next hour.",
+   "brief": "Say “five past six” for 6:05 and “quarter to seven” for 6:45. Use “o’clock” for an exact hour and “half past” for 30 minutes after it.",
+   "detail": "At 6:05, five minutes have passed since six, so say “five past six.” At 6:45, fifteen minutes remain until seven, so say “quarter to seven.” Don’t confuse quarter past with quarter to. Check by locating the next full hour on a clock face.",
+   "hint": "Are the minutes after the hour, or how many minutes until the next hour?",
+   "hint2": "For minutes 1–30, count from the current hour; for minutes after 30, count how many remain until the next hour.",
+   "guide": "Find the hour hand and minute hand. Decide whether to count from the current hour or back from the next one. Say the minutes with past or to, then check that the time matches the clock."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "90.2-90.4"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [],
+   "section": "Lesson 3. Do you like comedies? – I love them.",
+   "topic": "tv_programmes",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 90,
+     "label": "Conversation about television and films with Mike, Liz and Elfin",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to Mike, Liz and Elfin talking about TV. Say what the children like watching, what they do not like, and why.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answers depend on the children’s preferences and reasons in the recording.",
+     "review": "The audio is not present in the text extract. Check the recording before filling in what each child likes, dislikes and why."
+    }
+   ],
+   "id": "B04p090l002s1",
+   "part_estimate": 1,
+   "pdf": 90
+  },
+  {
+   "ref": [
+    "90.5-90.6"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [
+    "90.13-90.20"
+   ],
+   "section": "Lesson 3. Do you like comedies? – I love them.",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Talk about TV programmes and films that both partners love, like, don’t mind or hate. Use exercise 1 as a model.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners compare personal preferences and use suitable opinion words.",
+     "review": "Open pair discussion. Check that both learners express preferences and report shared likes or dislikes."
+    }
+   ],
+   "id": "B04p090l005s1",
+   "part_estimate": 1,
+   "pdf": 90
+  },
+  {
+   "ref": [
+    "90.7-90.9"
+   ],
+   "slot": 1,
+   "number": "5c",
+   "shared": [
+    "90.5-90.6"
+   ],
+   "section": "Lesson 3. Do you like comedies? – I love them.",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Report your pair’s shared TV and film preferences to the class.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The report summarizes what both partners like and the reason they give.",
+     "review": "Open speaking task. Check that the report reflects the pair’s discussion and gives a relevant reason."
+    }
+   ],
+   "id": "B04p090l007s1",
+   "part_estimate": 1,
+   "pdf": 90
+  },
+  {
+   "ref": [
+    "90.10-90.12"
+   ],
+   "slot": 1,
+   "number": "5d",
+   "shared": [],
+   "section": "Lesson 3. Do you like comedies? – I love them.",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write six to eight sentences about your favourite TV programmes and films.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes about personal preferences.",
+     "review": "Open writing task. Check that there are six to eight sentences and that they describe favourite TV programmes or films."
+    }
+   ],
+   "id": "B04p090l010s1",
+   "part_estimate": 1,
+   "pdf": 90
+  },
+  {
+   "ref": [
+    "91.6-91.21"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 4. What time is it?",
+   "topic": "telling_time",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 91,
+     "label": "Chant “What time is it?”",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and say the chant “What time is it?” It practises expressions including quarter to three, quarter past three, five past six, six o’clock, ten to seven, twenty to seven, half past six and quarter past six.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner follows and says a chant practising clock-time expressions.",
+     "review": "The chant text is present but the audio is unavailable. Check pronunciation and rhythm against the recording if needed."
+    }
+   ],
+   "id": "B04p091l006s1",
+   "part_estimate": 1,
+   "pdf": 91
+  },
+  {
+   "ref": [
+    "92.6-92.6"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "91.7-91.23"
+   ],
+   "section": "Lesson 4. What time is it?",
+   "topic": "telling_time",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 92,
+     "label": "Clock pictures to match with written times",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Match the pictures with the times.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The matching depends on reading the clock faces.",
+     "review": "The clock pictures are absent from the text extract. Check each face before recording the matches."
+    }
+   ],
+   "id": "B04p092l006s1",
+   "part_estimate": 1,
+   "pdf": 92
+  },
+  {
+   "ref": [
+    "92.7-92.8"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "92.12-92.23",
+    "93.2-93.28"
+   ],
+   "section": "Lesson 4. What time is it?",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Read the TV guide. What programme is Sportsworld, shown at 1.15 p.m.?",
+     "kind": "short",
+     "options": [],
+     "a": "A sports programme",
+     "accept": [
+      "Sports programme"
+     ],
+     "why": "The listing says it is table tennis from London.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Read the TV guide. What programme is the 2.00 p.m. listing about gorillas in Africa?",
+     "kind": "short",
+     "options": [],
+     "a": "A documentary",
+     "accept": [
+      "A nature programme",
+      "A documentary about gorillas"
+     ],
+     "why": "The schedule labels the programme “Documentary” and gives Gorillas in Africa as its subject.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Read the TV guide. What programme is Britain’s Got Talent, shown at 2.40 p.m.?",
+     "kind": "short",
+     "options": [],
+     "a": "A talent show",
+     "accept": [],
+     "why": "The title and description identify a talent show featuring people of all ages.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Read the TV guide. What programme is Toy Story 4, shown at 3.05 p.m.?",
+     "kind": "short",
+     "options": [],
+     "a": "A cartoon",
+     "accept": [],
+     "why": "Toy Story 4 is presented as a story about old and new friends and belongs to the cartoon category used in the lesson.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Read the TV guide. What programme is Superquiz, shown at 4.50 p.m.?",
+     "kind": "short",
+     "options": [],
+     "a": "A quiz show",
+     "accept": [],
+     "why": "The title and description identify it as a quiz show for the family.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Read the TV guide. What programme is Six O’Clock News, shown at 6.00 p.m.?",
+     "kind": "short",
+     "options": [],
+     "a": "The news",
+     "accept": [
+      "A news programme"
+     ],
+     "why": "The listing says Tim Brown presents daily world and home news.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Read the TV guide. What type of film is The Golden Compass, shown at 6.45 p.m.?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The description mentions a parallel world but does not specify a film type.",
+     "review": "The text alone does not settle whether the intended type is fantasy or science fiction. Check the intended category before answering."
+    },
+    {
+     "label": "9",
+     "q": "Read the TV guide. What type of film is Captain Marvel, shown at 8.45 p.m.?",
+     "kind": "short",
+     "options": [],
+     "a": "A superhero film",
+     "accept": [],
+     "why": "The schedule explicitly describes it as a superhero film.",
+     "review": ""
+    },
+    {
+     "label": "10",
+     "q": "Read the TV guide. What type of film is Dinosaurs come back, shown at 10.50 p.m.?",
+     "kind": "short",
+     "options": [],
+     "a": "A horror film",
+     "accept": [],
+     "why": "The schedule explicitly labels it a horror film.",
+     "review": ""
+    }
+   ],
+   "id": "B04p092l007s1",
+   "part_estimate": 1,
+   "pdf": 92
+  },
+  {
+   "ref": [
+    "92.9-92.11"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "92.12-92.23",
+    "93.2-93.28"
+   ],
+   "section": "Lesson 4. What time is it?",
+   "topic": "telling_time",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play a guessing game about what is on TV. Ask and answer what time it is, then say which programme is on.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners use time expressions and entries in the TV guide to guess the programme.",
+     "review": "Open pair game. Check that the clock-time answer and programme match the TV guide."
+    }
+   ],
+   "id": "B04p092l009s1",
+   "part_estimate": 1,
+   "pdf": 92
+  },
+  {
+   "ref": [
+    "94.2-94.8"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [
+    "92.12-92.23",
+    "93.2-93.28"
+   ],
+   "section": "Lesson 4. What time is it?",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Say true or false: “An action film is on at quarter to nine.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The programme at 8.45 is Captain Marvel, described as a superhero film, but the guide does not call it an action film.",
+     "review": "Check whether the textbook intends superhero film to count as an action film before marking this statement."
+    },
+    {
+     "label": "2",
+     "q": "Say true or false: “A TV show is on at quarter to five.”",
+     "kind": "short",
+     "options": [],
+     "a": "False",
+     "accept": [],
+     "why": "The listed TV show, Superquiz, starts at 4.50 p.m., ten minutes after quarter to five.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Say true or false: “A Disney cartoon is on at eleven o’clock.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [],
+     "why": "Peter Pan is listed at 11.00 a.m. and Disney Studio presents it.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Say true or false: “A horror film is on at five to seven.”",
+     "kind": "short",
+     "options": [],
+     "a": "False",
+     "accept": [],
+     "why": "The horror film is listed at 10.50 p.m.; at 6.45 p.m. The Golden Compass is on.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Say true or false: “The news is on at four o’clock.”",
+     "kind": "short",
+     "options": [],
+     "a": "False",
+     "accept": [],
+     "why": "Six O’Clock News is listed at 6.00 p.m., not 4.00 p.m.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Say true or false: “A talent show is on at twenty past three.”",
+     "kind": "short",
+     "options": [],
+     "a": "False",
+     "accept": [],
+     "why": "Britain’s Got Talent starts at 2.40 p.m., twenty to three.",
+     "review": ""
+    }
+   ],
+   "id": "B04p094l002s1",
+   "part_estimate": 1,
+   "pdf": 94
+  },
+  {
+   "ref": [
+    "94.9-94.11"
+   ],
+   "slot": 1,
+   "number": "3d",
+   "shared": [],
+   "section": "Lesson 4. What time is it?",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write an ideal TV guide for one day and give your channel a name.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner invents a schedule and channel name.",
+     "review": "Open writing task. Check that the learner gives a channel name and a coherent schedule for one day."
+    }
+   ],
+   "id": "B04p094l009s1",
+   "part_estimate": 1,
+   "pdf": 94
+  },
+  {
+   "ref": [
+    "94.13-94.28"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 5. I often watch nature programmes",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the programme titles and say what types of programmes they are: The Pink Panther, Cook with us, The Toy, Eight O’Clock News, Ten Questions, Jim Carrey in the Studio!, Superquiz, Best of the World Cup, Sing with us!, Twenty Questions, Six O’Clock News and Halloween. The model says The Pink Panther is a cartoon.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Several titles suggest a type, but the text extract does not provide definitions or visuals for every title, including The Toy and Jim Carrey in the Studio!.",
+     "review": "Check the source page and any accompanying picture or definition clues before classifying all the titles."
+    }
+   ],
+   "id": "B04p094l013s1",
+   "part_estimate": 1,
+   "pdf": 94
+  }
+ ]
+}
