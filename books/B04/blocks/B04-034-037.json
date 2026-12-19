@@ -1,0 +1,546 @@
+{
+ "batch": "B04-034-037",
+ "pages": {
+  "34": [
+   "carry",
+   29,
+   "text",
+   "Продолжение шести объявлений о лагерях и упражнения 1a со страницы 31."
+  ],
+  "35": [
+   "review",
+   30,
+   "text",
+   "1b–2b — устные и групповые задания; 3a–3c требуют аудиозаписей, а 3c продолжается на странице 36."
+  ],
+  "36": [
+   "review",
+   31,
+   "text",
+   "3c относится к аудиообъявлению из 3b; 4 — открытое творческое задание; 1 — групповая игра; 2a зависит от отсутствующего рассказа о Зубрёнке."
+  ],
+  "37": [
+   "review",
+   32,
+   "text",
+   "2b и 2c требуют аудиозаписи; 2d — открытый ответ; 3a требует девяти иллюстраций для упорядочивания."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "35.2-35.10"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "33.2-33.20",
+    "34.2-34.27"
+   ],
+   "section": "Lesson 7. Camps abroad",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "In pairs, tell each other about the camps you read about. Use your notes and the model. Listen to each other and answer questions about the camps: What do you like about each camp? Which of three camps is the best?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners exchange information from the six camp advertisements and give personal preferences.",
+     "review": "Open pair discussion. The camp information and preferences vary. A reviewer should assess relevant details and reasons."
+    }
+   ],
+   "id": "B04p035l002s1",
+   "part_estimate": 1,
+   "pdf": 35
+  },
+  {
+   "ref": [
+    "35.11-35.12"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "33.2-33.20",
+    "34.2-34.27"
+   ],
+   "section": "Lesson 7. Camps abroad",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Rank the six camps from 1, the camp you like most, to 6, the camp you like least.",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The ranking is a matter of personal preference.",
+     "review": "Open preference task. There is no single correct ranking."
+    }
+   ],
+   "id": "B04p035l011s1",
+   "part_estimate": 1,
+   "pdf": 35
+  },
+  {
+   "ref": [
+    "35.13-35.14"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "33.2-33.20",
+    "34.2-34.27"
+   ],
+   "section": "Lesson 7. Camps abroad",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work with a new partner. Speak about your three best camp choices from exercise 1c and explain your choice.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners explain personal preferences using the camps they ranked highest.",
+     "review": "Open pair speaking. A reviewer should assess whether each choice has a relevant explanation."
+    }
+   ],
+   "id": "B04p035l013s1",
+   "part_estimate": 1,
+   "pdf": 35
+  },
+  {
+   "ref": [
+    "35.15-35.16"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 7. Camps abroad",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Carry out a class survey. Write the answers on the board to the question “Which three camps are the most popular in our class?”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the class survey results.",
+     "review": "Open class survey. A reviewer should verify that the most popular camps reflect the responses collected."
+    }
+   ],
+   "id": "B04p035l015s1",
+   "part_estimate": 1,
+   "pdf": 35
+  },
+  {
+   "ref": [
+    "35.17-35.19"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "33.2-33.20",
+    "34.2-34.27"
+   ],
+   "section": "Lesson 7. Camps abroad",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 35,
+     "label": "Camp advertisement recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the camp advertisement and say which camp from exercise 1a it is about.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner identifies one of the six camps from a spoken advertisement.",
+     "review": "The advertisement recording is unavailable."
+    }
+   ],
+   "id": "B04p035l017s1",
+   "part_estimate": 1,
+   "pdf": 35
+  },
+  {
+   "ref": [
+    "35.20-35.27",
+    "36.2-36.3"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 7. Camps abroad",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 35,
+     "label": "Summer camp advertisement recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen again and complete the advertisement. It asks whether you like summer …, enjoy being active and like …; invites you to … Summer Camp; asks you to do …, make new … and enjoy your …; and gives the camp’s operating dates from … June till … August.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The blanks are completed from details in the spoken advertisement.",
+     "review": "The recording is unavailable, so the intended words and dates cannot be verified from the text layer."
+    }
+   ],
+   "id": "B04p035l020s1",
+   "part_estimate": 1,
+   "pdf": 35
+  },
+  {
+   "ref": [
+    "36.4-36.5"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [
+    "35.20-35.27",
+    "36.2-36.3"
+   ],
+   "section": "Lesson 7. Camps abroad",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 35,
+     "label": "Summer camp advertisement recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the camp advertisement again and check your completed text.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This activity checks the learner’s completed listening text against the recording.",
+     "review": "The recording needed for checking is unavailable."
+    }
+   ],
+   "id": "B04p036l004s1",
+   "part_estimate": 1,
+   "pdf": 36
+  },
+  {
+   "ref": [
+    "36.6-36.9"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "35.20-35.27",
+    "36.2-36.3"
+   ],
+   "section": "Lesson 7. Camps abroad",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write an advertisement for your ideal camp, following the model in exercise 3b. Be ready to speak about your camp and choose another good camp presented by your classmates.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a creative writing and speaking task with many possible camps.",
+     "review": "Open creative work. A reviewer should assess whether the advertisement gives useful camp details and the learner can explain a preference."
+    }
+   ],
+   "id": "B04p036l006s1",
+   "part_estimate": 1,
+   "pdf": 36
+  },
+  {
+   "ref": [
+    "36.11-36.16"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the “Last Word” game. As a class, make a list of activities you can do at camp. Be ready to speak about your camps and choose another good camp presented by your classmates.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The class generates and discusses a list of camp activities.",
+     "review": "Open class activity. A reviewer should assess relevant camp activities and participation in the discussion."
+    }
+   ],
+   "id": "B04p036l011s1",
+   "part_estimate": 1,
+   "pdf": 36
+  },
+  {
+   "ref": [
+    "36.17-36.25",
+    "37.2-37.6"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 37,
+     "label": "Mikita’s school radio report about Zubryonak",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "According to the report, is this true or false? “Zubryonak is a camp near Minsk.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The statement must be checked against the report about the camp.",
+     "review": "The report is not transcribed in the available text."
+    },
+    {
+     "label": "2",
+     "q": "According to the report, is this true or false? “Zubryonak is open from 1 June till 31 August.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The statement must be checked against the report about the camp.",
+     "review": "The report is not transcribed in the available text."
+    },
+    {
+     "label": "3",
+     "q": "According to the report, is this true or false? “There’s a school at the camp.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The statement must be checked against the report about the camp.",
+     "review": "The report is not transcribed in the available text."
+    },
+    {
+     "label": "4",
+     "q": "According to the report, is this true or false? “The camp is for boys and girls of all school ages.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The statement must be checked against the report about the camp.",
+     "review": "The report is not transcribed in the available text."
+    },
+    {
+     "label": "5",
+     "q": "According to the report, is this true or false? “Children do sports at the camp.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The statement must be checked against the report about the camp.",
+     "review": "The report is not transcribed in the available text."
+    },
+    {
+     "label": "6",
+     "q": "According to the report, is this true or false? “Children don’t swim at the camp.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The statement must be checked against the report about the camp.",
+     "review": "The report is not transcribed in the available text."
+    },
+    {
+     "label": "7",
+     "q": "According to the report, is this true or false? “Children learn songs and dances for concerts.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The statement must be checked against the report about the camp.",
+     "review": "The report is not transcribed in the available text."
+    },
+    {
+     "label": "8",
+     "q": "According to the report, is this true or false? “Children don’t go on trips or visits.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The statement must be checked against the report about the camp.",
+     "review": "The report is not transcribed in the available text."
+    }
+   ],
+   "id": "B04p036l017s1",
+   "part_estimate": 1,
+   "pdf": 36
+  },
+  {
+   "ref": [
+    "37.7-37.8"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "36.17-36.25",
+    "37.2-37.6"
+   ],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 37,
+     "label": "Mikita’s school radio report about Zubryonak",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to Mikita on the school radio and check your answers to exercise 2a.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The recording provides information to verify the true/false statements.",
+     "review": "The school radio recording is unavailable."
+    }
+   ],
+   "id": "B04p037l007s1",
+   "part_estimate": 1,
+   "pdf": 37
+  },
+  {
+   "ref": [
+    "37.9-37.10"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "33.2-33.20",
+    "34.2-34.27",
+    "36.17-36.25",
+    "37.2-37.6"
+   ],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 37,
+     "label": "Mikita’s school radio report about Zubryonak",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen again and answer questions 1–5 from exercise 1a, Lesson 7: What is the camp called? Where is it? When is it? How many days is it? What age group is it for?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers five questions about the Belarusian camp using information in the report.",
+     "review": "The recording is unavailable and the text does not provide the answers."
+    }
+   ],
+   "id": "B04p037l009s1",
+   "part_estimate": 1,
+   "pdf": 37
+  },
+  {
+   "ref": [
+    "37.11-37.11"
+   ],
+   "slot": 1,
+   "number": "2d",
+   "shared": [
+    "36.17-36.25",
+    "37.2-37.6"
+   ],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Would you like to go to Zubryonak? Why?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal opinion with many possible reasons.",
+     "review": "Open response. A reviewer should assess whether the learner gives a relevant reason."
+    }
+   ],
+   "id": "B04p037l011s1",
+   "part_estimate": 1,
+   "pdf": 37
+  },
+  {
+   "ref": [
+    "37.12-37.13"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 37,
+     "label": "Pictures showing Mikita’s first day at camp, to order from 1 to 9",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Guess what Mikita did on his first day at camp. Put the pictures in the correct order from 1 to 9.",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner guesses and sequences nine illustrated events.",
+     "review": "The pictures needed for this task are not present in the text layer."
+    }
+   ],
+   "id": "B04p037l012s1",
+   "part_estimate": 1,
+   "pdf": 37
+  }
+ ]
+}
