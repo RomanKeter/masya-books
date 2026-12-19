@@ -1,0 +1,522 @@
+{
+ "batch": "B04-196-199",
+ "pages": {
+  "196": [
+   "tasks",
+   42,
+   "text",
+   "3c — написать шесть-восемь инструкций Tree Monsters; 1 — упорядочить отсутствующие фотографии Минска по аудио; 2a — вопрос по напечатанному рассказу."
+  ],
+  "197": [
+   "tasks",
+   43,
+   "text",
+   "Продолжение текста о Минске; 2b — семь вопросов по тексту. Напечатанные контактные данные персонажа не включены в разметку."
+  ],
+  "198": [
+   "tasks",
+   44,
+   "text",
+   "2c–2d — задания про контактные данные; реальные значения не копируются и отправлены на проверку приватности. 3 — Grammar secret о нулевом артикле с названиями мест, записан как тема."
+  ],
+  "199": [
+   "tasks",
+   45,
+   "text",
+   "4 — дополнить шесть предложений и написать о Минске; 1a–1b — вопросы и чтение разговора Tree Monsters о маршрутах в Минске."
+  ]
+ },
+ "topics": [
+  {
+   "key": "minsk_places",
+   "page": 196,
+   "lang": "en",
+   "title": "Places in a reading about Minsk",
+   "term": "capital city",
+   "definition": "A capital city is the city where a country’s government is based.",
+   "brief": "The reading describes Minsk, the capital of Belarus, and names places that visitors can see. Use details from the passage to answer questions about the city.",
+   "detail": "The passage says Minsk is an old city founded in 1067 and reports that about two million people live there. It describes the modern Central Railway Station, Trayetskaye (Trinity) Suburb, the Vyaliki Opera and Ballet Theatre, Gorky Park, the Circus and Peramoghi (Victory) Square. Treat dates and descriptions here as details from the textbook reading.",
+   "hint": "Which place or detail does the question ask about?",
+   "hint2": "Find that name in the passage and read the sentence around it.",
+   "guide": "Underline the key word in the question, such as oldest, station or favourite place. Locate the matching sentence, then answer using only the information in the passage."
+  },
+  {
+   "key": "zero_article_places",
+   "page": 198,
+   "lang": "en",
+   "title": "Zero article with place names",
+   "term": "zero article",
+   "definition": "The zero article means using a name without a or the in the stated patterns.",
+   "brief": "The grammar box shows place names without an article: “I live in Minsk” and “Belarus is in Europe.”",
+   "detail": "The page says to use no article with names of cities, towns and villages; streets, avenues and roads; squares and parks; countries; and continents. Examples include Minsk, Nezalezhnastsi Avenue, Peramoghi Square, Gorky Park, Belarus and Europe. Copy the name as printed and check whether it belongs to one of these groups.",
+   "hint": "Is the name a city, street, park, country or continent?",
+   "hint2": "Check the grammar box for the matching type of place name.",
+   "guide": "Choose one place name from the examples. Say a sentence with in and the name, then check that you have not added an article before the proper name."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "196.5-196.7"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [
+    "196.16-196.26"
+   ],
+   "section": "Lesson 5. Photos of Minsk",
+   "topic": "minsk_places",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 196,
+     "label": "Mikita describing photos of Minsk",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 196,
+     "label": "Photos of Minsk to put in order",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to Mikita talk about his photos of Minsk and put the pictures in the correct order.",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The order depends on the audio and the set of pictures.",
+     "review": "The recording and photos are absent from the text extract. Check both before setting the picture order."
+    }
+   ],
+   "id": "B04p196l005s1",
+   "part_estimate": 2,
+   "pdf": 196
+  },
+  {
+   "ref": [
+    "196.8-196.15"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "196.16-196.26",
+    "197.2-197.13"
+   ],
+   "section": "Lesson 5. Photos of Minsk",
+   "topic": "minsk_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to Mikita’s story about Minsk. What is all the children’s favourite place in Minsk?",
+     "kind": "short",
+     "options": [],
+     "a": "Gorky Park.",
+     "accept": [
+      "Gorky Park is the children’s favourite place."
+     ],
+     "why": "The printed story says that all the children’s favourite place is Gorky Park.",
+     "review": ""
+    }
+   ],
+   "id": "B04p196l008s1",
+   "part_estimate": 2,
+   "pdf": 196
+  },
+  {
+   "ref": [
+    "196.2-196.3"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [
+    "195.21-195.39"
+   ],
+   "section": "Lesson 4. Safety rules",
+   "topic": "must_obligation",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write 6–8 instructions to Rotty and Moldy.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes instructions using the safety and must/mustn’t language from the lesson.",
+     "review": "Check that the learner writes 6–8 clear instructions and uses must or mustn’t with a base verb."
+    }
+   ],
+   "id": "B04p196l002s1",
+   "part_estimate": 2,
+   "pdf": 196
+  },
+  {
+   "ref": [
+    "197.17-197.23"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "196.11-196.13",
+    "196.16-196.26",
+    "197.2-197.13"
+   ],
+   "section": "Lesson 5. Photos of Minsk",
+   "topic": "minsk_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "When was Minsk founded?",
+     "kind": "short",
+     "options": [],
+     "a": "In 1067.",
+     "accept": [
+      "1067."
+     ],
+     "why": "The passage says Minsk was founded in 1067.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "How many people live in Minsk, according to the text?",
+     "kind": "short",
+     "options": [],
+     "a": "About two million people.",
+     "accept": [
+      "About 2 million people."
+     ],
+     "why": "The passage reports that about two million people live there.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "When was the new railway station built?",
+     "kind": "short",
+     "options": [],
+     "a": "In 2001.",
+     "accept": [
+      "2001."
+     ],
+     "why": "The text says the new station was built in 2001.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "What is the oldest place in Minsk?",
+     "kind": "short",
+     "options": [],
+     "a": "Trayetskaye (Trinity) Suburb.",
+     "accept": [
+      "Trinity Suburb."
+     ],
+     "why": "The passage names Trayetskaye (Trinity) Suburb as the oldest place in Minsk.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "What can you visit in Trayetskaye (Trinity) Suburb?",
+     "kind": "short",
+     "options": [],
+     "a": "Cafes, small shops and museums.",
+     "accept": [
+      "A lot of cafes, small shops and museums."
+     ],
+     "why": "The text lists cafes, small shops and museums there.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Which is the most beautiful theatre in Minsk?",
+     "kind": "short",
+     "options": [],
+     "a": "The Vyaliki Opera and Ballet Theatre.",
+     "accept": [
+      "Vyaliki Opera and Ballet Theatre."
+     ],
+     "why": "The passage calls the Vyaliki Opera and Ballet Theatre the most beautiful theatre in Minsk.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "What can children do in Gorky Park?",
+     "kind": "short",
+     "options": [],
+     "a": "They can go on the big wheel, the merry-go-round and other rides.",
+     "accept": [
+      "They can go on rides, including the big wheel and merry-go-round."
+     ],
+     "why": "The passage lists a big wheel, a merry-go-round and other rides in the park.",
+     "review": ""
+    }
+   ],
+   "id": "B04p197l017s1",
+   "part_estimate": 2,
+   "pdf": 197
+  },
+  {
+   "ref": [
+    "198.2-198.3"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [],
+   "section": "Lesson 5. Photos of Minsk",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "What is Mikita’s phone number?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The source gives a contact number for a textbook character; the value is omitted from this project data.",
+     "review": "The source contains a phone number. Do not copy or publish the value; send this item for privacy review."
+    },
+    {
+     "label": "2",
+     "q": "What is Mikita’s home address?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The source gives a home address for a textbook character; the value is omitted from this project data.",
+     "review": "The source contains a home address. Do not copy or publish the value; send this item for privacy review."
+    }
+   ],
+   "id": "B04p198l002s1",
+   "part_estimate": 2,
+   "pdf": 198
+  },
+  {
+   "ref": [
+    "198.4-198.11"
+   ],
+   "slot": 1,
+   "number": "2d",
+   "shared": [],
+   "section": "Lesson 5. Photos of Minsk",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make a list of your classmates’ phone numbers and home addresses.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This classroom task asks learners to collect other pupils’ contact details.",
+     "review": "The prompt requests classmates’ phone numbers and home addresses. Do not collect or publish real contact details; send for privacy review and consider a safe classroom adaptation."
+    }
+   ],
+   "id": "B04p198l004s1",
+   "part_estimate": 2,
+   "pdf": 198
+  },
+  {
+   "ref": [
+    "199.2-199.7"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "196.11-196.13",
+    "196.16-196.26",
+    "197.2-197.13"
+   ],
+   "section": "Lesson 5. Photos of Minsk",
+   "topic": "minsk_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete: “Minsk is … .”",
+     "kind": "short",
+     "options": [],
+     "a": "An old city and the capital of Belarus.",
+     "accept": [
+      "The capital of Belarus and an old city."
+     ],
+     "why": "The text describes Minsk as an old city and names it as the capital of Belarus.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete: “The Vyaliki Opera and Ballet Theatre is … .”",
+     "kind": "short",
+     "options": [],
+     "a": "The most beautiful theatre in Minsk.",
+     "accept": [
+      "The most beautiful theatre."
+     ],
+     "why": "The passage calls it the most beautiful theatre in Minsk.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete: “The Central Railway Station is … .”",
+     "kind": "short",
+     "options": [],
+     "a": "Modern and beautiful; it was built in 2001.",
+     "accept": [
+      "It is a modern and beautiful building built in 2001."
+     ],
+     "why": "The text says the station was built in 2001 and that its building is modern and beautiful.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete: “Gorky Park is … .”",
+     "kind": "short",
+     "options": [],
+     "a": "The children’s favourite place, with a big wheel, a merry-go-round and other rides.",
+     "accept": [
+      "A favourite place for children with rides."
+     ],
+     "why": "The passage identifies Gorky Park as the children’s favourite place and lists its rides.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete: “Trayetskaye (Trinity) Suburb is … .”",
+     "kind": "short",
+     "options": [],
+     "a": "The oldest place in Minsk, with cafes, small shops and museums.",
+     "accept": [
+      "The oldest place in Minsk."
+     ],
+     "why": "The text calls it the oldest place and names cafes, small shops and museums there.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete: “Peramoghi (Victory) Square is … .”",
+     "kind": "short",
+     "options": [],
+     "a": "A place where war veterans go on 9 May.",
+     "accept": [
+      "Where war veterans go on 9 May."
+     ],
+     "why": "The passage says war veterans go to Peramoghi (Victory) Square on 9 May.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Use the completed sentences to write about Minsk.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a short description using the facts from the six sentence completions.",
+     "review": "Check that the description uses accurate information from the reading and does not add unsupported details."
+    }
+   ],
+   "id": "B04p199l002s1",
+   "part_estimate": 2,
+   "pdf": 199
+  },
+  {
+   "ref": [
+    "199.9-199.14"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "199.17-199.19"
+   ],
+   "section": "Lesson 6. A day in Minsk",
+   "topic": "directions",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Where would Rotty and Moldy like to go?",
+     "kind": "short",
+     "options": [],
+     "a": "To the amusement park and the circus.",
+     "accept": [
+      "They would like to go to the amusement park and the circus."
+     ],
+     "why": "In the printed talk, Moldy suggests visiting the amusement park and the circus.",
+     "review": ""
+    }
+   ],
+   "id": "B04p199l009s1",
+   "part_estimate": 2,
+   "pdf": 199
+  },
+  {
+   "ref": [
+    "199.9-199.14"
+   ],
+   "slot": 2,
+   "number": "1a",
+   "shared": [
+    "199.17-199.33",
+    "200.2-200.6"
+   ],
+   "section": "Lesson 6. A day in Minsk",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 199,
+     "label": "Tree Monsters’ conversation about getting around Minsk",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Do they know the way to these places?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The printed dialogue is incomplete and only shows part of the directions; the task refers to the listening conversation.",
+     "review": "The recording is not included and the printed dialogue ends mid-conversation. Check the audio or full transcript before deciding whether they know the way to both places."
+    }
+   ],
+   "id": "B04p199l009s2",
+   "part_estimate": 2,
+   "pdf": 199
+  },
+  {
+   "ref": [
+    "199.15-199.16"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "199.17-199.33",
+    "200.2-200.6"
+   ],
+   "section": "Lesson 6. A day in Minsk",
+   "topic": "directions",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose a role and read the talk.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners practise reading the printed conversation as the Tree Monsters and Nastsya.",
+     "review": "Check that learners read their parts clearly. The available text ends before the conversation is complete."
+    }
+   ],
+   "id": "B04p199l015s1",
+   "part_estimate": 2,
+   "pdf": 199
+  }
+ ]
+}
