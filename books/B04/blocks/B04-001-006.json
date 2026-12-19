@@ -1,0 +1,70 @@
+{
+ "batch": "B04-001-006",
+ "pages": {
+  "1": [
+   "review",
+   null,
+   "text",
+   "Нет текста. Содержание неизвестно."
+  ],
+  "2": [
+   "theory",
+   null,
+   "text",
+   "Irregular verbs. Формы и перевод читаются. Часть знаков транскрипции повреждена."
+  ],
+  "3": [
+   "theory",
+   null,
+   "text",
+   "Продолжение таблицы неправильных глаголов. Фонетические символы частично повреждены."
+  ],
+  "4": [
+   "review",
+   null,
+   "text",
+   "Vowel sounds. Условные знаки шрифта вместо символов IPA. Не использовать для проверки произношения."
+  ],
+  "5": [
+   "review",
+   null,
+   "text",
+   "Consonant sounds. Часть транскрипций не читается. Не восстанавливать знаки по догадке."
+  ],
+  "6": [
+   "other",
+   null,
+   "text",
+   "В текстовом слое только строка правообладателя."
+  ]
+ },
+ "topics": [
+  {
+   "key": "irregular_past",
+   "page": 2,
+   "lang": "en",
+   "title": "Irregular verbs in the Past Simple",
+   "term": "irregular verb",
+   "definition": "A verb that does not follow the usual rule for making the past form with -ed.",
+   "brief": "Think of a trip to school. You can say “I walk to school every day” and “I walked to school yesterday”. What if you ride a bike? Ride is an [term]. Look in the second column to see how it changes.",
+   "detail": "I ride my bike every day. Yesterday I rode my bike. Yesterday tells us the ride is over. Look for ride in the first column and read across to rode. Adding -ed would give rided. That form is wrong. Cover the second column, say the sentence again and check the row.",
+   "hint": "Which words tell you when the action happened?",
+   "hint2": "Find the base form in the first column. Follow the same row to the Past Simple column.",
+   "guide": "Try a different verb. I see a bird every day. Yesterday I saw a bird. Check that see and saw are on the same row. Now try your verb and read the whole sentence."
+  },
+  {
+   "key": "sound_symbols",
+   "page": 4,
+   "lang": "en",
+   "title": "Reading sound symbols",
+   "term": "transcription",
+   "definition": "A way to write the sounds of a word using special symbols.",
+   "brief": "Say cat and kite. They start with different letters, but can you hear the same first sound? A [term] shows the sounds you say.",
+   "detail": "Say bus slowly. Your lips meet and then open for the first sound, [b]. Now say pig. Your lips move in a similar way for [p]. Try saying both sounds gently with two fingers on your throat. Feel the vibration for [b]. Compare the sounds before you look at the spelling.",
+   "hint": "Which part of the word do you hear first?",
+   "hint2": "Say the example word slowly. Listen for the sound you want to compare.",
+   "guide": "Try cat and cup. Say each word and stop just after the first sound. Both start with [k]. Now compare your words in the same way."
+  }
+ ],
+ "items": []
+}
