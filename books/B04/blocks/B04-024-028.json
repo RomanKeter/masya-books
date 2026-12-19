@@ -1,0 +1,434 @@
+{
+ "batch": "B04-024-028",
+ "pages": {
+  "24": [
+   "review",
+   19,
+   "text",
+   "1a — picture dictionary, отражён темой country_places; 3b — открытое личное письмо на 6–8 предложений."
+  ],
+  "25": [
+   "review",
+   20,
+   "text",
+   "1b и 3a требуют рисунков; для 3a также требуется аудиозапись; 2 — пение песни без аудиообразца."
+  ],
+  "26": [
+   "review",
+   21,
+   "text",
+   "3b — устная игра по истории Насти; 4 — личный текст; 1a требует аудио, диалог продолжается на странице 27."
+  ],
+  "27": [
+   "review",
+   22,
+   "text",
+   "1b проверяется по печатному диалогу; 2a требует изображений для порядка и аудиозаписи."
+  ],
+  "28": [
+   "review",
+   23,
+   "text",
+   "2a продолжается рассказом на странице; 2b просит прочитать предложения вслух."
+  ]
+ },
+ "topics": [
+  {
+   "key": "country_places",
+   "page": 24,
+   "lang": "en",
+   "title": "Places and activities in the country",
+   "term": "see-saw",
+   "definition": "A playground board that moves up and down when two people sit at opposite ends.",
+   "brief": "In the country you may see woods, a summer house, a river or a lake. You can play on a swing, a slide or a see-saw. You can pick berries, flowers or mushrooms.",
+   "detail": "Imagine a summer house beside a wood. There may be a river or lake nearby. At the playground, you can play on a swing or slide. On a see-saw, two people sit at opposite ends and take turns going up and down. Say “There is a swing” for one thing and “There are swings” for more than one. A common mistake is to say “play a swing”. This lesson says “play on the swing”. Check that the preposition matches the activity.",
+   "hint": "Is the word a place, a thing or an activity?",
+   "hint2": "For a playground activity, listen for the phrase “play on …”.",
+   "guide": "Choose one place and one activity from the picture dictionary. Make a sentence with “There is …” or “There are …”, then say what you can do there."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "24.2-24.3"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 5. Nastsya was in the country",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write 6–8 sentences about yourself.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal writing task with many possible answers.",
+     "review": "Open writing. The prompt does not specify a topic or assessment criteria beyond the length."
+    }
+   ],
+   "id": "B04p024l002s1",
+   "part_estimate": 1,
+   "pdf": 24
+  },
+  {
+   "ref": [
+    "25.2-25.6"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "24.10-24.18"
+   ],
+   "section": "Lesson 5. Nastsya was in the country",
+   "topic": "country_places",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 24,
+     "label": "Picture dictionary illustrations in exercise 1a",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the pictures in exercise 1a. Say what there is in the country and what people can do there. The model says there is a swing at the summer house and people can play on it; it also mentions berries in the woods.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes objects and activities shown in the picture dictionary.",
+     "review": "The exercise 1a illustrations are not available in the text layer."
+    }
+   ],
+   "id": "B04p025l002s1",
+   "part_estimate": 1,
+   "pdf": 25
+  },
+  {
+   "ref": [
+    "25.7-25.14"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 5. Nastsya was in the country",
+   "topic": "country_places",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 25,
+     "label": "Song “We played on the swings” recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Sing the song “We played on the swings.” The printed lyrics begin “We played on the swings, and we played like this” and end “On a sunny day.”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a song and oral performance activity.",
+     "review": "No audio model is available for checking the melody or pronunciation."
+    }
+   ],
+   "id": "B04p025l007s1",
+   "part_estimate": 1,
+   "pdf": 25
+  },
+  {
+   "ref": [
+    "25.15-25.28",
+    "26.2-26.8"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 5. Nastsya was in the country",
+   "topic": "country_places",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 24,
+     "label": "Pictures in exercise 1a of Nastsya’s summer house",
+     "needed": true
+    },
+    {
+     "type": "audio",
+     "page": 25,
+     "label": "Narration for texts A–C",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at Nastsya’s summer house. Listen and read, then match texts A, B and C with the pictures in exercise 1a. Text A describes Nastsya in July at her granny’s; text B describes a swing and see-saw; text C describes the cool wood, trees, mushrooms and berries.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner matches three narrated descriptions to pictures.",
+     "review": "The matching pictures and narration are unavailable, so the intended matches cannot be confirmed."
+    }
+   ],
+   "id": "B04p025l015s1",
+   "part_estimate": 1,
+   "pdf": 25
+  },
+  {
+   "ref": [
+    "26.9-26.20"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "25.18-25.21",
+    "26.2-26.8"
+   ],
+   "section": "Lesson 5. Nastsya was in the country",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play a ball game and make up a short story about Nastsya. Use the prompts: in July; with her cousin; the weather was …; there were lots of …; she played … and …; it was …; the girls picked … .",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a spoken retelling based on details in texts A–C.",
+     "review": "Open speaking activity. A reviewer should check that the learner uses the prompts and keeps the story consistent with the text."
+    }
+   ],
+   "id": "B04p026l009s1",
+   "part_estimate": 1,
+   "pdf": 26
+  },
+  {
+   "ref": [
+    "26.21-26.22"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 5. Nastsya was in the country",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write 6–8 sentences about your last visit to the country.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the learner’s own experience.",
+     "review": "Open personal writing task. A reviewer should assess length and clear description of a past visit."
+    }
+   ],
+   "id": "B04p026l021s1",
+   "part_estimate": 1,
+   "pdf": 26
+  },
+  {
+   "ref": [
+    "26.24-26.30",
+    "27.2-27.18"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 6. A day in town",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 26,
+     "label": "Dialogue with Liz, Mike and Elfin",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to Liz and Mike meet Elfin and answer: Where is Elfin from? The printed dialogue says he is from the Elf Kingdom.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The question asks where Elfin is from, based on the dialogue.",
+     "review": "The text gives the answer, but the audio recording needed for the listening task is unavailable."
+    }
+   ],
+   "id": "B04p026l024s1",
+   "part_estimate": 1,
+   "pdf": 26
+  },
+  {
+   "ref": [
+    "27.19-27.25"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "26.27-26.30",
+    "27.2-27.18"
+   ],
+   "section": "Lesson 6. A day in town",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Are the sentences true or false? “Mike and Liz see a strange flower.”",
+     "kind": "short",
+     "options": [],
+     "a": "false",
+     "accept": [
+      "false"
+     ],
+     "why": "The dialogue says that Mike and Liz see a butterfly.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Are the sentences true or false? “Elfin is the King of the Elf Kingdom.”",
+     "kind": "short",
+     "options": [],
+     "a": "false",
+     "accept": [
+      "false"
+     ],
+     "why": "Elfin says that he is the King’s son, not the king.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Are the sentences true or false? “The Tree Monsters are Elfin’s friends.”",
+     "kind": "short",
+     "options": [],
+     "a": "false",
+     "accept": [
+      "false"
+     ],
+     "why": "The dialogue says that the monsters also want the pearls. It does not say they are his friends.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Are the sentences true or false? “Elfin wants to get pearls for his mum’s birthday.”",
+     "kind": "short",
+     "options": [],
+     "a": "false",
+     "accept": [
+      "false"
+     ],
+     "why": "Elfin says the pearls are from his dad’s crown. He does not mention his mum’s birthday.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Are the sentences true or false? “The Tree Monsters want the pearls, too.”",
+     "kind": "short",
+     "options": [],
+     "a": "true",
+     "accept": [
+      "true"
+     ],
+     "why": "Elfin says that the Tree Monsters want the pearls too.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Are the sentences true or false? “Mike and Liz want to help Elfin.”",
+     "kind": "short",
+     "options": [],
+     "a": "true",
+     "accept": [
+      "true"
+     ],
+     "why": "Liz and Mike both say yes when Elfin asks for help.",
+     "review": ""
+    }
+   ],
+   "id": "B04p027l019s1",
+   "part_estimate": 1,
+   "pdf": 27
+  },
+  {
+   "ref": [
+    "27.26-27.28",
+    "28.2-28.13"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 6. A day in town",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 27,
+     "label": "Narration about the friends’ park visit",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 27,
+     "label": "Pictures to put in the correct order",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "The friends were in the park on Sunday. Listen and read the four short texts, then put the pictures in the correct order. The story describes going to the park, playing, eating at a café and riding bikes before going home.",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner orders pictures to match the narrated sequence of events.",
+     "review": "The pictures and audio are unavailable, so the intended picture order cannot be determined."
+    }
+   ],
+   "id": "B04p027l026s1",
+   "part_estimate": 1,
+   "pdf": 27
+  },
+  {
+   "ref": [
+    "28.14-28.15"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "28.2-28.13"
+   ],
+   "section": "Lesson 6. A day in town",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Answer the question “What did they do in the park?” by reading the sentences about Mike, Liz and Elfin.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner reads sentences describing the friends’ activities in the park.",
+     "review": "The instruction asks for reading rather than a fixed response. A reviewer should assess clear reading and understanding of the sequence."
+    }
+   ],
+   "id": "B04p028l014s1",
+   "part_estimate": 1,
+   "pdf": 28
+  }
+ ]
+}
