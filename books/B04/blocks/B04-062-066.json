@@ -1,0 +1,458 @@
+{
+ "batch": "B04-062-066",
+ "pages": {
+  "62": [
+   "carry",
+   57,
+   "text",
+   "Продолжение буклета Dudutki из упражнения 1a на странице 61."
+  ],
+  "63": [
+   "carry",
+   58,
+   "text",
+   "Продолжение буклета Dudutki из упражнения 1a на странице 61."
+  ],
+  "64": [
+   "review",
+   59,
+   "text",
+   "1b — вопросы по буклету; 1c — обсуждение личных предпочтений; 2a использует таблицу с отметками; 2b зависит от таблицы."
+  ],
+  "65": [
+   "review",
+   60,
+   "text",
+   "3 — в текстовом слое неясно, что скрывает пропуск 1; 1a требует фотографий мест отдыха."
+  ],
+  "66": [
+   "review",
+   61,
+   "text",
+   "1b — аудиозапись и изображения для сопоставления писем с местами отдыха."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "64.2-64.6"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "62.2-62.16",
+    "63.10-63.18",
+    "65.10-65.12"
+   ],
+   "section": "Lesson 6. Go on a school trip and connect lessons to real life",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Where is the village of Dudutki?",
+     "kind": "short",
+     "options": [],
+     "a": "Near Minsk",
+     "accept": [
+      "near Minsk"
+     ],
+     "why": "Mikita’s letter describes Dudutki as an ethnographic museum near Minsk.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Where can visitors get a horseshoe for luck?",
+     "kind": "short",
+     "options": [],
+     "a": "At the workshops",
+     "accept": [
+      "In the workshops"
+     ],
+     "why": "The brochure says the workshops show visitors how to make horseshoes for luck.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Where can visitors feed ostriches?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The brochure says the farm has domestic and exotic animals and birds, but does not explicitly say visitors can feed ostriches.",
+     "review": "The text does not state that visitors can feed ostriches. Check the intended source or picture before answering."
+    },
+    {
+     "label": "4",
+     "q": "Where can visitors make a pot?",
+     "kind": "short",
+     "options": [],
+     "a": "At the workshops",
+     "accept": [
+      "In the workshops"
+     ],
+     "why": "The brochure says visitors can go to workshops to see how to make pots.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Where can visitors eat fresh bread?",
+     "kind": "short",
+     "options": [],
+     "a": "At the village bakery",
+     "accept": [
+      "In the village bakery"
+     ],
+     "why": "The brochure says visitors can go to the village bakery to eat fresh bread.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Where can visitors enjoy the countryside?",
+     "kind": "short",
+     "options": [],
+     "a": "At the water park",
+     "accept": [
+      "Along the river at the water park"
+     ],
+     "why": "The brochure says visitors can walk along the river at the water park and enjoy the countryside.",
+     "review": ""
+    }
+   ],
+   "id": "B04p064l002s1",
+   "part_estimate": 1,
+   "pdf": 64
+  },
+  {
+   "ref": [
+    "64.7-64.9"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "62.2-62.16",
+    "63.10-63.18"
+   ],
+   "section": "Lesson 6. Go on a school trip and connect lessons to real life",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs and discuss: What is unusual about Dudutki? What would you like to see there, and why? What would you like to do there, and why?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives personal preferences supported by reasons.",
+     "review": "Open pair discussion. A reviewer should assess whether choices and reasons relate to the Dudutki brochure."
+    }
+   ],
+   "id": "B04p064l007s1",
+   "part_estimate": 1,
+   "pdf": 64
+  },
+  {
+   "ref": [
+    "64.10-64.29"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 6. Go on a school trip and connect lessons to real life",
+   "topic": "past_negative_do",
+   "assets": [
+    {
+     "type": "table",
+     "page": 64,
+     "label": "Check and cross table of activities on Mikita’s school trip",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Say what Mikita’s class did and did not do on the school trip to Dudutki. The model says they did not have lunch at Dudutki and went to the bakery. Use the activity list and check/cross marks.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners turn the table’s marks into positive and negative sentences.",
+     "review": "The table’s row and column alignment is not preserved in the text layer. Verify which activities are checked or crossed before forming the sentences."
+    }
+   ],
+   "id": "B04p064l010s1",
+   "part_estimate": 1,
+   "pdf": 64
+  },
+  {
+   "ref": [
+    "64.30-64.32"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "64.10-64.29"
+   ],
+   "section": "Lesson 6. Go on a school trip and connect lessons to real life",
+   "topic": "past_negative_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write five or six sentences about Mikita’s school trip, using exercise 2a.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a short account using the activity information from the table.",
+     "review": "The source table has not been visually checked, so the trip details needed for this account remain uncertain."
+    }
+   ],
+   "id": "B04p064l030s1",
+   "part_estimate": 1,
+   "pdf": 64
+  },
+  {
+   "ref": [
+    "65.2-65.3",
+    "65.9-65.20"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 7. The best thing I did during my school holidays",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete Mikita’s letter: “At the weekend my class ___ on a school trip.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text layer places “went” before the blank marker, so the location of gap 1 is unclear.",
+     "review": "The first gap is ambiguous in the text layer. Confirm the printed sentence before filling it."
+    },
+    {
+     "label": "2",
+     "q": "Complete Mikita’s letter: “We ___ to Dudutki, an ethnographic museum near Minsk.”",
+     "kind": "short",
+     "options": [],
+     "a": "went",
+     "accept": [],
+     "why": "The word bank includes went, and the letter describes a completed trip.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete Mikita’s letter: “There ___ lots of things to do there!”",
+     "kind": "short",
+     "options": [],
+     "a": "were",
+     "accept": [],
+     "why": "The plural noun phrase “lots of things” takes were in the Past Simple of be.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete Mikita’s letter: “First, we ___ the workshops.”",
+     "kind": "short",
+     "options": [],
+     "a": "visited",
+     "accept": [],
+     "why": "Visited is in the word bank and fits the completed visit.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete Mikita’s letter: “We ___ a man making horseshoes, and a woman making straw toys.”",
+     "kind": "short",
+     "options": [],
+     "a": "watched",
+     "accept": [],
+     "why": "The word bank includes watched, which fits watching the craftspeople work.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete Mikita’s letter: “We also ___ to Belarusian songs.”",
+     "kind": "short",
+     "options": [],
+     "a": "listened",
+     "accept": [],
+     "why": "The phrase is listened to Belarusian songs.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete Mikita’s letter: “Then, we ___ the baker making bread.”",
+     "kind": "short",
+     "options": [],
+     "a": "watched",
+     "accept": [],
+     "why": "The word bank includes watched, which fits watching the baker work.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Complete Mikita’s letter: “Then, we ___ the farm.”",
+     "kind": "short",
+     "options": [],
+     "a": "visited",
+     "accept": [],
+     "why": "Visited is in the word bank and fits going to the farm.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Complete Mikita’s letter: “We didn’t ___ horses but we … them.”",
+     "kind": "short",
+     "options": [],
+     "a": "ride",
+     "accept": [],
+     "why": "After didn’t, the base form ride is used.",
+     "review": ""
+    },
+    {
+     "label": "10",
+     "q": "Complete Mikita’s letter: “We didn’t ride horses but we ___ them.”",
+     "kind": "short",
+     "options": [],
+     "a": "fed",
+     "accept": [],
+     "why": "The word bank includes fed, which fits feeding animals at the farm.",
+     "review": ""
+    },
+    {
+     "label": "11",
+     "q": "Complete Mikita’s letter: “Finally, we ___ to the water park.”",
+     "kind": "short",
+     "options": [],
+     "a": "went",
+     "accept": [],
+     "why": "The word bank includes went, and the class travelled to the water park.",
+     "review": ""
+    },
+    {
+     "label": "12",
+     "q": "Complete Mikita’s letter: “We ___ the ducks.”",
+     "kind": "short",
+     "options": [],
+     "a": "fed",
+     "accept": [],
+     "why": "The word bank includes fed, and the sentence describes feeding ducks.",
+     "review": ""
+    },
+    {
+     "label": "13",
+     "q": "Complete Mikita’s letter: “At the gift shop, I ___ a pot for my mum.”",
+     "kind": "short",
+     "options": [],
+     "a": "bought",
+     "accept": [],
+     "why": "The word bank includes bought, which fits buying a pot.",
+     "review": ""
+    },
+    {
+     "label": "14",
+     "q": "Complete Mikita’s letter: “I also ___ some fresh bread, a horseshoe and a little straw toy to take home.”",
+     "kind": "short",
+     "options": [],
+     "a": "bought",
+     "accept": [],
+     "why": "The word bank includes bought, which fits purchasing the items.",
+     "review": ""
+    },
+    {
+     "label": "15",
+     "q": "Complete Mikita’s letter: “I ___ our school trip very much!”",
+     "kind": "short",
+     "options": [],
+     "a": "liked",
+     "accept": [],
+     "why": "The word bank includes liked, which fits the sentence.",
+     "review": ""
+    }
+   ],
+   "id": "B04p065l002s1",
+   "part_estimate": 1,
+   "pdf": 65
+  },
+  {
+   "ref": [
+    "65.6-65.8"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 7. The best thing I did during my school holidays",
+   "topic": "",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 65,
+     "label": "Pictures of holiday places in Belarus, Canada, the USA and Britain",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at pictures of places children in Belarus, Canada, the USA and Britain like visiting during school holidays. Guess what the places are and what people can do there.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task asks learners to identify places and activities from photographs.",
+     "review": "The photographs are unavailable in the text layer."
+    }
+   ],
+   "id": "B04p065l006s1",
+   "part_estimate": 1,
+   "pdf": 65
+  },
+  {
+   "ref": [
+    "66.2-66.18",
+    "67.2-67.26"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 7. The best thing I did during my school holidays",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 66,
+     "label": "Letters by Rick, Olivia and Jerry",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 65,
+     "label": "Pictures in exercise 1a to match with the letters",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and match the children’s letters to the pictures in exercise 1a. The letters describe a Robot Festival, a visit to the zoo and a new amusement park.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner matches three letters with pictures of holiday places.",
+     "review": "The audio and matching pictures are unavailable, so the intended matches cannot be established."
+    }
+   ],
+   "id": "B04p066l002s1",
+   "part_estimate": 1,
+   "pdf": 66
+  }
+ ]
+}
