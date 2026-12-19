@@ -1,0 +1,505 @@
+{
+ "batch": "B04-205-208",
+ "pages": {
+  "205": [
+   "tasks",
+   51,
+   "text",
+   "1b — сопоставить пункты плана с четырьмя абзацами сочинения Насти."
+  ],
+  "206": [
+   "tasks",
+   52,
+   "text",
+   "1c и 2 — устные ответы по плану и сочинение о любимом месте; 1a — вопрос по сцене, аудио и иллюстрациям."
+  ],
+  "207": [
+   "tasks",
+   53,
+   "text",
+   "1b — проверить утверждения по сцене; 2–3 — чтение по ролям и инсценировка; 4 — написать рассказ в Past Simple."
+  ],
+  "208": [
+   "tasks",
+   54,
+   "text",
+   "1a зависит от иллюстраций; 1b — вопрос по сказке, продолжение которой дано в контексте PDF-страницы 209."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "205.13-205.25"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 8. Project “My favourite place in my native city, town or village”",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "A",
+     "q": "Which paragraph matches the plan part about the writer’s opinion, why she likes the place, and what she does there?",
+     "kind": "short",
+     "options": [],
+     "a": "4",
+     "accept": [],
+     "why": "Paragraph 4 gives the writer’s opinion and describes what she likes doing there.",
+     "review": ""
+    },
+    {
+     "label": "B",
+     "q": "Which paragraph matches the plan part that names the favourite place, says where it is, and describes nearby places?",
+     "kind": "short",
+     "options": [],
+     "a": "2",
+     "accept": [],
+     "why": "Paragraph 2 introduces the favourite place and tells where it is.",
+     "review": ""
+    },
+    {
+     "label": "C",
+     "q": "Which paragraph matches the plan part about details, including who usually goes there with the writer and how long the trip takes?",
+     "kind": "short",
+     "options": [],
+     "a": "3",
+     "accept": [],
+     "why": "Paragraph 3 gives details about the place and the writer’s visits.",
+     "review": ""
+    },
+    {
+     "label": "D",
+     "q": "Which paragraph matches the plan part about the writer’s native city and what it is famous for?",
+     "kind": "short",
+     "options": [],
+     "a": "1",
+     "accept": [],
+     "why": "Paragraph 1 describes Minsk and what it is famous for.",
+     "review": ""
+    }
+   ],
+   "id": "B04p205l013s1",
+   "part_estimate": 2,
+   "pdf": 205
+  },
+  {
+   "ref": [
+    "206.2-206.3"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "205.13-205.25"
+   ],
+   "section": "Lesson 8. Project “My favourite place in my native city, town or village”",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "D",
+     "q": "In the plan’s first part, answer in order: Where do you live? What can people find there? What is it famous for?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers the three plan questions about their native place in the stated order.",
+     "review": "Personal spoken response; assess whether all three prompts are answered clearly and in order."
+    },
+    {
+     "label": "B",
+     "q": "Next, name your favourite place, say where it is and what street it is in, then describe what is next to it, opposite it or behind it, as applicable.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes a chosen place using relevant location details.",
+     "review": "Personal spoken response; accept different places and accurate descriptions."
+    },
+    {
+     "label": "C",
+     "q": "Then tell what you know about the place, who you usually go there with, how often you go, and how long it takes to get there.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner responds to the plan’s detail questions with relevant information.",
+     "review": "Personal spoken response; assess coverage of the plan prompts without requiring private location details."
+    },
+    {
+     "label": "A",
+     "q": "Finish with your opinion: why do you like the place, and what do you do there?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives an opinion and supporting activities or reasons.",
+     "review": "Personal spoken response; accept different reasons and activities."
+    }
+   ],
+   "id": "B04p206l002s1",
+   "part_estimate": 2,
+   "pdf": 206
+  },
+  {
+   "ref": [
+    "206.4-206.6"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "205.13-205.25"
+   ],
+   "section": "Lesson 8. Project “My favourite place in my native city, town or village”",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write about your favourite place in your city, town or village. Organise the writing with the plan in exercise 1b.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The writing should cover the plan in order: native place, favourite place and its location, details of visits, and the writer’s opinion and activities.",
+     "review": "Open personal writing; assess coverage of the plan, understandable English and relevant details. Do not request a precise home address."
+    }
+   ],
+   "id": "B04p206l004s1",
+   "part_estimate": 2,
+   "pdf": 206
+  },
+  {
+   "ref": [
+    "206.8-206.10",
+    "206.11-206.22",
+    "207.4-207.9"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 9. We must catch them!",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 206,
+     "label": "scene 1a",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 206,
+     "label": "pictures for scene 1a",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the scene, look at the pictures and say what happened to Elfin.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The question asks for the event shown by the scene and its pictures.",
+     "review": "The dialogue is printed in TURN, but the referenced audio and pictures are unavailable here. Check those materials before fixing an answer."
+    }
+   ],
+   "id": "B04p206l008s1",
+   "part_estimate": 2,
+   "pdf": 206
+  },
+  {
+   "ref": [
+    "207.11-207.17"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "206.11-206.22",
+    "207.4-207.9"
+   ],
+   "section": "Lesson 9. We must catch them!",
+   "topic": "directions",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "True or false: It is 5.15, and the children are in a café.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The scene gives the time, but the children's location depends on the pictures.",
+     "review": "The café detail cannot be verified from the printed dialogue alone; check the scene pictures."
+    },
+    {
+     "label": "2",
+     "q": "True or false: Their bus leaves at 5.30 from Victoria station.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "Liz says the bus leaves at half past five from Victoria station.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "True or false: The children know the way to Victoria station.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "Mike says he is not sure how to get there, so they ask a police officer.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "True or false: The Tree Monsters help the children find the way.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "The children ask the police officer for directions; the Tree Monsters do not give them directions.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "True or false: There is a bank opposite Victoria station.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "The police officer says the station is opposite the bank.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "True or false: The Tree Monsters go to Costwold Farm.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The dialogue names Cotswold Farm as the bus destination.",
+     "review": "The exercise prints “Costwold Farm”, while the dialogue prints “Cotswold Farm”; verify whether this is a typographical error before scoring."
+    },
+    {
+     "label": "7",
+     "q": "True or false: Elfin wants to catch the Tree Monsters.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "Liz and Mike say they must catch them; Elfin is on the bus with the Tree Monsters.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "True or false: The children want to go to the theatre.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "The children decide to go to Cotswold Farm to catch the group on the bus.",
+     "review": ""
+    }
+   ],
+   "id": "B04p207l011s1",
+   "part_estimate": 2,
+   "pdf": 207
+  },
+  {
+   "ref": [
+    "207.19-207.19"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "206.11-206.22",
+    "207.4-207.9"
+   ],
+   "section": "Lesson 9. We must catch them!",
+   "topic": "directions",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose a role and read the scene aloud.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner reads the chosen character's lines clearly and follows the scene's speaker turns.",
+     "review": "Oral reading; assess pronunciation, clarity and turn-taking."
+    }
+   ],
+   "id": "B04p207l019s1",
+   "part_estimate": 2,
+   "pdf": 207
+  },
+  {
+   "ref": [
+    "207.20-207.21"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "206.11-206.22",
+    "207.4-207.9"
+   ],
+   "section": "Lesson 9. We must catch them!",
+   "topic": "directions",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Act out the scene with the chosen roles.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The group performs the scene while keeping the roles and main events clear.",
+     "review": "Open performance; assess understandable speech, role participation and fidelity to the scene."
+    }
+   ],
+   "id": "B04p207l020s1",
+   "part_estimate": 2,
+   "pdf": 207
+  },
+  {
+   "ref": [
+    "207.22-207.24"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "207.11-207.17"
+   ],
+   "section": "Lesson 9. We must catch them!",
+   "topic": "regular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write a story about catching the Tree Monsters. Use the Past Simple and the events in exercise 1b.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story should retell the scene's relevant events in a sensible order and use Past Simple forms.",
+     "review": "Open writing; assess event order, relevant details from exercise 1b and suitable Past Simple forms."
+    }
+   ],
+   "id": "B04p207l022s1",
+   "part_estimate": 2,
+   "pdf": 207
+  },
+  {
+   "ref": [
+    "208.3-208.4"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 10. Town Mouse and Country Mouse",
+   "topic": "country_places",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 208,
+     "label": "Country Mouse and Town Mouse with food",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "From the pictures, say which food Town Mouse likes.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Name the food associated with Town Mouse in the illustration.",
+     "review": "The referenced pictures are not present in TURN; check them before identifying the food."
+    },
+    {
+     "label": "2",
+     "q": "From the pictures, say which food Country Mouse likes.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Name the food associated with Country Mouse in the illustration.",
+     "review": "The referenced pictures are not present in TURN; check them before identifying the food."
+    }
+   ],
+   "id": "B04p208l003s1",
+   "part_estimate": 2,
+   "pdf": 208
+  },
+  {
+   "ref": [
+    "208.5-208.16"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "209.2-209.16"
+   ],
+   "section": "Lesson 10. Town Mouse and Country Mouse",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Did Country Mouse like the town?",
+     "kind": "short",
+     "options": [],
+     "a": "No.",
+     "accept": [],
+     "why": "The story says he did not like the food and found the town noisy and overwhelming.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Why did Country Mouse dislike the town? Use details from the rest of the story.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Relevant reasons include the food being too sweet, noise and many lights at night, and the amusement park being unpleasant, noisy and crowded with people and animals.",
+     "review": "Open reading response; check the explanation against the continuation of the story on PDF page 209."
+    }
+   ],
+   "id": "B04p208l005s1",
+   "part_estimate": 2,
+   "pdf": 208
+  }
+ ]
+}
