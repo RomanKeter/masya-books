@@ -1,0 +1,462 @@
+{
+ "batch": "B04-250-252",
+ "pages": {
+  "250": [
+   "tasks",
+   96,
+   "text",
+   "2 — Picture dictionary; 3a–3b — предложить маршрут и сравнить истории."
+  ],
+  "251": [
+   "tasks",
+   97,
+   "text",
+   "3c — написать рассказ; 4a — семь направлений в тексте; 4b — продолжить рассказ; 5 — нарисовать карту острова и написать маршрут к тайному месту."
+  ],
+  "252": [
+   "tasks",
+   98,
+   "text",
+   "1a — объяснить необычность Маврикия по проекту Майка; 1b — вопросы по печатному тексту."
+  ]
+ },
+ "topics": [
+  {
+   "key": "island_routes",
+   "page": 250,
+   "lang": "en",
+   "title": "Words for routes on an island",
+   "term": "Route phrase",
+   "definition": "A word or group of words that tells how to move from one place to another.",
+   "brief": "Use phrases such as into, out of, through, up, down, across and past to describe a route.",
+   "detail": "Go across a bridge, then through a gate. Use across to move from one side to another and through to move inside a place from one side to the other. Do not mix up into and out of: one means entering, the other leaving. Check where the route starts and ends.",
+   "hint": "Are you entering, leaving, crossing or moving inside a place?",
+   "hint2": "Choose the route phrase that matches the direction of movement.",
+   "guide": "Mark the starting point and destination. Follow the path one step at a time, choose a phrase for each movement, and check whether it takes you toward the destination."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "250.8-250.9",
+    "250.16-250.24"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 7. On the island",
+   "topic": "island_routes",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 250,
+     "label": "picture dictionary of movement and route phrases",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Study the picture dictionary of movement and route words.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted page lists route phrases but not the associated picture dictionary images.",
+     "review": "Check the printed picture dictionary and verify how the phrases are shown."
+    }
+   ],
+   "id": "B04p250l008s1",
+   "part_estimate": 2,
+   "pdf": 250
+  },
+  {
+   "ref": [
+    "250.10-250.13"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "250.16-250.24"
+   ],
+   "section": "Lesson 7. On the island",
+   "topic": "island_routes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Imagine how Rotty and Moldy will get from the cave back to the village. Tell your route idea.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner proposes a plausible route using movement and direction words.",
+     "review": "Open pair response; accept different coherent routes using suitable route phrases."
+    }
+   ],
+   "id": "B04p250l010s1",
+   "part_estimate": 2,
+   "pdf": 250
+  },
+  {
+   "ref": [
+    "250.14-250.15"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "250.10-250.13",
+    "250.16-250.24"
+   ],
+   "section": "Lesson 7. On the island",
+   "topic": "island_routes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Compare your route story with another pair. Do you have the same ideas?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learners compare their imagined routes.",
+     "review": "Open pair discussion; accept either answer with a relevant comparison."
+    }
+   ],
+   "id": "B04p250l014s1",
+   "part_estimate": 2,
+   "pdf": 250
+  },
+  {
+   "ref": [
+    "251.2-251.2"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [
+    "250.10-250.24"
+   ],
+   "section": "Lesson 7. On the island",
+   "topic": "island_routes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write your story about Rotty and Moldy getting back to the village.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story should develop the route idea into a coherent sequence.",
+     "review": "Open writing; accept different coherent route stories using the movement words."
+    }
+   ],
+   "id": "B04p251l002s1",
+   "part_estimate": 2,
+   "pdf": 251
+  },
+  {
+   "ref": [
+    "251.3-251.8",
+    "251.26-251.32"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 7. On the island",
+   "topic": "island_routes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete: “You’re on a hill. Go … the hill quickly.”",
+     "kind": "short",
+     "options": [],
+     "a": "down",
+     "accept": [],
+     "why": "The next sentence refers to going from the hill toward a cave.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete: “Don’t get … the cave. It’s very dark.”",
+     "kind": "short",
+     "options": [],
+     "a": "into",
+     "accept": [],
+     "why": "The sentence warns the reader not to enter the cave.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete: “The Tree Monsters get … the cave and run after you.”",
+     "kind": "short",
+     "options": [],
+     "a": "out of",
+     "accept": [],
+     "why": "The monsters leave the cave to chase the reader.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete: “Swim … the river.”",
+     "kind": "short",
+     "options": [],
+     "a": "across",
+     "accept": [],
+     "why": "The route crosses from one side of the river to the other.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete: “Run … the jungle.”",
+     "kind": "short",
+     "options": [],
+     "a": "through",
+     "accept": [],
+     "why": "The route continues within and across the jungle.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete: “Go … the highest mountain.”",
+     "kind": "short",
+     "options": [],
+     "a": "up",
+     "accept": [],
+     "why": "The next sentence describes the monsters going down the mountain.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete: “The monsters don’t see you and go … the mountain.”",
+     "kind": "short",
+     "options": [],
+     "a": "down",
+     "accept": [],
+     "why": "The preceding route goes up the mountain, so the monsters go down.",
+     "review": ""
+    }
+   ],
+   "id": "B04p251l003s1",
+   "part_estimate": 2,
+   "pdf": 251
+  },
+  {
+   "ref": [
+    "251.9-251.10"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "251.3-251.8"
+   ],
+   "section": "Lesson 7. On the island",
+   "topic": "island_routes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Continue the story after the escape route in exercise 4a.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner adds a coherent continuation to the island story.",
+     "review": "Creative writing; accept different continuations that follow the events and use suitable route language."
+    }
+   ],
+   "id": "B04p251l009s1",
+   "part_estimate": 2,
+   "pdf": 251
+  },
+  {
+   "ref": [
+    "251.11-251.25",
+    "251.26-251.32"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [],
+   "section": "Lesson 7. On the island",
+   "topic": "island_routes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Draw a map of your island and mark the village.",
+     "kind": "drawing",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The map should show an island and clearly mark its village.",
+     "review": "Open drawing task; assess whether the village is clearly marked."
+    },
+    {
+     "label": "2",
+     "q": "Choose a secret place on the map for the magic map and write its location privately.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner chooses a secret place and records its location without showing it to the other pair.",
+     "review": "Personal fictional choice; check that the secret location is identifiable on the map."
+    },
+    {
+     "label": "3",
+     "q": "Write instructions for getting from the village to the secret place.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The instructions should describe a route from the marked village to the hidden location.",
+     "review": "Open writing; assess clear sequential route instructions using suitable direction words."
+    },
+    {
+     "label": "4",
+     "q": "Give the map and instructions to another pair. Have them draw the route to the secret place.",
+     "kind": "drawing",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The other pair should be able to trace a route by following the instructions.",
+     "review": "Paired practical task; check whether the route can be followed from the instructions."
+    },
+    {
+     "label": "5",
+     "q": "Have the other pair write where they think the magic map is hidden.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The pair records a location inferred from the route instructions.",
+     "review": "Open pair response; compare the written guess with the secret location."
+    },
+    {
+     "label": "6",
+     "q": "Compare their answer with your secret place.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks whether the other pair found the chosen location.",
+     "review": "Outcome depends on the learner’s private map and instructions."
+    }
+   ],
+   "id": "B04p251l011s1",
+   "part_estimate": 2,
+   "pdf": 251
+  },
+  {
+   "ref": [
+    "252.3-252.18"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 8. Project “An unusual island”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to Mike’s project about Mauritius and explain why he calls it an unusual island.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project describes the island’s location, warm climate, unusual activities, wildlife and attractions.",
+     "review": "Open reading response; accept relevant details from the printed project. The project text is available, though audio playback is not represented."
+    }
+   ],
+   "id": "B04p252l003s1",
+   "part_estimate": 2,
+   "pdf": 252
+  },
+  {
+   "ref": [
+    "252.19-252.24"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "252.6-252.18"
+   ],
+   "section": "Lesson 8. Project “An unusual island”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Where is Mauritius?",
+     "kind": "short",
+     "options": [],
+     "a": "In the Indian Ocean.",
+     "accept": [
+      "The Indian Ocean."
+     ],
+     "why": "The project says Mauritius is a small island in the Indian Ocean.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "What is the weather like there?",
+     "kind": "short",
+     "options": [],
+     "a": "It is always warm.",
+     "accept": [
+      "Warm all year round.",
+      "It’s always warm."
+     ],
+     "why": "The project says it is always warm on the island.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "What languages do people speak there?",
+     "kind": "short",
+     "options": [],
+     "a": "English and French.",
+     "accept": [
+      "They speak English and French."
+     ],
+     "why": "The text says people speak English and French.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "What can you see there?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Examples include hills, mountains, forests, a Bird Park, a Botanical Garden and Casela Nature Park.",
+     "review": "Several answers are possible; accept relevant sights named in the project."
+    },
+    {
+     "label": "5",
+     "q": "What animals live there?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text names birds, tigers, monkeys, deer and giant tortoises.",
+     "review": "Several answers are possible; accept animals named in the project."
+    },
+    {
+     "label": "6",
+     "q": "What can you do there?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text mentions swimming, diving, climbing Lion Mountain, jumping off a waterfall and visiting parks.",
+     "review": "Several answers are possible; accept activities named in the project."
+    }
+   ],
+   "id": "B04p252l019s1",
+   "part_estimate": 2,
+   "pdf": 252
+  }
+ ]
+}
