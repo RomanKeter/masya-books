@@ -1,0 +1,503 @@
+{
+ "batch": "B04-076-080",
+ "pages": {
+  "76": [
+   "review",
+   71,
+   "text",
+   "1 — обсуждение по отсутствующим картинкам упражнения 2; 5b — открытое письмо."
+  ],
+  "77": [
+   "tasks",
+   72,
+   "text",
+   "Рассказ о Дамбо продолжается на странице 78."
+  ],
+  "78": [
+   "tasks",
+   73,
+   "text",
+   "Рассказ и true/false упражнения 3."
+  ],
+  "79": [
+   "tasks",
+   74,
+   "text",
+   "4–5b относятся к рассказу о Дамбо; ниже начинаются открытые проектные задания Lesson 11."
+  ],
+  "80": [
+   "review",
+   75,
+   "text",
+   "В 1a приведены термины picture dictionary, но изображения в текстовом извлечении отсутствуют."
+  ]
+ },
+ "topics": [
+  {
+   "key": "tv_programmes",
+   "page": 80,
+   "lang": "en",
+   "title": "What’s on TV?",
+   "term": "TV programme",
+   "definition": "A kind of show that people watch on television, such as a quiz show or a documentary.",
+   "brief": "TV programmes have different purposes and formats. A quiz show asks questions; a documentary tells about a real subject.",
+   "detail": "Suppose you see a programme where a presenter asks contestants questions. That is a quiz show. If the programme explains how animals live, it may be a nature programme. Don’t choose a type from one word in the title alone; notice what people do in the programme. Check yourself by describing its main activity.",
+   "hint": "What happens in the programme: do people answer questions, perform, talk, or learn about a subject?",
+   "hint2": "Look for the main activity or subject, then compare it with the programme types in the picture dictionary.",
+   "guide": "Describe one scene without naming the type. Identify the main activity, compare it with the dictionary entries, and check whether another type fits better."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "76.2-76.3"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [
+    "75.9-75.10",
+    "76.10-76.25"
+   ],
+   "section": "Lesson 9. The first pearl",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write Elfin’s letter using the completed text from exercise 5a.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes the letter using the completed Past Simple cloze as a model.",
+     "review": "Open writing task. Check that the letter follows the source sequence and uses the completed sentences from exercise 5a."
+    }
+   ],
+   "id": "B04p076l002s1",
+   "part_estimate": 1,
+   "pdf": 76
+  },
+  {
+   "ref": [
+    "76.5-76.8"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 10. Dumbo",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 77,
+     "label": "Pictures in exercise 2 used for the group questions in exercise 1",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Look at the pictures in exercise 2 and discuss: Who is Dumbo?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise asks learners to identify Dumbo from the pictures.",
+     "review": "The referenced pictures are unavailable in the text extract. Check the image before setting an answer."
+    },
+    {
+     "label": "2",
+     "q": "Look at the pictures in exercise 2 and discuss: Where does Dumbo live?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise asks learners to infer the setting from the pictures.",
+     "review": "The referenced pictures are unavailable in the text extract. Check the image before setting an answer."
+    },
+    {
+     "label": "3",
+     "q": "Look at the pictures in exercise 2 and discuss: Why is Dumbo special?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise asks learners to infer what makes Dumbo special from the pictures.",
+     "review": "The referenced pictures are unavailable in the text extract. Check the image before setting an answer."
+    },
+    {
+     "label": "4",
+     "q": "Look at the pictures in exercise 2 and discuss: Is Dumbo’s life easy?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is an interpretive group question based on the pictures.",
+     "review": "The referenced pictures are unavailable in the text extract. Check the image before setting answer criteria."
+    },
+    {
+     "label": "5",
+     "q": "Look at the pictures in exercise 2 and discuss: Has Dumbo got a friend? If yes, who is it?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise asks learners to infer a relationship from the pictures.",
+     "review": "The referenced pictures are unavailable in the text extract. Check the image before setting an answer."
+    }
+   ],
+   "id": "B04p076l005s1",
+   "part_estimate": 1,
+   "pdf": 76
+  },
+  {
+   "ref": [
+    "77.2-77.3"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "77.4-77.23",
+    "78.2-78.15"
+   ],
+   "section": "Lesson 10. Dumbo",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the story and answer: Who liked Dumbo?",
+     "kind": "short",
+     "options": [],
+     "a": "Mrs Jumbo and Timothy",
+     "accept": [
+      "Dumbo’s mother, Mrs Jumbo, and Timothy",
+      "His mother and Timothy"
+     ],
+     "why": "Mrs Jumbo loved Dumbo, and Timothy called himself Dumbo’s friend and helped him learn to fly.",
+     "review": ""
+    }
+   ],
+   "id": "B04p077l002s1",
+   "part_estimate": 1,
+   "pdf": 77
+  },
+  {
+   "ref": [
+    "78.16-78.21"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "77.4-77.23",
+    "78.2-78.15"
+   ],
+   "section": "Lesson 10. Dumbo",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Say true or false and correct the sentence if false: “Dumbo was a baby elephant.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The story says that Mrs Jumbo had a new baby elephant named Dumbo.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Say true or false and correct the sentence if false: “The animals at the circus thought Dumbo was funny.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The story says that the circus animals laughed at Dumbo because his ears were very big.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Say true or false and correct the sentence if false: “Mrs Jumbo was Dumbo’s aunt.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. Mrs Jumbo was Dumbo’s mother.",
+     "accept": [
+      "False, Mrs Jumbo was Dumbo’s mother",
+      "False, she was his mother"
+     ],
+     "why": "The text identifies Mrs Jumbo as Dumbo’s mother.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Say true or false and correct the sentence if false: “Mrs Jumbo loved Dumbo very much.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The story says Mrs Jumbo loved her son very much.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Say true or false and correct the sentence if false: “Dumbo was happy to be a clown.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. Dumbo didn’t like being a clown.",
+     "accept": [
+      "False, Dumbo did not like being a clown",
+      "False, he did not like it"
+     ],
+     "why": "The text says Dumbo did not like being made into a clown.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Say true or false and correct the sentence if false: “The feather was magic.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. The feather wasn’t magic.",
+     "accept": [
+      "False, the feather was not magic"
+     ],
+     "why": "Timothy tells Dumbo that the feather is not magic and that Dumbo can fly.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Say true or false and correct the sentence if false: “Dumbo could fly.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "Dumbo flies after Timothy tells him that he can fly without the feather.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Say true or false and correct the sentence if false: “Timothy was a good teacher.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "Timothy taught Dumbo to fly and helped him discover he could do it without the feather.",
+     "review": ""
+    }
+   ],
+   "id": "B04p078l016s1",
+   "part_estimate": 1,
+   "pdf": 78
+  },
+  {
+   "ref": [
+    "79.2-79.22"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "77.4-77.23",
+    "78.2-78.15"
+   ],
+   "section": "Lesson 10. Dumbo",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Choose the correct ending: “Dumbo was born …”",
+     "kind": "single",
+     "options": [
+      "in spring",
+      "in autumn",
+      "in winter"
+     ],
+     "a": "in spring",
+     "accept": [],
+     "why": "The story begins on one spring morning.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Choose the correct ending: “The animals laughed at Dumbo because …”",
+     "kind": "single",
+     "options": [
+      "he was big",
+      "his ears were big",
+      "he was a baby"
+     ],
+     "a": "his ears were big",
+     "accept": [],
+     "why": "The story says the animals laughed because Dumbo’s ears were very big.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Choose the correct ending: “At the parade people …”",
+     "kind": "single",
+     "options": [
+      "liked Dumbo",
+      "laughed at Dumbo",
+      "played with Dumbo"
+     ],
+     "a": "laughed at Dumbo",
+     "accept": [],
+     "why": "At the parade people shouted that Dumbo was a funny animal and a clown.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Choose the correct ending: “Dumbo was sad because …”",
+     "kind": "single",
+     "options": [
+      "he was funny",
+      "he didn’t want to fly",
+      "he didn’t want to be a clown"
+     ],
+     "a": "he didn’t want to be a clown",
+     "accept": [],
+     "why": "The story says Dumbo did not want to be a clown and was very sad.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Choose the correct ending: “Dumbo flew up because …”",
+     "kind": "single",
+     "options": [
+      "the feather was magic",
+      "people laughed at him",
+      "Timothy helped him"
+     ],
+     "a": "Timothy helped him",
+     "accept": [],
+     "why": "Timothy explained that Dumbo could fly without the feather, and Dumbo flew.",
+     "review": ""
+    }
+   ],
+   "id": "B04p079l002s1",
+   "part_estimate": 1,
+   "pdf": 79
+  },
+  {
+   "ref": [
+    "79.23-79.26"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [
+    "77.4-77.23",
+    "78.2-78.15",
+    "79.2-79.22"
+   ],
+   "section": "Lesson 10. Dumbo",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Retell the story about Dumbo using exercise 4 as a plan. Add details to each sentence.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner retells the story in sequence and adds relevant details from the text.",
+     "review": "Open speaking task. Check the main events and supporting details against the story."
+    }
+   ],
+   "id": "B04p079l023s1",
+   "part_estimate": 1,
+   "pdf": 79
+  },
+  {
+   "ref": [
+    "79.27-79.28"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [
+    "77.4-77.23",
+    "78.2-78.15"
+   ],
+   "section": "Lesson 10. Dumbo",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write a short story about Dumbo.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a short narrative based on the story and the plan in exercise 4.",
+     "review": "Open writing task. Check that the events are in a clear order and supported by details from the story."
+    }
+   ],
+   "id": "B04p079l027s1",
+   "part_estimate": 1,
+   "pdf": 79
+  },
+  {
+   "ref": [
+    "79.29-79.34"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play your group’s recording of the interview at the school radio station to the class.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The group presents the interview recording prepared in Lesson 8.",
+     "review": "Practical presentation task. A reviewer should check that the group plays its recording to the class."
+    }
+   ],
+   "id": "B04p079l029s1",
+   "part_estimate": 1,
+   "pdf": 79
+  },
+  {
+   "ref": [
+    "79.29-79.34"
+   ],
+   "slot": 2,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the other groups’ recordings. Choose the best one and explain why.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a personal evaluation supported by a reason.",
+     "review": "Open listening and discussion task. Check that the choice is supported by a relevant reason."
+    }
+   ],
+   "id": "B04p079l029s2",
+   "part_estimate": 1,
+   "pdf": 79
+  }
+ ]
+}
