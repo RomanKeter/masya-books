@@ -1,0 +1,617 @@
+{
+ "batch": "B04-245-249",
+ "pages": {
+  "245": [
+   "tasks",
+   91,
+   "text",
+   "3a–3b — пересказ предсказаний и ролевая игра; 4a–4b — личные планы на выходные; 1a — печатная сцена продолжается на странице 246."
+  ],
+  "246": [
+   "carry",
+   92,
+   "text",
+   "Продолжение сцены Lesson 6 с указаниями найти дверь, взять карту и произнести волшебные слова."
+  ],
+  "247": [
+   "tasks",
+   93,
+   "text",
+   "1b — вставить наречия; последний пропуск про взгляд вождя не подтверждён текстом; 1c — чтение по ролям; 2 — вопросы и отрицания в Future Simple."
+  ],
+  "248": [
+   "tasks",
+   94,
+   "text",
+   "3 — устные вопросы о действиях на острове; 4a–4b — обещания Tree Monsters с will/won’t."
+  ],
+  "249": [
+   "tasks",
+   95,
+   "text",
+   "1a зависит от карты острова; 1b и 1c — аудиоистория об Abbu без доступной записи."
+  ]
+ },
+ "topics": [
+  {
+   "key": "future_simple_questions_negatives",
+   "page": 247,
+   "lang": "en",
+   "title": "Future Simple questions and negative sentences",
+   "term": "Future Simple question",
+   "definition": "A question about the future formed with will before the subject and the base verb.",
+   "brief": "Ask “Will they help?” Answer “Yes, they will” or “No, they won’t.” Use won’t + base verb for a negative sentence.",
+   "detail": "Ask “Will Sam visit the island?” The subject comes after will, followed by the base verb. For a negative, say “Sam won’t visit the island.” Do not add another will after the subject in the question or use “won’t visits”. Check the word order and keep the verb in its base form.",
+   "hint": "Is the sentence asking a yes/no question or saying something will not happen?",
+   "hint2": "For a question, put will before the subject; for a negative, put won’t before the base verb.",
+   "guide": "Find the subject and action. For a question, start with will and then the subject plus base verb. For a negative, use subject + won’t + base verb. Check the order and verb form."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "245.2-245.4"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "244.2-244.6"
+   ],
+   "section": "Lesson 5. The fortune teller",
+   "topic": "future_simple",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read again what the fortune-telling machine says and tell what will happen to the children.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Use the machine’s predictions about the children’s future travels and activities.",
+     "review": "The current TURN contains only the end of the machine’s predictions; check the full text before scoring a complete retelling."
+    }
+   ],
+   "id": "B04p245l002s1",
+   "part_estimate": 2,
+   "pdf": 245
+  },
+  {
+   "ref": [
+    "245.5-245.9"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 5. The fortune teller",
+   "topic": "future_simple",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play: one learner is the fortune-telling machine and the other is Mike or Liz. Make up unusual things the character will do.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The pair uses Future Simple sentences to make and respond to unusual predictions.",
+     "review": "Creative role-play; accept different grammatical predictions and replies."
+    }
+   ],
+   "id": "B04p245l005s1",
+   "part_estimate": 2,
+   "pdf": 245
+  },
+  {
+   "ref": [
+    "245.10-245.14"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 5. The fortune teller",
+   "topic": "future_simple",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Say what you think you will do next weekend.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a personal future plan using will or ’ll.",
+     "review": "Personal response; accept different plans stated in the Future Simple."
+    },
+    {
+     "label": "2",
+     "q": "Say what you think your family will do next weekend.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a plausible family prediction using will or ’ll.",
+     "review": "Personal response; accept different predictions stated in the Future Simple."
+    }
+   ],
+   "id": "B04p245l010s1",
+   "part_estimate": 2,
+   "pdf": 245
+  },
+  {
+   "ref": [
+    "245.15-245.16"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [],
+   "section": "Lesson 5. The fortune teller",
+   "topic": "future_simple",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write 6–8 sentences about your next weekend.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The writing should contain 6–8 sentences about future plans or predictions.",
+     "review": "Open personal writing; assess the requested length and suitable Future Simple forms."
+    }
+   ],
+   "id": "B04p245l015s1",
+   "part_estimate": 2,
+   "pdf": 245
+  },
+  {
+   "ref": [
+    "245.18-245.25",
+    "246.2-246.17"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "246.14-246.17"
+   ],
+   "section": "Lesson 6. The magic map",
+   "topic": "adverbs_manner",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read and listen to the scene. How did the children get to the island?",
+     "kind": "short",
+     "options": [],
+     "a": "They said “Abba-Dabba-Doo” and flew to the island.",
+     "accept": [
+      "They said the magic words and flew to the island.",
+      "They flew after saying “Abba-Dabba-Doo”."
+     ],
+     "why": "After taking the map and saying the magic words, the children exclaim that they are flying.",
+     "review": ""
+    }
+   ],
+   "id": "B04p245l018s1",
+   "part_estimate": 2,
+   "pdf": 245
+  },
+  {
+   "ref": [
+    "247.8-247.12",
+    "247.34-247.38"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "246.2-246.17"
+   ],
+   "section": "Lesson 6. The magic map",
+   "topic": "adverbs_manner",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete: “The children opened the door …”",
+     "kind": "short",
+     "options": [],
+     "a": "quietly.",
+     "accept": [],
+     "why": "The scene says to open the door quietly.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete: “They saw a room and walked in …”",
+     "kind": "short",
+     "options": [],
+     "a": "slowly.",
+     "accept": [],
+     "why": "The scene says to walk in slowly.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete: “They took the map …”",
+     "kind": "short",
+     "options": [],
+     "a": "quickly.",
+     "accept": [],
+     "why": "The scene says to take the map quickly.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete: “They said ‘Abba-Dabba-Doo’ …”",
+     "kind": "short",
+     "options": [],
+     "a": "loudly.",
+     "accept": [],
+     "why": "The scene says to say the magic words loudly.",
+     "review": ""
+    }
+   ],
+   "id": "B04p247l008s1",
+   "part_estimate": 2,
+   "pdf": 247
+  },
+  {
+   "ref": [
+    "247.12-247.12"
+   ],
+   "slot": 2,
+   "number": "1b",
+   "shared": [
+    "246.2-246.17"
+   ],
+   "section": "Lesson 6. The magic map",
+   "topic": "adverbs_manner",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 247,
+     "label": "chief and children in the scene",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "5",
+     "q": "Complete: “The chief looked at the children …”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted dialogue does not describe how the chief looks at the children.",
+     "review": "The expected manner is not stated in the available text; check the illustration or recording before choosing an adverb."
+    }
+   ],
+   "id": "B04p247l012s2",
+   "part_estimate": 2,
+   "pdf": 247
+  },
+  {
+   "ref": [
+    "247.13-247.13"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "245.18-245.25",
+    "246.2-246.17",
+    "247.2-247.7"
+   ],
+   "section": "Lesson 6. The magic map",
+   "topic": "adverbs_manner",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose a role and read the scene aloud.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner reads the chosen role’s lines and follows the dialogue.",
+     "review": "Oral reading; assess clarity, pronunciation and turn-taking."
+    }
+   ],
+   "id": "B04p247l013s1",
+   "part_estimate": 2,
+   "pdf": 247
+  },
+  {
+   "ref": [
+    "247.14-247.33"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 6. The magic map",
+   "topic": "future_simple_questions_negatives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the Grammar secret about Future Simple questions and negative sentences.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This numbered section presents the question and negative forms of will with examples.",
+     "review": "The rule is captured in the topic; verify the printed table and examples."
+    }
+   ],
+   "id": "B04p247l014s1",
+   "part_estimate": 2,
+   "pdf": 247
+  },
+  {
+   "ref": [
+    "248.2-248.5"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 6. The magic map",
+   "topic": "future_simple_questions_negatives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Imagine you are on the island. Ask and answer what you will do, following the model with will and won’t.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner forms a Future Simple yes/no question and gives a matching positive or negative reply.",
+     "review": "Open pair speaking; accept different sensible island activities with correct question and answer forms."
+    }
+   ],
+   "id": "B04p248l002s1",
+   "part_estimate": 2,
+   "pdf": 248
+  },
+  {
+   "ref": [
+    "248.6-248.9"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [
+    "248.12-248.31"
+   ],
+   "section": "Lesson 6. The magic map",
+   "topic": "future_simple_questions_negatives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Imagine the Tree Monsters ask the chief to let them go. What promises do they make?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The monsters promise to behave well, using will and won’t as in the model.",
+     "review": "Open role-play; accept different suitable promises and assess correct Future Simple forms."
+    }
+   ],
+   "id": "B04p248l006s1",
+   "part_estimate": 2,
+   "pdf": 248
+  },
+  {
+   "ref": [
+    "248.10-248.31"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [],
+   "section": "Lesson 6. The magic map",
+   "topic": "future_simple_questions_negatives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write what the Tree Monsters promise, using the listed actions and behaviour.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The writing should make promises with positive and negative Future Simple sentences.",
+     "review": "Open writing; accept different suitable choices from the list and assess will/won’t plus the base verb."
+    }
+   ],
+   "id": "B04p248l010s1",
+   "part_estimate": 2,
+   "pdf": 248
+  },
+  {
+   "ref": [
+    "249.3-249.4"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 7. On the island",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 249,
+     "label": "map of Abba-Dabba Island",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the map of Abba-Dabba Island and say what you can see there.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task asks learners to identify features shown on the island map.",
+     "review": "The island map is not included in TURN; check it before listing its features."
+    }
+   ],
+   "id": "B04p249l003s1",
+   "part_estimate": 2,
+   "pdf": 249
+  },
+  {
+   "ref": [
+    "249.5-249.7"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 7. On the island",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 249,
+     "label": "story about little Abbu",
+     "needed": true
+    },
+    {
+     "type": "map",
+     "page": 249,
+     "label": "map of Abba-Dabba Island",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Listen to the story about Abbu. Which cave did he go into?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The cave is identified in the story recording, which is not transcribed.",
+     "review": "No recording or confirmed transcript is available; do not infer which cave he entered."
+    },
+    {
+     "label": "2",
+     "q": "What did Abbu see in the cave?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on details in the story recording.",
+     "review": "No recording or confirmed transcript is available for this listening question."
+    }
+   ],
+   "id": "B04p249l005s1",
+   "part_estimate": 2,
+   "pdf": 249
+  },
+  {
+   "ref": [
+    "249.8-249.13"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "250.2-250.7"
+   ],
+   "section": "Lesson 7. On the island",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 249,
+     "label": "story about little Abbu",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "A",
+     "q": "Put event “He walked through the field and turned right” in its correct position in Abbu’s story.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The event order is to be checked by listening to the story again.",
+     "review": "The story recording is unavailable; do not infer the sequence from the route clues alone."
+    },
+    {
+     "label": "B",
+     "q": "Put event “He went up and down the hill” in its correct position in Abbu’s story.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The event order is to be checked by listening to the story again.",
+     "review": "The story recording is unavailable; do not infer the sequence from the route clues alone."
+    },
+    {
+     "label": "C",
+     "q": "Put event “Abbu lived in a village on the island” in its correct position in Abbu’s story.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The event order is to be checked by listening to the story again.",
+     "review": "The story recording is unavailable; do not infer the sequence from the route clues alone."
+    },
+    {
+     "label": "D",
+     "q": "Put event “One morning he went out of the village” in its correct position in Abbu’s story.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The event order is to be checked by listening to the story again.",
+     "review": "The story recording is unavailable; do not infer the sequence from the route clues alone."
+    },
+    {
+     "label": "E",
+     "q": "Put event “He went past the lake” in its correct position in Abbu’s story.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The event order is to be checked by listening to the story again.",
+     "review": "The story recording is unavailable; do not infer the sequence from the route clues alone."
+    },
+    {
+     "label": "F",
+     "q": "Put event “The boy looked into the cave” in its correct position in Abbu’s story.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The event order is to be checked by listening to the story again.",
+     "review": "The story recording is unavailable; do not infer the sequence from the route clues alone."
+    },
+    {
+     "label": "G",
+     "q": "Put event “He swam across the river” in its correct position in Abbu’s story.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The event order is to be checked by listening to the story again.",
+     "review": "The story recording is unavailable; do not infer the sequence from the route clues alone."
+    },
+    {
+     "label": "H",
+     "q": "Put event “He heard some noise in the cave” in its correct position in Abbu’s story.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The event order is to be checked by listening to the story again.",
+     "review": "The story recording is unavailable; do not infer the sequence from the route clues alone."
+    }
+   ],
+   "id": "B04p249l008s1",
+   "part_estimate": 2,
+   "pdf": 249
+  }
+ ]
+}
