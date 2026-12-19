@@ -1,0 +1,552 @@
+{
+ "batch": "B04-172-176",
+ "pages": {
+  "172": [
+   "tasks",
+   18,
+   "text",
+   "4 — настольная игра с командами и полем, расположение которых не восстановлено из текстового слоя."
+  ],
+  "173": [
+   "tasks",
+   19,
+   "text",
+   "Продолжение поля игры; 5a — определить, что болит у Tree Monsters по иллюстрации; 5b — придумать десять упражнений; подпись My body-2 (word search) не содержит сетки или инструкции."
+  ],
+  "174": [
+   "tasks",
+   20,
+   "text",
+   "1a — picture dictionary симптомов; 1b — сопоставление картинок с репликами о самочувствии, нужные изображения отсутствуют."
+  ],
+  "175": [
+   "tasks",
+   21,
+   "text",
+   "1c–1d — устная и письменная история Tree Monsters по отсутствующим картинкам; 2a — чтение напечатанного диалога о Майке."
+  ],
+  "176": [
+   "tasks",
+   22,
+   "text",
+   "2b — семь утверждений true/false по диалогу; 2c–2d — чтение и постановка диалога; 2e — письменный рассказ о Майке."
+  ]
+ },
+ "topics": [
+  {
+   "key": "health_problems",
+   "page": 174,
+   "lang": "en",
+   "title": "Talking about common health problems",
+   "term": "health problem",
+   "definition": "A health problem is an illness or pain that can make someone feel unwell.",
+   "brief": "The Tree Monsters use short sentences to say what hurts. You can name a problem with “I’ve got a headache” or say “My eyes hurt.”",
+   "detail": "The picture dictionary and dialogue name a stomachache, headache, toothache, sore throat, cough, cold and runny nose. Use “I’ve got a …” with words such as headache or a cold. Use “My … hurts” for a body part, as in “My foot hurts.” The text gives symptoms and simple language for describing them; follow the lesson dialogue when practising.",
+   "hint": "Does the sentence name an illness, or does it say that a body part hurts?",
+   "hint2": "Choose “I’ve got a …” for an illness and “My … hurts” for a body part.",
+   "guide": "Choose one symptom from the page. Make a sentence with the matching pattern, then check that the noun and verb agree: “My eyes hurt” but “My foot hurts.”"
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "172.2-172.17",
+    "172.18-172.32",
+    "173.2-173.9",
+    "173.19-173.27"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 5. A healthy body",
+   "topic": "body_parts",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 172,
+     "label": "Board-game path, numbered spaces and movement commands across pages 172–173",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the board game. Follow the numbered path and the body-movement commands in its squares.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task is a classroom board game that uses movement commands and a numbered route.",
+     "review": "The board and layout are not present in the text extract. Check the page images to verify the route, instructions and finish square before describing gameplay."
+    }
+   ],
+   "id": "B04p172l002s1",
+   "part_estimate": 2,
+   "pdf": 172
+  },
+  {
+   "ref": [
+    "173.11-173.14"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [],
+   "section": "Lesson 5. A healthy body",
+   "topic": "health_problems",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 173,
+     "label": "Tree Monsters illustrations showing what hurts",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "The Tree Monsters aren’t well today. What’s the matter with them?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The model gives two examples, but the complete answers depend on the missing illustrations.",
+     "review": "Check the page image to identify each monster’s symptoms and any numbered prompts."
+    }
+   ],
+   "id": "B04p173l011s1",
+   "part_estimate": 2,
+   "pdf": 173
+  },
+  {
+   "ref": [
+    "173.15-173.18"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [
+    "172.2-172.17",
+    "172.18-172.32",
+    "173.2-173.9"
+   ],
+   "section": "Lesson 5. A healthy body",
+   "topic": "body_parts",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 172,
+     "label": "Board-game movement exercises in exercise 4",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write 10 exercises for the Tree Monsters to help them be healthy. Use exercise 4 as a model.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner creates a set of ten movement exercises based on the board-game model.",
+     "review": "Check that the learner writes ten clear exercise instructions using suitable body-part or movement words from the lesson."
+    }
+   ],
+   "id": "B04p173l015s1",
+   "part_estimate": 2,
+   "pdf": 173
+  },
+  {
+   "ref": [
+    "173.28-173.31"
+   ],
+   "slot": 1,
+   "number": "",
+   "shared": [],
+   "section": "Lesson 5. A healthy body",
+   "topic": "health_problems",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 173,
+     "label": "My body-2 word-search grid",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "My body-2 (word search).",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text extract shows a word-search label and two symptom phrases but no grid or directions.",
+     "review": "Check the page image or accompanying material to determine whether the word search is a separate learner activity."
+    }
+   ],
+   "id": "B04p173l028s1",
+   "part_estimate": 2,
+   "pdf": 173
+  },
+  {
+   "ref": [
+    "174.3-174.4"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "174.8-174.19"
+   ],
+   "section": "Lesson 6. I’ve got a headache",
+   "topic": "health_problems",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 174,
+     "label": "Picture dictionary illustrations for health problems",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Picture dictionary: learn the words and phrases shown with the pictures.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The section introduces symptoms through pictures and captions.",
+     "review": "Check the page image to confirm which caption belongs to each illustration; the pictures are absent from the text extract."
+    }
+   ],
+   "id": "B04p174l003s1",
+   "part_estimate": 2,
+   "pdf": 174
+  },
+  {
+   "ref": [
+    "174.5-174.19"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "174.8-174.19"
+   ],
+   "section": "Lesson 6. I’ve got a headache",
+   "topic": "health_problems",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 174,
+     "label": "Numbered Tree Monsters and lettered speech bubbles",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "What happened to Rotty and Moldy? Match the numbered pictures in exercise 1a with the speech bubbles. Model: 1 – E.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task connects numbered pictures with the symptoms in the speech bubbles; the model confirms only one pair.",
+     "review": "Check the page image to see all numbered pictures, lettered bubbles and intended matches."
+    }
+   ],
+   "id": "B04p174l005s1",
+   "part_estimate": 2,
+   "pdf": 174
+  },
+  {
+   "ref": [
+    "175.2-175.5"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "175.17-175.25"
+   ],
+   "section": "Lesson 6. I’ve got a headache",
+   "topic": "health_problems",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 174,
+     "label": "Picture sequence for the Tree Monsters story",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make up a story about the Tree Monsters. Use the pictures and the word prompts.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner builds a story from a picture sequence and word prompts; more than one story may fit.",
+     "review": "Check the missing pictures to confirm the events and their order. Assess whether the story connects the prompts with the symptoms shown."
+    }
+   ],
+   "id": "B04p175l002s1",
+   "part_estimate": 2,
+   "pdf": 175
+  },
+  {
+   "ref": [
+    "175.6-175.6"
+   ],
+   "slot": 1,
+   "number": "1d",
+   "shared": [
+    "175.3-175.5",
+    "175.17-175.25"
+   ],
+   "section": "Lesson 6. I’ve got a headache",
+   "topic": "health_problems",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 174,
+     "label": "Picture sequence for the Tree Monsters story",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write the story about the Tree Monsters.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a story based on exercise 1c and the picture sequence.",
+     "review": "Check the missing pictures to verify the events; assess whether the written story follows the sequence and includes relevant details."
+    }
+   ],
+   "id": "B04p175l006s1",
+   "part_estimate": 2,
+   "pdf": 175
+  },
+  {
+   "ref": [
+    "175.7-175.16",
+    "176.2-176.10"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 6. I’ve got a headache",
+   "topic": "health_problems",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Mike is in bed. Listen, read and answer: Is he ill?",
+     "kind": "short",
+     "options": [],
+     "a": "Yes, he is.",
+     "accept": [
+      "Yes."
+     ],
+     "why": "The printed dialogue says Mike’s leg, head and teeth hurt, and his mum tells him to take pills and stay in bed.",
+     "review": ""
+    }
+   ],
+   "id": "B04p175l007s1",
+   "part_estimate": 2,
+   "pdf": 175
+  },
+  {
+   "ref": [
+    "176.11-176.19"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "175.9-175.16",
+    "176.2-176.10"
+   ],
+   "section": "Lesson 6. I’ve got a headache",
+   "topic": "health_problems",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Is this statement true or false? “It’s Friday morning.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The printed dialogue does not state the day or time.",
+     "review": "Check the listening recording or surrounding context to verify the day and time."
+    },
+    {
+     "label": "2",
+     "q": "Is this statement true or false? “Mike’s leg hurts.”",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "Mike tells his mum that his leg hurts.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Is this statement true or false? “Mike’s got a headache and toothache.”",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "Mike says that he has a headache and toothache in the printed dialogue.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Is this statement true or false? “Mike wants to go to school.”",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "Mike asks his mum if he can go for a walk, not go to school.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Is this statement true or false? “Mike wants to go for a walk.”",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "Mike asks his mum if he can go for a walk.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Is this statement true or false? “Mike’s mum gives him some crisps.”",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "His mum tells him to take pills; the dialogue does not say that she gives him crisps.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Is this statement true or false? “Mike doesn’t go to school on Saturday.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The dialogue mentions Saturday but does not say whether Mike goes to school that day.",
+     "review": "Check the recording or another passage for the intended information about Mike’s Saturday schedule."
+    }
+   ],
+   "id": "B04p176l011s1",
+   "part_estimate": 2,
+   "pdf": 176
+  },
+  {
+   "ref": [
+    "176.20-176.21"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "175.9-175.16",
+    "176.2-176.10"
+   ],
+   "section": "Lesson 6. I’ve got a headache",
+   "topic": "health_problems",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose a role and read the dialogue.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners practise reading the printed dialogue as Mike and his mum.",
+     "review": "Check that each learner reads the assigned role clearly and follows the dialogue."
+    }
+   ],
+   "id": "B04p176l020s1",
+   "part_estimate": 2,
+   "pdf": 176
+  },
+  {
+   "ref": [
+    "176.22-176.23"
+   ],
+   "slot": 1,
+   "number": "2d",
+   "shared": [
+    "175.9-175.16",
+    "176.2-176.10"
+   ],
+   "section": "Lesson 6. I’ve got a headache",
+   "topic": "health_problems",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Act out the dialogue.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners perform the dialogue as Mike and his mum.",
+     "review": "Check that the learners act out both roles and communicate the dialogue clearly."
+    }
+   ],
+   "id": "B04p176l022s1",
+   "part_estimate": 2,
+   "pdf": 176
+  },
+  {
+   "ref": [
+    "176.24-176.25"
+   ],
+   "slot": 1,
+   "number": "2e",
+   "shared": [
+    "175.9-175.16",
+    "176.2-176.19"
+   ],
+   "section": "Lesson 6. I’ve got a headache",
+   "topic": "health_problems",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write the story about Mike. Use exercises 2a and 2b.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a narrative based on the printed dialogue and true/false statements.",
+     "review": "Check that the story follows the dialogue and uses accurate details from exercise 2b."
+    }
+   ],
+   "id": "B04p176l024s1",
+   "part_estimate": 2,
+   "pdf": 176
+  }
+ ]
+}
