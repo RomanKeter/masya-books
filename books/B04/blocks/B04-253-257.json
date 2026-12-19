@@ -1,0 +1,394 @@
+{
+ "batch": "B04-253-257",
+ "pages": {
+  "253": [
+   "tasks",
+   99,
+   "text",
+   "2a–2b — ответы по вымышленному проекту Island Wow; 3 — выбрать остров; 4 — исследовать или придумать собственный остров."
+  ],
+  "254": [
+   "tasks",
+   100,
+   "text",
+   "1a — обмен волшебной карты на шестую жемчужину описан в диалоге; 1b — чтение ролей; 2 — тело сообщения Эльфин отсутствует в извлечении."
+  ],
+  "255": [
+   "tasks",
+   101,
+   "text",
+   "3a — порядок фотографий к песне требует отсутствующих картинок и аудио; 3b — открытый ответ; 4 — поле настольной игры продолжается на страницах 256–257."
+  ],
+  "256": [
+   "carry",
+   102,
+   "text",
+   "Продолжение поля настольной игры exercise 4 со страницы 255; отдельного номера задания на странице нет."
+  ],
+  "257": [
+   "carry",
+   103,
+   "text",
+   "Продолжение поля настольной игры exercise 4 со страницы 255; отдельного номера задания на странице нет."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "253.2-253.18"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 8. Project “An unusual island”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read Liz’s project about Island Wow. Explain why she calls it an unusual island.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project describes unusual features such as the invented language, snow on a warm island, colourful fields, extraordinary animal abilities and a very high water slide.",
+     "review": "Open reading response; accept relevant unusual details from the printed project."
+    }
+   ],
+   "id": "B04p253l002s1",
+   "part_estimate": 2,
+   "pdf": 253
+  },
+  {
+   "ref": [
+    "253.19-253.20"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "253.4-253.18"
+   ],
+   "section": "Lesson 8. Project “An unusual island”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Where is Island Wow?",
+     "kind": "short",
+     "options": [],
+     "a": "In the Atlantic Ocean.",
+     "accept": [
+      "The Atlantic Ocean."
+     ],
+     "why": "The project places Island Wow in the Atlantic Ocean.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "What is the weather like on Island Wow?",
+     "kind": "short",
+     "options": [],
+     "a": "It is warm and sunny all year round, but sometimes it snows at night.",
+     "accept": [
+      "Warm and sunny all year; sometimes it snows at night."
+     ],
+     "why": "The text gives both the usual weather and the unusual snow at night.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "What language do people speak on Island Wow?",
+     "kind": "short",
+     "options": [],
+     "a": "Wowish.",
+     "accept": [
+      "The Wowish language."
+     ],
+     "why": "The project names the island’s language as Wowish.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "What can you see on Island Wow?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Examples include a deep sea, long rivers, colourful fields and meadows, and an amusement park.",
+     "review": "Several answers are possible; accept relevant places or features from the project."
+    },
+    {
+     "label": "5",
+     "q": "What animals live on Island Wow?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text mentions koalas, deer, lynxes, penguins, tigers, sharks and whales.",
+     "review": "Several answers are possible; accept animals named in the project."
+    },
+    {
+     "label": "6",
+     "q": "What can you do on Island Wow?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text mentions picking berries and mushrooms, riding an ostrich, swimming with sea animals and using a water slide.",
+     "review": "Several answers are possible; accept activities named in the project."
+    }
+   ],
+   "id": "B04p253l019s1",
+   "part_estimate": 2,
+   "pdf": 253
+  },
+  {
+   "ref": [
+    "253.21-253.21"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "252.6-252.18",
+    "253.4-253.18"
+   ],
+   "section": "Lesson 8. Project “An unusual island”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose which island you would like to visit and explain why.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner chooses Mauritius or Island Wow and supports the choice with reasons.",
+     "review": "Personal preference; accept either island with a relevant explanation."
+    }
+   ],
+   "id": "B04p253l021s1",
+   "part_estimate": 2,
+   "pdf": 253
+  },
+  {
+   "ref": [
+    "253.22-253.24"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 8. Project “An unusual island”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Find information about an interesting island or invent one. Write a project using the questions in exercise 1b as a plan.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project should describe the island using the plan’s questions about location, weather, language, sights, animals and activities.",
+     "review": "Open research or creative writing; assess coverage of the plan and clear, organised English."
+    }
+   ],
+   "id": "B04p253l022s1",
+   "part_estimate": 2,
+   "pdf": 253
+  },
+  {
+   "ref": [
+    "254.3-254.21"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 9. The sixth pearl",
+   "topic": "future_simple",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read and listen to the scene. How did the children get the sixth pearl?",
+     "kind": "short",
+     "options": [],
+     "a": "They gave the chief the Magic Map, and he gave them the pearl.",
+     "accept": [
+      "They exchanged the Magic Map for the pearl.",
+      "They traded the map for the pearl."
+     ],
+     "why": "Liz offers the Magic Map in exchange for the chief’s pearl, and the chief gives it to them.",
+     "review": ""
+    }
+   ],
+   "id": "B04p254l003s1",
+   "part_estimate": 2,
+   "pdf": 254
+  },
+  {
+   "ref": [
+    "254.22-254.22"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "254.6-254.21"
+   ],
+   "section": "Lesson 9. The sixth pearl",
+   "topic": "future_simple",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose a role and read the scene aloud.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner reads the chosen character’s lines and follows the scene’s speaker turns.",
+     "review": "Oral reading; assess clarity, pronunciation and turn-taking."
+    }
+   ],
+   "id": "B04p254l022s1",
+   "part_estimate": 2,
+   "pdf": 254
+  },
+  {
+   "ref": [
+    "254.23-254.36"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 9. The sixth pearl",
+   "topic": "",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 254,
+     "label": "Elfin’s message and any blank lines",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete Elfin’s message.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted page shows the greeting, sign-off and a list of past-tense words, but not the message body or blanks.",
+     "review": "The message text appears missing from the extraction. Inspect the printed page or image before supplying sentences."
+    }
+   ],
+   "id": "B04p254l023s1",
+   "part_estimate": 2,
+   "pdf": 254
+  },
+  {
+   "ref": [
+    "255.2-255.19"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 9. The sixth pearl",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 255,
+     "label": "“What a Wonderful World” song",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 255,
+     "label": "pictures to put in order",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to “What a Wonderful World” and put the pictures in the correct order.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The picture sequence and song audio are needed to complete the task.",
+     "review": "The pictures and audio are not included in TURN; do not infer their order from the lyrics alone."
+    }
+   ],
+   "id": "B04p255l002s1",
+   "part_estimate": 2,
+   "pdf": 255
+  },
+  {
+   "ref": [
+    "255.20-255.21"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 9. The sixth pearl",
+   "topic": "landscapes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say as many sentences as you can about why the world is wonderful.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives relevant ideas about the natural world or people.",
+     "review": "Open response; accept varied meaningful sentences."
+    }
+   ],
+   "id": "B04p255l020s1",
+   "part_estimate": 2,
+   "pdf": 255
+  },
+  {
+   "ref": [
+    "255.22-255.25"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "256.2-256.20",
+    "257.2-257.19"
+   ],
+   "section": "Lesson 9. The sixth pearl",
+   "topic": "future_simple_questions_negatives",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 256,
+     "label": "board game route across pages 256–257",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the board game and decide who will help the Tree Monsters, following the route questions and the model.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The game’s route and choices depend on the board layout across the next two pages.",
+     "review": "The board layout is not represented in the extracted text; inspect the printed pages before following or scoring the game."
+    }
+   ],
+   "id": "B04p255l022s1",
+   "part_estimate": 2,
+   "pdf": 255
+  }
+ ]
+}
