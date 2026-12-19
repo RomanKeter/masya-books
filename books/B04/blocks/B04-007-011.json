@@ -1,0 +1,350 @@
+{
+ "batch": "B04-007-011",
+ "pages": {
+  "7": [
+   "other",
+   null,
+   "text",
+   "Титульные и издательские сведения, условные обозначения."
+  ],
+  "8": [
+   "other",
+   null,
+   "text",
+   "Contents. Оглавление."
+  ],
+  "9": [
+   "review",
+   4,
+   "text",
+   "1a — picture dictionary. Слова и переводы видны, но рисунки и часть транскрипционных символов недоступны в текстовом слое."
+  ],
+  "10": [
+   "review",
+   5,
+   "text",
+   "1b требует фотографий; 2a требует аудиозаписи и изображений; 2b — таблица глагола be, взаимное расположение частей которой не сохранено в текстовом слое."
+  ],
+  "11": [
+   "review",
+   6,
+   "text",
+   "2c — устное исполнение чанту; 3a и 3b требуют изображений персонажей. Нужны критерии устной оценки и сверка визуального материала."
+  ]
+ },
+ "topics": [
+  {
+   "key": "holiday_places",
+   "page": 9,
+   "lang": "en",
+   "title": "Places to spend your summer holidays",
+   "term": "summer holiday",
+   "definition": "A holiday in summer, when school is closed.",
+   "brief": "Where can you spend your summer holiday? You can stay at home, go to the seaside, visit the country or travel abroad. These place words help you say where you are.",
+   "detail": "Imagine your friend asks, “Where are you on holiday?” You can answer, “I’m at the seaside” or “I’m in the country.” Use at home for your home, in town for a town, at summer camp for a camp, in the mountains for a mountain area, and abroad for another country. Listen to the preposition in each phrase. A common mistake is to say “in home”. The phrase in this lesson is at home. Check your answer by reading the whole place phrase aloud.",
+   "hint": "Which place word matches where you are spending your holiday?",
+   "hint2": "Choose the phrase that names the place, then read it with “I’m”.",
+   "guide": "Choose a place from the picture dictionary. Say “I’m …” and add the whole place phrase. Check that the preposition belongs with the place."
+  },
+  {
+   "key": "present_be",
+   "page": 10,
+   "lang": "en",
+   "title": "The present simple of be",
+   "term": "the verb be",
+   "definition": "A verb with the present forms am, is and are. It can tell who someone is, how someone feels or where someone is.",
+   "brief": "When you say where you are, use a form of be. Say “I am at home.” With he, she or it, use is. With we, you or they, use are.",
+   "detail": "Look at the subject first. “I am on holiday.” “My friend is at summer camp.” “My parents are in town.” The subject helps you choose am, is or are. A common mistake is to say “They is”. Check by saying the subject and verb together: “They are.” The short forms are I’m, he’s, she’s and you’re. Expand the short form to check it.",
+   "hint": "Who or what is the sentence about?",
+   "hint2": "Find the subject, then choose am, is or are to agree with it.",
+   "guide": "Try a new sentence: “We ___ in the park.” Say we with each form of be. Choose the form that sounds right, then check that the subject and verb agree."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "10.2-10.4"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 1. Summer photos",
+   "topic": "holiday_places",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 10,
+     "label": "Photos of Liz, Mike, Mrs Read, Mikita and Nastsya",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the photos and speak about the characters. Model: Liz is at the seaside.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a speaking task. A suitable response names a character and describes the place shown in the photo.",
+     "review": "The referenced character photos are not present in the text layer. A reviewer needs the images and oral-response criteria."
+    }
+   ],
+   "id": "B04p010l002s1",
+   "part_estimate": 1,
+   "pdf": 10
+  },
+  {
+   "ref": [
+    "10.5-10.7",
+    "10.8-10.18"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 1. Summer photos",
+   "topic": "holiday_places",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 10,
+     "label": "Chant “Look! It’s a summer day” recording",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 9,
+     "label": "Pictures in exercise 1a",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the chant “Look! It’s a summer day” and match the verses with the pictures in exercise 1a.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task asks the learner to match each heard verse to a picture.",
+     "review": "The audio recording and exercise 1a pictures are unavailable. The printed lyrics alone do not establish the intended picture matches."
+    }
+   ],
+   "id": "B04p010l005s1",
+   "part_estimate": 1,
+   "pdf": 10
+  },
+  {
+   "ref": [
+    "10.20-10.32",
+    "11.2-11.15"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 1. Summer photos",
+   "topic": "present_be",
+   "assets": [
+    {
+     "type": "table",
+     "page": 10,
+     "label": "Grammar table for the present simple of be, continued on page 11",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the grammar table for the present simple of be. The text layer lists subject groups and sentence endings, but does not preserve their columns or blanks.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise is a table completion task matching subjects with forms of be and sentence endings.",
+     "review": "The table layout and blanks are not recoverable from the text layer, so the intended combinations cannot be established safely."
+    }
+   ],
+   "id": "B04p010l020s1",
+   "part_estimate": 1,
+   "pdf": 10
+  },
+  {
+   "ref": [
+    "11.16-11.16"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [],
+   "section": "Lesson 1. Summer photos",
+   "topic": "holiday_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read and say the chant from exercise 2a.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is an oral reading and speaking activity based on the chant printed on page 10.",
+     "review": "A reviewer should assess pronunciation and intelligibility. Audio is not supplied for a model pronunciation."
+    }
+   ],
+   "id": "B04p011l016s1",
+   "part_estimate": 1,
+   "pdf": 11
+  },
+  {
+   "ref": [
+    "11.17-11.23"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 1. Summer photos",
+   "topic": "holiday_places",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 9,
+     "label": "Pictures in exercise 1a showing the characters",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Look at the pictures in exercise 1a. Who is speaking? “I’m climbing a mountain with my uncle.”",
+     "kind": "matching",
+     "options": [
+      "Liz",
+      "Mike",
+      "Mrs Read",
+      "Mikita",
+      "Nastsya"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The speaker is identified by matching the sentence to the character shown in the picture.",
+     "review": "The pictures needed to identify the speaker are unavailable."
+    },
+    {
+     "label": "2",
+     "q": "Look at the pictures in exercise 1a. Who is speaking? “I’m with my pupils abroad.”",
+     "kind": "matching",
+     "options": [
+      "Liz",
+      "Mike",
+      "Mrs Read",
+      "Mikita",
+      "Nastsya"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The speaker is identified by matching the sentence to the character shown in the picture.",
+     "review": "The pictures needed to identify the speaker are unavailable."
+    },
+    {
+     "label": "3",
+     "q": "Look at the pictures in exercise 1a. Who is speaking? “I’m playing at summer camp.”",
+     "kind": "matching",
+     "options": [
+      "Liz",
+      "Mike",
+      "Mrs Read",
+      "Mikita",
+      "Nastsya"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The speaker is identified by matching the sentence to the character shown in the picture.",
+     "review": "The pictures needed to identify the speaker are unavailable."
+    },
+    {
+     "label": "4",
+     "q": "Look at the pictures in exercise 1a. Who is speaking? “We are swimming in the sea.”",
+     "kind": "matching",
+     "options": [
+      "Liz",
+      "Mike",
+      "Mrs Read",
+      "Mikita",
+      "Nastsya"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The speaker is identified by matching the sentence to the character shown in the picture.",
+     "review": "The pictures needed to identify the speaker are unavailable."
+    },
+    {
+     "label": "5",
+     "q": "Look at the pictures in exercise 1a. Who is speaking? “I’m in the park in town.”",
+     "kind": "matching",
+     "options": [
+      "Liz",
+      "Mike",
+      "Mrs Read",
+      "Mikita",
+      "Nastsya"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The speaker is identified by matching the sentence to the character shown in the picture.",
+     "review": "The pictures needed to identify the speaker are unavailable."
+    },
+    {
+     "label": "6",
+     "q": "Look at the pictures in exercise 1a. Who is speaking? “I’m in the country with my family.”",
+     "kind": "matching",
+     "options": [
+      "Liz",
+      "Mike",
+      "Mrs Read",
+      "Mikita",
+      "Nastsya"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The speaker is identified by matching the sentence to the character shown in the picture.",
+     "review": "The pictures needed to identify the speaker are unavailable."
+    }
+   ],
+   "id": "B04p011l017s1",
+   "part_estimate": 1,
+   "pdf": 11
+  },
+  {
+   "ref": [
+    "11.24-11.29"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 1. Summer photos",
+   "topic": "holiday_places",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 9,
+     "label": "Character photos in exercise 1a",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play a guessing game in pairs. Student 1 asks questions and guesses the character. Student 2 thinks of Liz, Mike or Mrs Read and answers. Use the prompts “Who are you with?”, “What are you doing?” and “Where are you?”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a pair speaking activity with an open response. Answers depend on the character chosen and the conversation.",
+     "review": "Open pair speaking task. A reviewer needs the character images and assessment criteria for spoken interaction."
+    }
+   ],
+   "id": "B04p011l024s1",
+   "part_estimate": 1,
+   "pdf": 11
+  }
+ ]
+}
