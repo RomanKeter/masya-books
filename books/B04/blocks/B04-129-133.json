@@ -1,0 +1,482 @@
+{
+ "batch": "B04-129-133",
+ "pages": {
+  "129": [
+   "tasks",
+   124,
+   "text",
+   "2 — сообщение Эльфина с пропусками и списком неправильных глаголов; 1a — вопросы по письму Насти."
+  ],
+  "130": [
+   "tasks",
+   125,
+   "text",
+   "1b — чтение по четырём этапам праздника; ответы опираются на письмо Насти."
+  ],
+  "131": [
+   "tasks",
+   126,
+   "text",
+   "2 — открытый проект письма; 1 — исполнение песни по напечатанным словам; 2 — личное описание особого дня."
+  ],
+  "132": [
+   "tasks",
+   127,
+   "text",
+   "2 — вопросы по рождественским открыткам; точное родство Криса в тексте не указано."
+  ],
+  "133": [
+   "tasks",
+   128,
+   "text",
+   "3 — сопоставление рождественских шуток; 4a требует отсутствующих картинок для порядка действий."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "129.2-129.3",
+    "129.20-129.25"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "128.2-128.23"
+   ],
+   "section": "Lesson 7. The third pearl",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete Elfin’s message to his parents. Use the past-tense verbs in the word bank.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extract shows the beginning and end of the message plus the verb bank, but not the message sentences where the verbs belong.",
+     "review": "The message body and blank positions are missing from the extract. Check the page image before assigning the six verbs."
+    }
+   ],
+   "id": "B04p129l002s1",
+   "part_estimate": 1,
+   "pdf": 129
+  },
+  {
+   "ref": [
+    "129.5-129.10"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "129.11-129.18",
+    "130.2-130.14"
+   ],
+   "section": "Lesson 8. Project “My favourite holiday”",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "What special day does Nastsya write about?",
+     "kind": "short",
+     "options": [],
+     "a": "Her birthday.",
+     "accept": [
+      "A birthday."
+     ],
+     "why": "The text describes birthday presents and a cake with candles, and the guests say “Happy …!”",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Who does she celebrate it with?",
+     "kind": "short",
+     "options": [],
+     "a": "Her family, friends and relatives.",
+     "accept": [
+      "Her friends and relatives with her family."
+     ],
+     "why": "Nastsya says she invites friends and relatives to celebrate with her and her family.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "What do her parents, relatives and friends say?",
+     "kind": "short",
+     "options": [],
+     "a": "“Happy Birthday!”",
+     "accept": [
+      "Happy birthday."
+     ],
+     "why": "The letter says that her parents, friends and relatives say “Happy …!” after she blows out the candles.",
+     "review": ""
+    }
+   ],
+   "id": "B04p129l005s1",
+   "part_estimate": 1,
+   "pdf": 129
+  },
+  {
+   "ref": [
+    "130.15-130.19"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "129.11-129.18",
+    "130.2-130.14"
+   ],
+   "section": "Lesson 8. Project “My favourite holiday”",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "In pairs, read about the beginning of the special day.",
+     "kind": "short",
+     "options": [],
+     "a": "In the morning Nastsya gets up, sees a present and a card from her parents, and feels happy.",
+     "accept": [
+      "She sees a present and card from her parents when she gets up."
+     ],
+     "why": "The letter describes how the day begins in the morning.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "In pairs, read about preparation for the celebration.",
+     "kind": "short",
+     "options": [],
+     "a": "After lunch Nastsya, her mum and granny prepare the table and dinner.",
+     "accept": [
+      "Her mum cooks, her granny helps, and Nastsya helps lay the table."
+     ],
+     "why": "The letter says the family begins laying the table after lunch; her mum cooks and her granny helps.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "In pairs, read about the celebration.",
+     "kind": "short",
+     "options": [],
+     "a": "Friends and relatives come at 5 p.m., give presents and cards, have dinner and cake, then listen to music, play games, dance and sing karaoke.",
+     "accept": [
+      "They celebrate with dinner, cake, music, games, dancing and karaoke."
+     ],
+     "why": "These activities are described in the celebration section of the letter.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "In pairs, read about Nastsya’s impressions of the special day.",
+     "kind": "short",
+     "options": [],
+     "a": "She is happy and thinks the celebration is fun.",
+     "accept": [
+      "She feels happy; they are happy and have fun."
+     ],
+     "why": "The letter says Nastsya is very happy and that the celebration is fun.",
+     "review": ""
+    }
+   ],
+   "id": "B04p130l015s1",
+   "part_estimate": 1,
+   "pdf": 130
+  },
+  {
+   "ref": [
+    "131.2-131.10"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "130.15-130.19"
+   ],
+   "section": "Lesson 8. Project “My favourite holiday”",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Choose a special day to write about.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner chooses a special day for the letter.",
+     "review": "Open choice. Check that the chosen day is named clearly."
+    },
+    {
+     "label": "2",
+     "q": "Make a Help Box with key words for each part of the story, using the plan from exercise 1b.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner prepares vocabulary for the beginning, preparation, celebration and impressions.",
+     "review": "Open planning task. Check that the key words are relevant to the four parts in exercise 1b."
+    },
+    {
+     "label": "3",
+     "q": "Write a letter about your favourite special day to one or more textbook characters, using your plan.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a personal letter using the project plan.",
+     "review": "Open writing task. Check that the letter describes the chosen day and follows the plan."
+    },
+    {
+     "label": "4",
+     "q": "Read your letter and correct your mistakes.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner reviews and corrects the draft before submitting it.",
+     "review": "Check that the learner has reread the letter and corrected errors."
+    },
+    {
+     "label": "5",
+     "q": "Hand in the letter to the teacher.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project instructions require submitting the finished letter.",
+     "review": "Confirm that the finished letter is ready to hand in."
+    }
+   ],
+   "id": "B04p131l002s1",
+   "part_estimate": 1,
+   "pdf": 131
+  },
+  {
+   "ref": [
+    "131.11-131.23"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [
+    "132.2-132.7"
+   ],
+   "section": "Lesson 9. Christmas fun",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Sing the song, “Dashing through the snow”.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner sings the Christmas song using the printed lyrics.",
+     "review": "Open singing task. Check that the learner follows the printed lyrics and sings the song clearly."
+    }
+   ],
+   "id": "B04p131l011s1",
+   "part_estimate": 1,
+   "pdf": 131
+  },
+  {
+   "ref": [
+    "131.24-131.27"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 9. Christmas fun",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Use the prompts to describe how your special day begins a week beforehand: whom you invite, what cards you send and what you think about.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal description based on the prompts and the printed model.",
+     "review": "Open speaking or writing task. Check that the learner covers the timing, invitations, cards and preparation for the celebration."
+    }
+   ],
+   "id": "B04p131l024s1",
+   "part_estimate": 1,
+   "pdf": 131
+  },
+  {
+   "ref": [
+    "132.8-132.25"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 9. Christmas fun",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Look at the Christmas cards. What are Mike’s parents’ names?",
+     "kind": "short",
+     "options": [],
+     "a": "Linda and David.",
+     "accept": [
+      "Linda and David Richardson."
+     ],
+     "why": "One card is addressed to Linda, David and Mike; another mentions Aunt Linda and Uncle David.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Who is Chris?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Chris addresses Linda and David as Aunt Linda and Uncle David, but the cards do not state the exact relationship to Mike.",
+     "review": "The cards show Chris is connected to Mike’s family, but do not identify whether Chris is a cousin or another relative. Check another source before giving an exact relationship."
+    }
+   ],
+   "id": "B04p132l008s1",
+   "part_estimate": 1,
+   "pdf": 132
+  },
+  {
+   "ref": [
+    "133.2-133.55"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 9. Christmas fun",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Match the joke question: What do snowmen eat for breakfast?",
+     "kind": "short",
+     "options": [],
+     "a": "Snowflakes.",
+     "accept": [
+      "C"
+     ],
+     "why": "The matching answer is “Snowflakes.”",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Match the joke question: What do monkeys sing at Christmas?",
+     "kind": "short",
+     "options": [],
+     "a": "“Jungle bells!”",
+     "accept": [
+      "D"
+     ],
+     "why": "The matching answer is “Jungle bells!”",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Match the joke question: What bird cannot fly?",
+     "kind": "short",
+     "options": [],
+     "a": "Roast turkey.",
+     "accept": [
+      "G"
+     ],
+     "why": "A roast turkey cannot fly in the joke’s answer.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Match the joke question: What do you have in December that you don’t have in any other month?",
+     "kind": "short",
+     "options": [],
+     "a": "The letter “D”.",
+     "accept": [
+      "A"
+     ],
+     "why": "December has the letter D; the other months do not.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Match the joke question: Who gives presents to elephants?",
+     "kind": "short",
+     "options": [],
+     "a": "Elephanta Claus.",
+     "accept": [
+      "B"
+     ],
+     "why": "The pun answer is “Elephanta Claus.”",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Match the joke question: Can I have a puppy?",
+     "kind": "short",
+     "options": [],
+     "a": "No, you can’t. You can have turkey like everybody else!",
+     "accept": [
+      "E"
+     ],
+     "why": "This is the answer about having turkey instead of a puppy.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Match the joke question: What game do cows play at Christmas?",
+     "kind": "short",
+     "options": [],
+     "a": "Moo-sical chairs.",
+     "accept": [
+      "F"
+     ],
+     "why": "The matching answer is “Moo-sical chairs.”",
+     "review": ""
+    }
+   ],
+   "id": "B04p133l002s1",
+   "part_estimate": 1,
+   "pdf": 133
+  },
+  {
+   "ref": [
+    "133.4-133.15"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 9. Christmas fun",
+   "topic": "holiday_activities",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 133,
+     "label": "Six pictures to order for making a Christmas cracker",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the instructions for making a Christmas cracker and put the pictures in the correct order.",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The numbered written instructions are visible, but matching them to the pictures requires the missing illustrations.",
+     "review": "The pictures are absent from the text extract. Check the page image to verify the order of the six illustrated steps."
+    }
+   ],
+   "id": "B04p133l004s1",
+   "part_estimate": 1,
+   "pdf": 133
+  }
+ ]
+}
