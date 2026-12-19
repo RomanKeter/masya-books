@@ -1,0 +1,364 @@
+{
+ "batch": "B04-134-138",
+ "pages": {
+  "134": [
+   "tasks",
+   129,
+   "text",
+   "4b — изготовление рождественской хлопушки по шагам на предыдущей странице; Lesson 10 — презентация проекта; Lesson 11 — вопросы по напечатанной песне. Отдельная строка о matching pairs не содержит ясной инструкции и отмечена на проверку."
+  ],
+  "135": [
+   "carry",
+   130,
+   "text",
+   "Продолжение текста песни Rudolph the Red-Nosed Reindeer для упражнений 1a–1c на страницах 134 и 136."
+  ],
+  "136": [
+   "tasks",
+   131,
+   "text",
+   "1b–1c — чтение и исполнение песни; 2a зависит от иллюстраций, которых нет в текстовом извлечении; 2b — чтение слов."
+  ],
+  "137": [
+   "tasks",
+   132,
+   "text",
+   "Текст о рождественских и новогодних фактах; упражнение 3 просит выбрать наиболее интересный факт."
+  ],
+  "138": [
+   "carry",
+   133,
+   "text",
+   "Продолжение списка рождественских и новогодних фактов со страницы 137; текст нужен для обсуждения и следующего упражнения на странице 139."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "134.2-134.3"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "133.4-133.11"
+   ],
+   "section": "Lesson 9. Christmas fun",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make a Christmas cracker using the instructions, then give it to your friend.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner makes and gives a Christmas cracker by following the steps in exercise 4a.",
+     "review": "Check that the cracker follows the six written steps and is ready to give to a friend."
+    }
+   ],
+   "id": "B04p134l002s1",
+   "part_estimate": 1,
+   "pdf": 134
+  },
+  {
+   "ref": [
+    "134.4-134.4"
+   ],
+   "slot": 1,
+   "number": "",
+   "shared": [],
+   "section": "Lesson 9. Christmas fun",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Past forms of irregular verbs (matching pairs – units 1–4).",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The page contains this standalone activity label but no visible instruction.",
+     "review": "Check the page image to determine whether this is a task and, if so, what learners are asked to do."
+    }
+   ],
+   "id": "B04p134l004s1",
+   "part_estimate": 1,
+   "pdf": 134
+  },
+  {
+   "ref": [
+    "134.5-134.6"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 10. Project presentation",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Present your story to the class.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner presents a prepared story to classmates.",
+     "review": "Assess whether the story is clear and the learner presents it audibly to the class."
+    }
+   ],
+   "id": "B04p134l005s1",
+   "part_estimate": 1,
+   "pdf": 134
+  },
+  {
+   "ref": [
+    "134.7-134.8"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 10. Project presentation",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to your classmates and choose the two most popular holidays.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The choices depend on the classmates' presentations.",
+     "review": "Check that the learner listens to the presentations and selects two holidays that were most often presented or preferred."
+    }
+   ],
+   "id": "B04p134l007s1",
+   "part_estimate": 1,
+   "pdf": 134
+  },
+  {
+   "ref": [
+    "134.10-134.13"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "135.2-135.33",
+    "136.2-136.8"
+   ],
+   "section": "Lesson 11. Christmas and New Year",
+   "topic": "holiday_activities",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 134,
+     "label": "Christmas song recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "How many reindeer has Santa Claus got?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the Christmas song used for the listening exercise.",
+     "review": "The recording is not included in the available materials. Check the listening answer against the actual recording; do not infer it from the printed lyrics alone."
+    },
+    {
+     "label": "2",
+     "q": "What are their names?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the Christmas song used for the listening exercise.",
+     "review": "The recording is not included in the available materials. Check the listening answer against the actual recording; do not infer it from the printed lyrics alone."
+    },
+    {
+     "label": "3",
+     "q": "Did the other reindeer like Rudolph?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the Christmas song used for the listening exercise.",
+     "review": "The recording is not included in the available materials. Check the listening answer against the actual recording; do not infer it from the printed lyrics alone."
+    },
+    {
+     "label": "4",
+     "q": "Why is Rudolph a special reindeer?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the Christmas song used for the listening exercise.",
+     "review": "The recording is not included in the available materials. Check the listening answer against the actual recording; do not infer it from the printed lyrics alone."
+    }
+   ],
+   "id": "B04p134l010s1",
+   "part_estimate": 1,
+   "pdf": 134
+  },
+  {
+   "ref": [
+    "136.9-136.9"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "135.2-135.33",
+    "136.2-136.8"
+   ],
+   "section": "Lesson 11. Christmas and New Year",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the song expressively.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is an oral reading task using the printed song.",
+     "review": "Assess clear reading, suitable stress and expressive delivery against the printed lyrics."
+    }
+   ],
+   "id": "B04p136l009s1",
+   "part_estimate": 1,
+   "pdf": 136
+  },
+  {
+   "ref": [
+    "136.10-136.10"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "135.2-135.33",
+    "136.2-136.8"
+   ],
+   "section": "Lesson 11. Christmas and New Year",
+   "topic": "holiday_activities",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 136,
+     "label": "Christmas song recording or melody",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Sing the Christmas song.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner sings the song printed on pages 135–136.",
+     "review": "The recording or melody is not included in the available materials. Check the song against the book's audio before assessing the tune."
+    }
+   ],
+   "id": "B04p136l010s1",
+   "part_estimate": 1,
+   "pdf": 136
+  },
+  {
+   "ref": [
+    "136.11-136.11"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 11. Christmas and New Year",
+   "topic": "holiday_activities",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 136,
+     "label": "Pictures used to guess the Christmas-related words",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the pictures, read the clues and guess the words.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise depends on pictures that are not present in the text extract.",
+     "review": "Check the page image to identify the pictures and verify the guessed words."
+    }
+   ],
+   "id": "B04p136l011s1",
+   "part_estimate": 1,
+   "pdf": 136
+  },
+  {
+   "ref": [
+    "136.12-136.14",
+    "136.17-136.23"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 11. Christmas and New Year",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the words: Christmas Eve, Rudolph, Trafalgar Square, Norway, Finland, poor, rich, a chimney, a reindeer, midnight.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise asks learners to read the printed words aloud.",
+     "review": "Assess the pronunciation against the phonetic transcriptions printed in the book."
+    }
+   ],
+   "id": "B04p136l012s1",
+   "part_estimate": 1,
+   "pdf": 136
+  },
+  {
+   "ref": [
+    "137.14-137.14"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "137.1-137.13",
+    "138.1-138.14"
+   ],
+   "section": "Lesson 11. Christmas and New Year",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the facts and answer: What is the most interesting fact for you?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner chooses a fact and gives a personal opinion.",
+     "review": "Check that the learner names or clearly refers to one fact from the reading and gives a relevant reason for the choice."
+    }
+   ],
+   "id": "B04p137l014s1",
+   "part_estimate": 1,
+   "pdf": 137
+  }
+ ]
+}
