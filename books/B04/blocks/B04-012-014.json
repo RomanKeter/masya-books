@@ -1,0 +1,446 @@
+{
+ "batch": "B04-012-014",
+ "pages": {
+  "12": [
+   "review",
+   7,
+   "text",
+   "4, 5a, 5b, 5c, 6a, 6b — устные, творческие и личные задания; 1a — аудиозадание, запись отсутствует."
+  ],
+  "13": [
+   "review",
+   8,
+   "text",
+   "1a — продолжение текста чанту; 1b — таблица was/were, взаимное расположение частей не сохранено в текстовом слое."
+  ],
+  "14": [
+   "review",
+   9,
+   "text",
+   "1c — устное исполнение; 2a–2c — творческие и групповые работы; 3a требует аудиозаписи и изображений для соотнесения."
+  ]
+ },
+ "topics": [
+  {
+   "key": "past_be",
+   "page": 13,
+   "lang": "en",
+   "title": "Positive sentences with was and were",
+   "term": "Past Simple of be",
+   "definition": "The past forms of the verb be are was and were.",
+   "brief": "To talk about a past place or situation, use was or were. Say “I was at home” or “My parents were in town.”",
+   "detail": "First find the subject. Use was with I, he, she and it: “I was at home yesterday.” Use were with we, you and they: “We were at the seaside last Sunday.” A common mistake is “They was”. Check by saying the subject and verb together: “They were.” In the chant, compare “I am” with “I was” and “There are” with “There were.”",
+   "hint": "Who or what is the sentence about, and did it happen in the past?",
+   "hint2": "Choose was for I, he, she or it. Choose were for we, you or they.",
+   "guide": "Try a different sentence: “My sister ___ at school yesterday.” Say the subject with was and were. Choose the form that agrees, then read the whole sentence aloud."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "12.2-12.6"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "holiday_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Speak about the types of holidays you like. The model asks “What type of holidays do you like?” and gives a holiday in the country as an example.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a pair speaking task about personal preferences. Many different answers are possible.",
+     "review": "Open speaking task. A reviewer should assess whether the learner names a holiday type and gives a relevant reason or activity."
+    }
+   ],
+   "id": "B04p012l002s1",
+   "part_estimate": 1,
+   "pdf": 12
+  },
+  {
+   "ref": [
+    "12.7-12.8"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "holiday_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Think of your summer and draw a detailed picture of one episode. Do not show it to your partner.",
+     "kind": "drawing",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner creates an individual drawing from a personal summer memory.",
+     "review": "Personal creative drawing. It has no single correct result and needs a human review criterion."
+    }
+   ],
+   "id": "B04p012l007s1",
+   "part_estimate": 1,
+   "pdf": 12
+  },
+  {
+   "ref": [
+    "12.9-12.14"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "holiday_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "a",
+     "q": "Work in pairs. Describe your picture in a drawing dictation so your partner can draw its details. Then compare the two pictures. The model describes the sea, weather, family and a dog playing with a ball.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The activity combines spoken description, listening and comparison of two learner-created pictures.",
+     "review": "Open pair activity. A reviewer needs criteria for clear descriptions, listening and comparison."
+    },
+    {
+     "label": "b",
+     "q": "As the partner, draw the details you hear, then compare your drawing with the speaker’s picture.",
+     "kind": "drawing",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The drawing depends on details supplied orally by another learner.",
+     "review": "The drawing is individually produced and depends on the partner’s description. It requires human review."
+    }
+   ],
+   "id": "B04p012l009s1",
+   "part_estimate": 1,
+   "pdf": 12
+  },
+  {
+   "ref": [
+    "12.15-12.15"
+   ],
+   "slot": 1,
+   "number": "5c",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "holiday_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Describe your partner’s picture to a new partner.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives an oral description of a picture made by another learner.",
+     "review": "Open speaking task based on a learner-created picture. A reviewer needs oral communication criteria."
+    }
+   ],
+   "id": "B04p012l015s1",
+   "part_estimate": 1,
+   "pdf": 12
+  },
+  {
+   "ref": [
+    "12.16-12.20"
+   ],
+   "slot": 1,
+   "number": "6a",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "holiday_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose three summer photos and write about them. The model describes the month, place, people and activity in a photo.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Answers depend on the learner’s chosen photos and personal experience.",
+     "review": "Open writing task. A reviewer should check that the learner describes three photos using relevant details."
+    }
+   ],
+   "id": "B04p012l016s1",
+   "part_estimate": 1,
+   "pdf": 12
+  },
+  {
+   "ref": [
+    "12.21-12.21"
+   ],
+   "slot": 1,
+   "number": "6b",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "holiday_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Bring the photos to the next lesson to speak about your summer.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a preparation instruction for the next lesson, not a question with a fixed answer.",
+     "review": "Practical follow-up instruction. No learner response or automatic answer is specified."
+    }
+   ],
+   "id": "B04p012l021s1",
+   "part_estimate": 1,
+   "pdf": 12
+  },
+  {
+   "ref": [
+    "12.23-12.30",
+    "13.2-13.9"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 12,
+     "label": "Chant “I remember” recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the chant “I remember” and say how it differs from the chant in Lesson 1, exercise 2a. The printed verses describe June, July and August in the past.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner listens and describes differences between two chants. The printed verses show past forms such as was and were.",
+     "review": "The recording is unavailable. The printed words allow a text comparison but do not support checking the listening task or any audio-specific differences."
+    }
+   ],
+   "id": "B04p012l023s1",
+   "part_estimate": 1,
+   "pdf": 12
+  },
+  {
+   "ref": [
+    "13.10-13.40"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [
+    {
+     "type": "table",
+     "page": 13,
+     "label": "Grammar table for positive Past Simple sentences with be",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the grammar table for positive Past Simple sentences with be. The text layer lists subject groups, was/were, and sentence endings, but does not preserve the columns or blanks.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table asks the learner to match subjects with was or were and sentence endings.",
+     "review": "The table layout and blank positions are missing from the text layer, so the intended matches cannot be established safely."
+    }
+   ],
+   "id": "B04p013l010s1",
+   "part_estimate": 1,
+   "pdf": 13
+  },
+  {
+   "ref": [
+    "14.2-14.2"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say the chant from exercise 1a.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner says the chant printed on pages 12–13.",
+     "review": "Oral performance needs a reviewer to assess pronunciation and intelligibility."
+    }
+   ],
+   "id": "B04p014l002s1",
+   "part_estimate": 1,
+   "pdf": 14
+  },
+  {
+   "ref": [
+    "14.3-14.8"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "a",
+     "q": "Draw a simple picture and write a verse for the chant about your day at home in summer. The model gives both a present version and a past version, with a place and a There is/are or There was/were phrase.",
+     "kind": "drawing",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner creates a picture and a verse using the chant pattern.",
+     "review": "Creative work with personal content and no single correct output. A reviewer should check that the verse follows the model."
+    },
+    {
+     "label": "b",
+     "q": "Write a verse for the chant about your day at home in summer, following one of the printed models.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Many verses are possible. They should follow the supplied present or past pattern.",
+     "review": "Open writing task. A reviewer should assess whether the verse follows the selected model and uses the target forms appropriately."
+    }
+   ],
+   "id": "B04p014l003s1",
+   "part_estimate": 1,
+   "pdf": 14
+  },
+  {
+   "ref": [
+    "14.9-14.9"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs and read your verses to each other.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a pair reading activity using learner-created verses.",
+     "review": "Open oral reading task. A reviewer needs criteria for pronunciation and intelligibility."
+    }
+   ],
+   "id": "B04p014l009s1",
+   "part_estimate": 1,
+   "pdf": 14
+  },
+  {
+   "ref": [
+    "14.10-14.11"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Put your chants together to make an “Our summer” mini-book for your class.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a collaborative project using verses created by the learners.",
+     "review": "Practical group project with no single correct result. A reviewer should assess completion and whether the verses are included."
+    }
+   ],
+   "id": "B04p014l010s1",
+   "part_estimate": 1,
+   "pdf": 14
+  },
+  {
+   "ref": [
+    "14.12-14.20"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 2. I remember my summer",
+   "topic": "past_be",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 14,
+     "label": "Mikita listening recording",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 14,
+     "label": "Pictures to match with the three texts",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Listen to Mikita, read and match the picture to this text: “Today is the 1st of September. It’s Wednesday. I am at school. It’s the first day of autumn, but it’s warm.”",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner matches the first spoken and printed text to one of the pictures.",
+     "review": "The audio recording and matching pictures are not available."
+    },
+    {
+     "label": "2",
+     "q": "Listen to Mikita, read and match the picture to this text: “Yesterday was the 31st of August. It was summer. I was at home.”",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner matches the second spoken and printed text to one of the pictures.",
+     "review": "The audio recording and matching pictures are not available."
+    },
+    {
+     "label": "3",
+     "q": "Listen to Mikita, read and match the picture to this text: “Last Wednesday, a week ago, my parents and I were at the seaside. It was hot and sunny. The water was very warm. It was fantastic!”",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner matches the third spoken and printed text to one of the pictures.",
+     "review": "The audio recording and matching pictures are not available."
+    }
+   ],
+   "id": "B04p014l012s1",
+   "part_estimate": 1,
+   "pdf": 14
+  }
+ ]
+}
