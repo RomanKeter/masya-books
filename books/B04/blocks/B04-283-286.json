@@ -1,0 +1,353 @@
+{
+ "batch": "B04-283-286",
+ "pages": {
+  "283": [
+   "tasks",
+   129,
+   "text",
+   "1b–1c — продолжение сцены и интервью с Past Simple; вопросы 4–7 упражнения 1c продолжаются на странице 284."
+  ],
+  "284": [
+   "tasks",
+   130,
+   "text",
+   "2 — ответ для первой жемчужины дан как модель, размечены оставшиеся шесть; Lesson 10 — подготовка и презентация проекта; Lesson 11, 1 — настольная игра зависит от отсутствующей визуальной доски и правил."
+  ],
+  "285": [
+   "other",
+   131,
+   "text",
+   "Словарь, отдельного упражнения нет."
+  ],
+  "286": [
+   "other",
+   132,
+   "text",
+   "Продолжение словаря, отдельного упражнения нет."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "283.10-283.10"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "282.2-282.25",
+    "283.2-283.9"
+   ],
+   "section": "Lesson 9. The last pearl",
+   "topic": "",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose a role and read the scene aloud.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner reads the chosen character’s lines in order and makes the dialogue clear.",
+     "review": "Oral reading; check the complete scene, role turns, pronunciation and fluency."
+    }
+   ],
+   "id": "B04p283l010s1",
+   "part_estimate": 2,
+   "pdf": 283
+  },
+  {
+   "ref": [
+    "283.11-283.15",
+    "284.2-284.5"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "282.2-282.25",
+    "283.2-283.9"
+   ],
+   "section": "Lesson 9. The last pearl",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete the Past Simple interview question: What ship (the children / see)?",
+     "kind": "short",
+     "options": [],
+     "a": "What ship did the children see?",
+     "accept": [],
+     "why": "In a Past Simple question about an action, use the Wh-word, did, the subject and the base verb.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete the Past Simple interview question: What (they / find) in the pirates’ chest?",
+     "kind": "short",
+     "options": [],
+     "a": "What did they find in the pirates’ chest?",
+     "accept": [],
+     "why": "The question uses did before the subject and the base form find.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete the Past Simple interview question: How (the children / get) to the Elf Kingdom?",
+     "kind": "short",
+     "options": [],
+     "a": "How did the children get to the Elf Kingdom?",
+     "accept": [],
+     "why": "The question uses did before the subject and the base form get.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete the Past Simple interview question: Why (be) the King happy?",
+     "kind": "short",
+     "options": [],
+     "a": "Why was the King happy?",
+     "accept": [],
+     "why": "With the singular subject the King, use was before the subject in this Past Simple question.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete the Past Simple interview question: Where (the King / want) to send the Tree Monsters?",
+     "kind": "short",
+     "options": [],
+     "a": "Where did the King want to send the Tree Monsters?",
+     "accept": [],
+     "why": "The question uses did before the subject and the base form want.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete the Past Simple interview question: Why (be) the Tree Monsters unhappy?",
+     "kind": "short",
+     "options": [],
+     "a": "Why were the Tree Monsters unhappy?",
+     "accept": [],
+     "why": "With the plural subject the Tree Monsters, use were before the subject in this Past Simple question.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete the Past Simple interview question: How (Liz and Mike / get) home?",
+     "kind": "short",
+     "options": [],
+     "a": "How did Liz and Mike get home?",
+     "accept": [],
+     "why": "The question uses did before the subject and the base form get.",
+     "review": ""
+    }
+   ],
+   "id": "B04p283l011s1",
+   "part_estimate": 2,
+   "pdf": 283
+  },
+  {
+   "ref": [
+    "284.6-284.8"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 11. What do you remember?",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Write where the children found the second magic pearl.",
+     "kind": "short",
+     "options": [],
+     "a": "At the Superquiz.",
+     "accept": [
+      "As a prize at the Superquiz."
+     ],
+     "why": "Elfin’s letter says that his team won the second pearl as the Superquiz prize.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Write where the children found the third magic pearl.",
+     "kind": "short",
+     "options": [],
+     "a": "At the supermarket.",
+     "accept": [
+      "In the supermarket."
+     ],
+     "why": "The third-pearl story takes place at the supermarket, where the pearl appears during the crackers scene.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Write where the children found the fourth magic pearl.",
+     "kind": "short",
+     "options": [],
+     "a": "At the Good health game.",
+     "accept": [
+      "In the Good health game."
+     ],
+     "why": "Elfin says the fourth pearl was the prize he got in the Good health game.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Write where the children found the fifth magic pearl.",
+     "kind": "short",
+     "options": [],
+     "a": "At the Hen House.",
+     "accept": [
+      "In the Hen House.",
+      "In a nest in the Hen House."
+     ],
+     "why": "Liz points out the pearl in a nest inside the Hen House.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Write where the children found the sixth magic pearl.",
+     "kind": "short",
+     "options": [],
+     "a": "On the chief’s island, from the chief.",
+     "accept": [
+      "On the chief's island.",
+      "From the chief."
+     ],
+     "why": "The chief wears the sixth pearl on his island and gives it to the children in exchange for the Magic Map.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Write where the children found the seventh magic pearl.",
+     "kind": "short",
+     "options": [],
+     "a": "In the pirates’ chest on the ship.",
+     "accept": [
+      "In the pirates' chest.",
+      "On the pirate ship, in the chest."
+     ],
+     "why": "The children open the pirates’ chest on the strange ship and find the seventh pearl there.",
+     "review": ""
+    }
+   ],
+   "id": "B04p284l006s1",
+   "part_estimate": 2,
+   "pdf": 284
+  },
+  {
+   "ref": [
+    "284.9-284.10"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 8. Project “A traveller’s diary of around-the-world journey”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Get ready to present your project.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner organizes the around-the-world diary into a clear presentation.",
+     "review": "Open project preparation; check that the presentation is ready and follows the assigned journey project."
+    }
+   ],
+   "id": "B04p284l009s1",
+   "part_estimate": 2,
+   "pdf": 284
+  },
+  {
+   "ref": [
+    "284.12-284.12"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 10. Project presentation",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Present your around-the-world diary project.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner presents a coherent journey using the prepared project and speaks clearly to the class.",
+     "review": "Open oral project; assess a clear, relevant presentation and whether it follows the assigned project."
+    }
+   ],
+   "id": "B04p284l012s1",
+   "part_estimate": 2,
+   "pdf": 284
+  },
+  {
+   "ref": [
+    "284.13-284.14"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 10. Project presentation",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to your classmates and choose the most exciting, dangerous or adventurous journey.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner listens to the presentations, compares the journeys and chooses one using a relevant reason.",
+     "review": "Open listening and discussion task; assess attention to classmates’ presentations and a reasoned choice."
+    }
+   ],
+   "id": "B04p284l013s1",
+   "part_estimate": 2,
+   "pdf": 284
+  },
+  {
+   "ref": [
+    "284.17-284.19"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 11. What do you remember?",
+   "topic": "",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 284,
+     "label": "board game “What do you remember?” and its rules",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the rules and play the board game “What do you remember?” in pairs or in groups of three.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The players follow the printed rules and take turns through the board game.",
+     "review": "The board layout and full rules are not available in the text extract; check the printed page before evaluating the game."
+    }
+   ],
+   "id": "B04p284l017s1",
+   "part_estimate": 2,
+   "pdf": 284
+  }
+ ]
+}
