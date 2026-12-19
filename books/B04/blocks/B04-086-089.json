@@ -1,0 +1,445 @@
+{
+ "batch": "B04-086-089",
+ "pages": {
+  "86": [
+   "review",
+   81,
+   "text",
+   "3–4 зависят от иллюстраций в упражнениях 2–3, которых нет в текстовом извлечении."
+  ],
+  "87": [
+   "review",
+   82,
+   "text",
+   "5 зависит от картинок упражнения 2; 6 — опрос класса; 7a — личные сведения о семье."
+  ],
+  "88": [
+   "review",
+   83,
+   "text",
+   "1 — аудиозапись для chant отсутствует; 2 — Grammar secret об object pronouns, записан как тема; 7b — личное письменное задание."
+  ],
+  "89": [
+   "review",
+   84,
+   "text",
+   "3a проверяется по таблице object pronouns; 3b–4b — парные задания с ответами и мнениями учащихся."
+  ]
+ },
+ "topics": [
+  {
+   "key": "object_pronouns",
+   "page": 88,
+   "lang": "en",
+   "title": "Object pronouns",
+   "term": "object pronoun",
+   "definition": "A pronoun used for the person or thing that receives an action, or follows a preposition.",
+   "brief": "Use an object pronoun after a verb such as like or love, or after a word such as with: I like them. I watch TV with her.",
+   "detail": "In “Mum likes the film”, the film receives the action, so you can replace it with an object pronoun: “Mum likes it.” After “with”, use an object form too: “I watch cartoons with him.” Don’t use he or she as the object after like; check by asking who or what receives the action.",
+   "hint": "Who or what receives the action in the sentence?",
+   "hint2": "Find the person or thing after the verb or preposition, then choose its object form from the table.",
+   "guide": "Underline the person or thing after the verb or preposition. Replace it with the matching object pronoun, then reread the sentence to check that it still makes sense."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "86.2-86.3"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 2. Films for you and me",
+   "topic": "film_types",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 86,
+     "label": "Pictures in exercise 3 to identify by film type",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Say what types of films the pictures in exercise 3 show, using exercises 1a and 2. The model identifies picture 1 as Monster House, a horror film.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task requires identifying pictures, which are not present in the text extract.",
+     "review": "Check the pictures in exercise 3 before assigning film types to them."
+    }
+   ],
+   "id": "B04p086l002s1",
+   "part_estimate": 1,
+   "pdf": 86
+  },
+  {
+   "ref": [
+    "86.4-86.15",
+    "87.2-87.12"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 2. Films for you and me",
+   "topic": "film_types",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 86,
+     "label": "Pictures in exercise 3 to match with film descriptions A–I",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Match the pictures in exercise 3 with the film descriptions A–I. The model says picture 1 matches G, a horror story that scares you.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Descriptions are available, but the picture-to-description mapping cannot be determined without the pictures.",
+     "review": "Check the pictures in exercise 3 before entering the matches."
+    }
+   ],
+   "id": "B04p086l004s1",
+   "part_estimate": 1,
+   "pdf": 86
+  },
+  {
+   "ref": [
+    "87.13-87.16"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [
+    "85.5-85.24"
+   ],
+   "section": "Lesson 2. Films for you and me",
+   "topic": "film_types",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 85,
+     "label": "Pictures of film types used in exercise 5",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play a guessing game with the pictures in exercise 2. Ask yes/no questions about the film type and guess the story.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners ask and answer questions to identify a pictured film type.",
+     "review": "Open pair game. The picture set is absent from the text extract; check the pictures and assess whether questions and guesses fit them."
+    }
+   ],
+   "id": "B04p087l013s1",
+   "part_estimate": 1,
+   "pdf": 87
+  },
+  {
+   "ref": [
+    "87.17-87.20"
+   ],
+   "slot": 1,
+   "number": "6",
+   "shared": [],
+   "section": "Lesson 2. Films for you and me",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose one type of film. Ask classmates a question about it, tick each positive answer, make a class survey, and report the most popular film type.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The result depends on answers collected from the learner’s class.",
+     "review": "Class survey. Check that the learner asks a question, records positive answers and identifies the most popular type from the results."
+    }
+   ],
+   "id": "B04p087l017s1",
+   "part_estimate": 1,
+   "pdf": 87
+  },
+  {
+   "ref": [
+    "87.21-87.29"
+   ],
+   "slot": 1,
+   "number": "7a",
+   "shared": [],
+   "section": "Lesson 2. Films for you and me",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Choose and read the sentences that are true about watching TV in your family.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Which sentences are true depends on the learner’s family.",
+     "review": "Personal response. Check that the learner selects only statements that are true for their family."
+    }
+   ],
+   "id": "B04p087l021s1",
+   "part_estimate": 1,
+   "pdf": 87
+  },
+  {
+   "ref": [
+    "88.2-88.5"
+   ],
+   "slot": 1,
+   "number": "7b",
+   "shared": [
+    "87.21-87.29"
+   ],
+   "section": "Lesson 2. Films for you and me",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write six to eight sentences about watching TV in your family.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes about their family’s television habits and preferences.",
+     "review": "Open writing task. Check that the response has six to eight sentences and describes the learner’s family."
+    }
+   ],
+   "id": "B04p088l002s1",
+   "part_estimate": 1,
+   "pdf": 88
+  },
+  {
+   "ref": [
+    "88.7-88.16"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 3. Do you like comedies? – I love them.",
+   "topic": "tv_programmes",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 88,
+     "label": "Chant “Do you like sitcoms?”",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and say the chant “Do you like sitcoms?”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner follows and performs a short chant about likes and dislikes.",
+     "review": "The chant text is present but its audio is unavailable. Check rhythm and pronunciation against the recording if those are being assessed."
+    }
+   ],
+   "id": "B04p088l007s1",
+   "part_estimate": 1,
+   "pdf": 88
+  },
+  {
+   "ref": [
+    "89.2-89.13"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "88.29-88.36"
+   ],
+   "section": "Lesson 3. Do you like comedies? – I love them.",
+   "topic": "object_pronouns",
+   "assets": [],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Complete: “My parents like the news, and I don’t mind …”",
+     "kind": "short",
+     "options": [],
+     "a": "it",
+     "accept": [],
+     "why": "The news is treated as singular here, and the object form is it.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete: “My granny likes sitcoms. She watches … every day.”",
+     "kind": "short",
+     "options": [],
+     "a": "them",
+     "accept": [],
+     "why": "Sitcoms is plural, so the object pronoun is them.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete: “My aunt lives abroad. She watches the news every day. She watches … on Russian channels.”",
+     "kind": "short",
+     "options": [],
+     "a": "it",
+     "accept": [],
+     "why": "The news is replaced by the object pronoun it.",
+     "review": ""
+    },
+    {
+     "label": "5a",
+     "q": "Complete: “Do … like TV?”",
+     "kind": "short",
+     "options": [],
+     "a": "you",
+     "accept": [],
+     "why": "The question addresses the listener, so the subject pronoun is you.",
+     "review": ""
+    },
+    {
+     "label": "5b",
+     "q": "Complete: “Yes, I like …”",
+     "kind": "short",
+     "options": [],
+     "a": "it",
+     "accept": [],
+     "why": "TV is replaced by the object pronoun it.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete: “My little sister doesn’t like horror films. She likes cartoons. I watch them with …”",
+     "kind": "short",
+     "options": [],
+     "a": "her",
+     "accept": [],
+     "why": "After the preposition with, use the object pronoun her.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete: “Brad Pitt is a very good actor. I like …”",
+     "kind": "short",
+     "options": [],
+     "a": "him",
+     "accept": [],
+     "why": "Brad Pitt is the object of like, so use him.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Complete: “Does your friend like quiz shows? – Yes, … does.”",
+     "kind": "short",
+     "options": [],
+     "a": "he",
+     "accept": [
+      "she"
+     ],
+     "why": "The friend’s gender is not specified, so either he or she can refer to the friend.",
+     "review": ""
+    }
+   ],
+   "id": "B04p089l002s1",
+   "part_estimate": 1,
+   "pdf": 89
+  },
+  {
+   "ref": [
+    "89.14-89.14"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "89.2-89.13"
+   ],
+   "section": "Lesson 3. Do you like comedies? – I love them.",
+   "topic": "object_pronouns",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Check your answers to exercise 3a with a partner.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners compare their pronoun choices with a partner and the exercise sentences.",
+     "review": "Pair-checking activity. Verify disagreements against the object-pronoun table and sentence context."
+    }
+   ],
+   "id": "B04p089l014s1",
+   "part_estimate": 1,
+   "pdf": 89
+  },
+  {
+   "ref": [
+    "89.15-89.19"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [
+    "89.21-89.33"
+   ],
+   "section": "Lesson 3. Do you like comedies? – I love them.",
+   "topic": "object_pronouns",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Student 1 asks Student 2 as many questions as possible in three minutes, using the prompts on page 89.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners ask about television programmes, film types and actors and respond to a partner.",
+     "review": "Open pair interview. Check that Student 1 asks relevant questions using the prompts and the partner responds."
+    }
+   ],
+   "id": "B04p089l015s1",
+   "part_estimate": 1,
+   "pdf": 89
+  },
+  {
+   "ref": [
+    "89.20-89.20"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "89.21-89.33"
+   ],
+   "section": "Lesson 3. Do you like comedies? – I love them.",
+   "topic": "object_pronouns",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Change roles and repeat the three-minute pair interview using the prompts on page 89.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners take turns asking and answering about preferences.",
+     "review": "Open pair interview. Check that the learners swap roles and use the prompts in relevant questions."
+    }
+   ],
+   "id": "B04p089l020s1",
+   "part_estimate": 1,
+   "pdf": 89
+  }
+ ]
+}
