@@ -1,0 +1,652 @@
+{
+ "batch": "B04-240-244",
+ "pages": {
+  "240": [
+   "tasks",
+   86,
+   "text",
+   "5a — высказать мнение о носорогах; 5b — проверить по отсутствующей аудиозаписи; 6 — составить загадку; строка 20 содержит метку кроссворда без сетки."
+  ],
+  "241": [
+   "tasks",
+   87,
+   "text",
+   "1 — Picture dictionary; 2 — пропуски в сочинении о природе Беларуси проверяются по недоступной записи."
+  ],
+  "242": [
+   "tasks",
+   88,
+   "text",
+   "3a — сопоставить картинки животных с именами и сверить по недоступной записи."
+  ],
+  "243": [
+   "tasks",
+   89,
+   "text",
+   "3b — устные вопросы о животных Беларуси; 4a–4b — подготовить и написать приглашение; 1 — личное мнение о машине-предсказателе."
+  ],
+  "244": [
+   "tasks",
+   90,
+   "text",
+   "Продолжение текста машины-предсказателя; 2 — Grammar secret о Future Simple, тема уже существует."
+  ]
+ },
+ "topics": [
+  {
+   "key": "belarusian_nature",
+   "page": 241,
+   "lang": "en",
+   "title": "Words for Belarusian nature",
+   "term": "Meadow",
+   "definition": "An open area of grass, often used for plants and flowers to grow.",
+   "brief": "Use words such as forest, field, meadow, hill and swamp to describe the land.",
+   "detail": "A field is an open area of land, a meadow is grassy, a hill rises above the land around it, and a swamp is very wet ground. Do not mix up a meadow and a swamp; check whether the clue is about grass or wet land.",
+   "hint": "What kind of natural place does the word describe?",
+   "hint2": "Look for clues about trees, grass, height or wet ground.",
+   "guide": "Read the word and its clue. Picture the landform or place, then check whether the description fits the word."
+  },
+  {
+   "key": "belarusian_animals",
+   "page": 242,
+   "lang": "en",
+   "title": "Animals and birds of Belarus",
+   "term": "Wild animal",
+   "definition": "An animal that lives in nature rather than being kept as a farm animal or pet.",
+   "brief": "The lesson describes animals such as bison, lynx, storks, beavers, hedgehogs, deer, elk and wild boar.",
+   "detail": "A lynx is a wild cat with a short tail that lives in forests. A beaver cuts down trees with its strong teeth. Use the descriptions to distinguish animals; for example, a stork is identified by its long beak and wings.",
+   "hint": "Which feature in the description helps identify the animal?",
+   "hint2": "Match one clear feature, such as fur, spines, antlers or a beak, to the animal.",
+   "guide": "Read the animal description carefully. Pick its distinctive feature, compare that feature with the name or picture, and check the match."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "240.2-240.15"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [],
+   "section": "Lesson 3. Animals and birds on different continents",
+   "topic": "animals_continents",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Use “I think”, “I don’t think” or “I know” to make a sentence about whether rhinos live in Africa.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner forms a sentence with one of the printed opinion frames and the supplied claim.",
+     "review": "Open sentence task; assess the chosen frame and grammatical sentence. The next exercise asks learners to check factual claims against audio."
+    },
+    {
+     "label": "2",
+     "q": "Use “I think”, “I don’t think” or “I know” to make a sentence about whether rhinos live in Asia.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner forms a sentence with one of the printed opinion frames and the supplied claim.",
+     "review": "Open sentence task; assess the chosen frame and grammatical sentence. The next exercise asks learners to check factual claims against audio."
+    },
+    {
+     "label": "3",
+     "q": "Use “I think”, “I don’t think” or “I know” to make a sentence about whether rhinos live in the mountains.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner forms a sentence with one of the printed opinion frames and the supplied claim.",
+     "review": "Open sentence task; assess the chosen frame and grammatical sentence. The next exercise asks learners to check factual claims against audio."
+    },
+    {
+     "label": "4",
+     "q": "Use “I think”, “I don’t think” or “I know” to make a sentence about whether rhinos live in the grasslands.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner forms a sentence with one of the printed opinion frames and the supplied claim.",
+     "review": "Open sentence task; assess the chosen frame and grammatical sentence. The next exercise asks learners to check factual claims against audio."
+    },
+    {
+     "label": "5",
+     "q": "Use “I think”, “I don’t think” or “I know” to make a sentence about whether rhinos eat meat.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner forms a sentence with one of the printed opinion frames and the supplied claim.",
+     "review": "Open sentence task; assess the chosen frame and grammatical sentence. The next exercise asks learners to check factual claims against audio."
+    },
+    {
+     "label": "6",
+     "q": "Use “I think”, “I don’t think” or “I know” to make a sentence about whether rhinos eat grass and leaves.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner forms a sentence with one of the printed opinion frames and the supplied claim.",
+     "review": "Open sentence task; assess the chosen frame and grammatical sentence. The next exercise asks learners to check factual claims against audio."
+    },
+    {
+     "label": "7",
+     "q": "Use “I think”, “I don’t think” or “I know” to make a sentence about whether rhinos can swim well.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner forms a sentence with one of the printed opinion frames and the supplied claim.",
+     "review": "Open sentence task; assess the chosen frame and grammatical sentence. The next exercise asks learners to check factual claims against audio."
+    },
+    {
+     "label": "8",
+     "q": "Use “I think”, “I don’t think” or “I know” to make a sentence about whether rhinos can run quickly.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner forms a sentence with one of the printed opinion frames and the supplied claim.",
+     "review": "Open sentence task; assess the chosen frame and grammatical sentence. The next exercise asks learners to check factual claims against audio."
+    }
+   ],
+   "id": "B04p240l002s1",
+   "part_estimate": 2,
+   "pdf": 240
+  },
+  {
+   "ref": [
+    "240.16-240.17"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [],
+   "section": "Lesson 3. Animals and birds on different continents",
+   "topic": "animals_continents",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 240,
+     "label": "Mike’s grandad talking about rhinos",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to Mike’s grandad and check your answers to exercise 5a.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task requires checking rhino facts in an audio recording.",
+     "review": "The recording is not present and no confirmed transcript is supplied; do not reconstruct the answers."
+    }
+   ],
+   "id": "B04p240l016s1",
+   "part_estimate": 2,
+   "pdf": 240
+  },
+  {
+   "ref": [
+    "240.18-240.19"
+   ],
+   "slot": 1,
+   "number": "6",
+   "shared": [
+    "240.20-240.24"
+   ],
+   "section": "Lesson 3. Animals and birds on different continents",
+   "topic": "animals_continents",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Make up a riddle about one of the animals. Give clues about what it looks like.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a clue about an animal’s appearance without naming it.",
+     "review": "Creative riddle; accept clear, accurate clues about a listed animal."
+    },
+    {
+     "label": "2",
+     "q": "Add clues about where the animal lives, what it eats and what it can do.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner adds habitat, food and ability clues to help classmates identify the animal.",
+     "review": "Creative response; assess whether clues are relevant and answerable."
+    }
+   ],
+   "id": "B04p240l018s1",
+   "part_estimate": 2,
+   "pdf": 240
+  },
+  {
+   "ref": [
+    "240.20-240.24"
+   ],
+   "slot": 1,
+   "number": "",
+   "shared": [],
+   "section": "Lesson 3. Animals and birds on different continents",
+   "topic": "animals_continents",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 240,
+     "label": "crossword grid about animals and birds",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "“Animals and birds on different continents (crossword). They’re … They live in … They eat … They can …”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "TURN contains a crossword label and clue prompts but no grid or numbered entries.",
+     "review": "Check the printed page for the crossword grid and exact task before reconstructing clues or answers."
+    }
+   ],
+   "id": "B04p240l020s1",
+   "part_estimate": 2,
+   "pdf": 240
+  },
+  {
+   "ref": [
+    "241.3-241.13"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 4. A blue-eyed country",
+   "topic": "belarusian_nature",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 241,
+     "label": "Belarusian nature picture dictionary",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Use the picture dictionary of Belarusian nature words.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text lists nature words, but the associated dictionary pictures are not included.",
+     "review": "Check the printed picture dictionary and its word-to-image layout."
+    }
+   ],
+   "id": "B04p241l003s1",
+   "part_estimate": 2,
+   "pdf": 241
+  },
+  {
+   "ref": [
+    "241.5-241.7",
+    "241.14-241.24"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 4. A blue-eyed country",
+   "topic": "belarusian_nature",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 241,
+     "label": "completed composition about Belarusian nature",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete the fact: “Belarus is often called a ‘blue-eyed’ country because there are 10,000 …”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing word is part of Mikita’s composition and is checked against an audio recording.",
+     "review": "The audio is unavailable; verify this blank from the recording or a confirmed transcript."
+    },
+    {
+     "label": "2",
+     "q": "Complete the fact: “… and 20,000 … in it.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing word is part of Mikita’s composition and is checked against an audio recording.",
+     "review": "The audio is unavailable; verify this blank from the recording or a confirmed transcript."
+    },
+    {
+     "label": "3",
+     "q": "Complete: “The biggest lake is Lake …”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing word is part of Mikita’s composition and is checked against an audio recording.",
+     "review": "The audio is unavailable; verify this blank from the recording or a confirmed transcript."
+    },
+    {
+     "label": "4",
+     "q": "Complete the list of important rivers: “the Dnepr, the Western Dzvina, the Nyoman and the …”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing word is part of Mikita’s composition and is checked against an audio recording.",
+     "review": "The audio is unavailable; verify this blank from the recording or a confirmed transcript."
+    },
+    {
+     "label": "5",
+     "q": "Complete: “There are a lot of … in the country.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing word is part of Mikita’s composition and is checked against an audio recording.",
+     "review": "The audio is unavailable; verify this blank from the recording or a confirmed transcript."
+    },
+    {
+     "label": "6",
+     "q": "Complete: “You can see a lot of green …”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing word is part of Mikita’s composition and is checked against an audio recording.",
+     "review": "The audio is unavailable; verify this blank from the recording or a confirmed transcript."
+    },
+    {
+     "label": "7",
+     "q": "Complete the same list of Belarusian nature features with the next word.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing word is part of Mikita’s composition and is checked against an audio recording.",
+     "review": "The audio is unavailable; verify this blank from the recording or a confirmed transcript."
+    },
+    {
+     "label": "8",
+     "q": "Complete the same list of Belarusian nature features with the next word.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing word is part of Mikita’s composition and is checked against an audio recording.",
+     "review": "The audio is unavailable; verify this blank from the recording or a confirmed transcript."
+    },
+    {
+     "label": "9",
+     "q": "Complete: “One third of the country is covered with … or pushchas.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing word is part of Mikita’s composition and is checked against an audio recording.",
+     "review": "The audio is unavailable; verify this blank from the recording or a confirmed transcript."
+    },
+    {
+     "label": "10",
+     "q": "Complete: “Belarusian forests are home to many animals and …”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The missing word is part of Mikita’s composition and is checked against an audio recording.",
+     "review": "The audio is unavailable; verify this blank from the recording or a confirmed transcript."
+    }
+   ],
+   "id": "B04p241l005s1",
+   "part_estimate": 2,
+   "pdf": 241
+  },
+  {
+   "ref": [
+    "242.2-242.24"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 4. A blue-eyed country",
+   "topic": "belarusian_animals",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 242,
+     "label": "Belarusian animal pictures for matching",
+     "needed": true
+    },
+    {
+     "type": "audio",
+     "page": 242,
+     "label": "animal names recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Help Elfin match the animal pictures with their names, then listen and check.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The exercise depends on matching the printed descriptions and names to animal pictures and checking them with audio.",
+     "review": "The animal illustrations and audio are absent; inspect both before confirming picture matches."
+    }
+   ],
+   "id": "B04p242l002s1",
+   "part_estimate": 2,
+   "pdf": 242
+  },
+  {
+   "ref": [
+    "243.2-243.7"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 4. A blue-eyed country",
+   "topic": "belarusian_animals",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Where do the animals live?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner responds to a question about Belarusian animals or birds.",
+     "review": "Open discussion; accept supported factual answers or personal opinions as appropriate to the question."
+    },
+    {
+     "label": "2",
+     "q": "Which animals and birds are symbols of Belarus?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner responds to a question about Belarusian animals or birds.",
+     "review": "Open discussion; accept supported factual answers or personal opinions as appropriate to the question."
+    },
+    {
+     "label": "3",
+     "q": "Which animals are the most beautiful?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner responds to a question about Belarusian animals or birds.",
+     "review": "Open discussion; accept supported factual answers or personal opinions as appropriate to the question."
+    },
+    {
+     "label": "4",
+     "q": "Which animals are the most dangerous?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner responds to a question about Belarusian animals or birds.",
+     "review": "Open discussion; accept supported factual answers or personal opinions as appropriate to the question."
+    },
+    {
+     "label": "5",
+     "q": "Which animals are the strongest?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner responds to a question about Belarusian animals or birds.",
+     "review": "Open discussion; accept supported factual answers or personal opinions as appropriate to the question."
+    },
+    {
+     "label": "6",
+     "q": "What other animals and birds live in Belarus?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner responds to a question about Belarusian animals or birds.",
+     "review": "Open discussion; accept supported factual answers or personal opinions as appropriate to the question."
+    }
+   ],
+   "id": "B04p243l002s1",
+   "part_estimate": 2,
+   "pdf": 243
+  },
+  {
+   "ref": [
+    "243.8-243.13"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 4. A blue-eyed country",
+   "topic": "belarusian_nature",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "In pairs, prepare an invitation to Belarus for a travel agency’s website. Follow the plan: introduce Belarus as a beautiful country in Europe, write about its nature and animals, and finish with “Welcome to Belarus!”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The invitation follows the three plan steps and describes Belarusian nature or animals.",
+     "review": "Open paired writing; assess plan coverage, clear English and relevant descriptions."
+    }
+   ],
+   "id": "B04p243l008s1",
+   "part_estimate": 2,
+   "pdf": 243
+  },
+  {
+   "ref": [
+    "243.14-243.15"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [],
+   "section": "Lesson 4. A blue-eyed country",
+   "topic": "belarusian_nature",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write the invitation for the competition in the next lesson.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The writing should present an invitation to visit Belarus and include relevant nature or animal details.",
+     "review": "Open writing; assess clarity and relevant content. Accept different wording that follows the project plan."
+    }
+   ],
+   "id": "B04p243l014s1",
+   "part_estimate": 2,
+   "pdf": 243
+  },
+  {
+   "ref": [
+    "243.17-243.24",
+    "244.2-244.8"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 5. The fortune teller",
+   "topic": "future_simple",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Do you believe the fortune-telling machine?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a personal opinion about the machine.",
+     "review": "Personal response; accept either opinion."
+    },
+    {
+     "label": "2",
+     "q": "Explain why you believe or do not believe the machine.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner supports the opinion with a relevant reason.",
+     "review": "Open response; accept different reasons supported by the printed predictions."
+    }
+   ],
+   "id": "B04p243l017s1",
+   "part_estimate": 2,
+   "pdf": 243
+  },
+  {
+   "ref": [
+    "244.9-244.33"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 5. The fortune teller",
+   "topic": "future_simple",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the Grammar secret about positive sentences in the Future Simple.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This numbered section presents a grammar pattern and examples rather than a response prompt.",
+     "review": "The existing Future Simple topic covers the rule; check the printed table and contraction list for completeness."
+    }
+   ],
+   "id": "B04p244l009s1",
+   "part_estimate": 2,
+   "pdf": 244
+  }
+ ]
+}
