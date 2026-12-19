@@ -1,0 +1,815 @@
+{
+ "batch": "B04-231-235",
+ "pages": {
+  "231": [
+   "tasks",
+   77,
+   "text",
+   "2 — исправить шесть утверждений; 3a–3b — порядок и пересказ; 4 — инсценировка; 5 — предложения с because; 6 и обсуждение проекта."
+  ],
+  "232": [
+   "tasks",
+   78,
+   "text",
+   "1 — песня без доступной записи; 2a — транскрипции континентов и карта, которая не представлена в TURN."
+  ],
+  "233": [
+   "tasks",
+   79,
+   "text",
+   "2b зависит от карты; 3a–3b — вопросы по недоступной аудиозаписи разговора."
+  ],
+  "234": [
+   "tasks",
+   80,
+   "text",
+   "4 — правило артиклей с географическими названиями; 5a — тест по отсутствующей карте."
+  ],
+  "235": [
+   "tasks",
+   81,
+   "text",
+   "5b — загадка о континенте с неоднозначной текстовой подсказкой; 1 — Picture dictionary landscapes, изображения не представлены."
+  ]
+ },
+ "topics": [
+  {
+   "key": "continents",
+   "page": 232,
+   "lang": "en",
+   "title": "Continents and oceans",
+   "term": "Continent",
+   "definition": "One of the very large areas of land on Earth.",
+   "brief": "Learn the names of continents and oceans and find them on a world map.",
+   "detail": "The continents named in this lesson are Asia, Australia, Antarctica, Africa, Europe, North America and South America. Oceans are large areas of salt water. A common mistake is mixing up a continent with an ocean; check whether the name refers to land or water.",
+   "hint": "Does the name refer to a large area of land or a large area of water?",
+   "hint2": "Use the map to check where the place is.",
+   "guide": "Read the name or its transcription. Decide whether it is a continent or an ocean, then locate it on the world map and check the label."
+  },
+  {
+   "key": "articles_geo_names",
+   "page": 234,
+   "lang": "en",
+   "title": "Articles with geographical names",
+   "term": "Article with a geographical name",
+   "definition": "The or no article is used before a geographical name depending on the kind of place.",
+   "brief": "Use the with rivers, seas and oceans; use no article with continents, cities, most countries and names such as Lake Narach. The UK and the USA take the.",
+   "detail": "We say “the Amazon River” and “the Pacific Ocean”, but “Africa”, “Paris” and “Japan”. Say “Lake Victoria” without the, while “the UK” uses the. A common mistake is putting the before every place name. First identify what kind of place the name refers to, then check the examples and exceptions.",
+   "hint": "What kind of geographical place does the name refer to?",
+   "hint2": "Check whether the rule uses the or zero article for that category.",
+   "guide": "Identify the type of place: river, sea, ocean, continent, city, country or lake. Choose the article pattern shown for that category, then check any named exception."
+  },
+  {
+   "key": "landscapes",
+   "page": 235,
+   "lang": "en",
+   "title": "Words for landscapes",
+   "term": "Landscape",
+   "definition": "The natural features of an area, such as mountains, grasslands, jungles or deserts.",
+   "brief": "Use words such as high, deep, dry and wet to describe places and features.",
+   "detail": "A mountain can be high, while water can be deep. A desert is often described as dry, and a jungle as wet. Do not swap high and deep: check whether you are describing height above ground or depth below a surface.",
+   "hint": "Are you describing height, depth or how much water a place has?",
+   "hint2": "Choose the landscape word that fits the feature.",
+   "guide": "Name the place or feature. Decide whether the clue is about height, depth or moisture, choose the matching adjective, and check it against the dictionary picture."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "231.2-231.8"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "230.6-230.25"
+   ],
+   "section": "Lesson 10. Country Mouse and Town Mouse",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Correct the sentence: “Country Mouse gave Town Mouse bread and mushrooms for dinner.”",
+     "kind": "short",
+     "options": [],
+     "a": "Country Mouse gave Town Mouse mushrooms and seeds for dinner.",
+     "accept": [
+      "Country Mouse gave Town Mouse mushrooms and seeds."
+     ],
+     "why": "The story says the dinner was mushrooms and seeds.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Correct the sentence: “Town Mouse liked his dinner.”",
+     "kind": "short",
+     "options": [],
+     "a": "Town Mouse did not like his dinner.",
+     "accept": [
+      "Town Mouse didn’t like his dinner.",
+      "Town Mouse did not like the food."
+     ],
+     "why": "The text says Town Mouse did not like the food.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Correct the sentence: “Town Mouse slept very well on the straw bed.”",
+     "kind": "short",
+     "options": [],
+     "a": "Town Mouse could not sleep in the little room.",
+     "accept": [
+      "Town Mouse couldn’t sleep in the little room.",
+      "He could not sleep on the straw bed."
+     ],
+     "why": "He says he cannot sleep and describes the room as dark and cold.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Correct the sentence: “Town Mouse helped Country Mouse to collect seeds.”",
+     "kind": "short",
+     "options": [],
+     "a": "Town Mouse did not help Country Mouse collect seeds.",
+     "accept": [
+      "Town Mouse didn’t help Country Mouse collect seeds."
+     ],
+     "why": "The story explicitly says Town Mouse did not help.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Correct the sentence: “Country Mouse liked the town.”",
+     "kind": "short",
+     "options": [],
+     "a": "Country Mouse liked the country.",
+     "accept": [
+      "Country Mouse liked living in the country."
+     ],
+     "why": "Country Mouse welcomes his cousin and says the country is nice and quiet.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Correct the sentence: “Town Mouse lived in a small house.”",
+     "kind": "short",
+     "options": [],
+     "a": "Town Mouse lived in a big town house.",
+     "accept": [
+      "Town Mouse lived in a big house in town."
+     ],
+     "why": "The story describes Town Mouse as living in a big town house.",
+     "review": ""
+    }
+   ],
+   "id": "B04p231l002s1",
+   "part_estimate": 2,
+   "pdf": 231
+  },
+  {
+   "ref": [
+    "231.9-231.13"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "230.6-230.25"
+   ],
+   "section": "Lesson 10. Country Mouse and Town Mouse",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "A",
+     "q": "In what position does “visited his cousin” happen in the story? Enter its place in the sequence.",
+     "kind": "short",
+     "options": [],
+     "a": "1",
+     "accept": [],
+     "why": "The sequence follows the printed story from Town Mouse’s visit through his return to town.",
+     "review": ""
+    },
+    {
+     "label": "B",
+     "q": "In what position does “made a big dinner” happen in the story? Enter its place in the sequence.",
+     "kind": "short",
+     "options": [],
+     "a": "2",
+     "accept": [],
+     "why": "The sequence follows the printed story from Town Mouse’s visit through his return to town.",
+     "review": ""
+    },
+    {
+     "label": "C",
+     "q": "In what position does “went to the field” happen in the story? Enter its place in the sequence.",
+     "kind": "short",
+     "options": [],
+     "a": "4",
+     "accept": [],
+     "why": "The sequence follows the printed story from Town Mouse’s visit through his return to town.",
+     "review": ""
+    },
+    {
+     "label": "D",
+     "q": "In what position does “got up” happen in the story? Enter its place in the sequence.",
+     "kind": "short",
+     "options": [],
+     "a": "3",
+     "accept": [],
+     "why": "The sequence follows the printed story from Town Mouse’s visit through his return to town.",
+     "review": ""
+    },
+    {
+     "label": "E",
+     "q": "In what position does “did not help him” happen in the story? Enter its place in the sequence.",
+     "kind": "short",
+     "options": [],
+     "a": "5",
+     "accept": [],
+     "why": "The sequence follows the printed story from Town Mouse’s visit through his return to town.",
+     "review": ""
+    },
+    {
+     "label": "F",
+     "q": "In what position does “jumped into the car” happen in the story? Enter its place in the sequence.",
+     "kind": "short",
+     "options": [],
+     "a": "9",
+     "accept": [],
+     "why": "The sequence follows the printed story from Town Mouse’s visit through his return to town.",
+     "review": ""
+    },
+    {
+     "label": "G",
+     "q": "In what position does “ran into the hole” happen in the story? Enter its place in the sequence.",
+     "kind": "short",
+     "options": [],
+     "a": "7",
+     "accept": [],
+     "why": "The sequence follows the printed story from Town Mouse’s visit through his return to town.",
+     "review": ""
+    },
+    {
+     "label": "H",
+     "q": "In what position does “said goodbye” happen in the story? Enter its place in the sequence.",
+     "kind": "short",
+     "options": [],
+     "a": "8",
+     "accept": [],
+     "why": "The sequence follows the printed story from Town Mouse’s visit through his return to town.",
+     "review": ""
+    },
+    {
+     "label": "I",
+     "q": "In what position does “wanted to go back home” happen in the story? Enter its place in the sequence.",
+     "kind": "short",
+     "options": [],
+     "a": "6",
+     "accept": [],
+     "why": "The sequence follows the printed story from Town Mouse’s visit through his return to town.",
+     "review": ""
+    }
+   ],
+   "id": "B04p231l009s1",
+   "part_estimate": 2,
+   "pdf": 231
+  },
+  {
+   "ref": [
+    "231.14-231.14"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "230.6-230.25",
+    "231.11-231.13"
+   ],
+   "section": "Lesson 10. Country Mouse and Town Mouse",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "As Country Mouse, tell the story in the correct order.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner retells the events from Country Mouse’s point of view.",
+     "review": "Open oral retelling; assess the main events in a sensible order and suitable past-tense forms."
+    },
+    {
+     "label": "2",
+     "q": "As Town Mouse, tell the story in the correct order.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner retells the events from Town Mouse’s point of view.",
+     "review": "Open oral retelling; assess the main events in a sensible order and suitable past-tense forms."
+    }
+   ],
+   "id": "B04p231l014s1",
+   "part_estimate": 2,
+   "pdf": 231
+  },
+  {
+   "ref": [
+    "231.15-231.16"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "230.6-230.25"
+   ],
+   "section": "Lesson 10. Country Mouse and Town Mouse",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Act out the story with roles.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The group performs the story with its characters and main events.",
+     "review": "Open performance; assess clear speech, participation and fidelity to the story."
+    }
+   ],
+   "id": "B04p231l015s1",
+   "part_estimate": 2,
+   "pdf": 231
+  },
+  {
+   "ref": [
+    "231.17-231.19"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [
+    "230.6-230.22"
+   ],
+   "section": "Lesson 10. Country Mouse and Town Mouse",
+   "topic": "because_conjunction",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete and write: “Country Mouse liked the country because …”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "A suitable reason is that the country was nice and quiet.",
+     "review": "Accept relevant reasons from the story and a complete sentence using because."
+    },
+    {
+     "label": "2",
+     "q": "Complete and write: “Town Mouse didn’t like the country because …”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Suitable reasons include the food, the little room and straw bed, darkness, cold, quiet or boredom.",
+     "review": "Accept one or more relevant reasons from the story and a complete sentence using because."
+    }
+   ],
+   "id": "B04p231l017s1",
+   "part_estimate": 2,
+   "pdf": 231
+  },
+  {
+   "ref": [
+    "231.20-231.21"
+   ],
+   "slot": 1,
+   "number": "6",
+   "shared": [],
+   "section": "Lesson 9. Project “Is it better in the town or in the country?”",
+   "topic": "comparative_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Get ready to present your project about whether it is better to live in the town or the country.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner prepares supporting ideas for the following group discussion.",
+     "review": "Preparation task; assess whether the learner has relevant points and examples ready."
+    }
+   ],
+   "id": "B04p231l020s1",
+   "part_estimate": 2,
+   "pdf": 231
+  },
+  {
+   "ref": [
+    "231.22-231.25"
+   ],
+   "slot": 1,
+   "number": "",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "comparative_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "A",
+     "q": "Prepare arguments for living in the town and discuss which points support that choice.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Group A gives relevant reasons in favour of town life.",
+     "review": "Open group discussion; accept different supported arguments and assess respectful turn-taking."
+    },
+    {
+     "label": "B",
+     "q": "Prepare arguments for living in the country and discuss which points support that choice.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Group B gives relevant reasons in favour of country life.",
+     "review": "Open group discussion; accept different supported arguments and assess respectful turn-taking."
+    }
+   ],
+   "id": "B04p231l022s1",
+   "part_estimate": 2,
+   "pdf": 231
+  },
+  {
+   "ref": [
+    "232.3-232.11"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 1. Continents",
+   "topic": "continents",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 232,
+     "label": "“I’ve got the whole world in my hands” song",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and sing the song.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner follows the printed song and sings along.",
+     "review": "The words are printed, but the song recording or tune is not available; check audio for the listening and singing component."
+    }
+   ],
+   "id": "B04p232l003s1",
+   "part_estimate": 2,
+   "pdf": 232
+  },
+  {
+   "ref": [
+    "232.12-232.20"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 1. Continents",
+   "topic": "continents",
+   "assets": [
+    {
+     "type": "map",
+     "page": 232,
+     "label": "world map for continents",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the phonetic transcriptions of the continents and find the continents on the world map.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task requires matching the transcriptions to locations on the world map.",
+     "review": "The map is not included in TURN. Check the map and confirm the transcription-to-continent matches before marking this task complete."
+    }
+   ],
+   "id": "B04p232l012s1",
+   "part_estimate": 2,
+   "pdf": 232
+  },
+  {
+   "ref": [
+    "233.2-233.6"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 1. Continents",
+   "topic": "continents",
+   "assets": [
+    {
+     "type": "map",
+     "page": 233,
+     "label": "world map for oceans",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the phonetic transcriptions of the oceans and find the oceans on the map.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task requires locating the oceans on the world map.",
+     "review": "The map is not included in TURN; verify the locations against the printed map."
+    }
+   ],
+   "id": "B04p233l002s1",
+   "part_estimate": 2,
+   "pdf": 233
+  },
+  {
+   "ref": [
+    "233.7-233.10"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 1. Continents",
+   "topic": "continents",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 233,
+     "label": "conversation about the world map",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the conversation. Which continents does Grandad mention?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the spoken conversation, which is not transcribed in the text.",
+     "review": "No recording or confirmed transcript is available for this listening question."
+    }
+   ],
+   "id": "B04p233l007s1",
+   "part_estimate": 2,
+   "pdf": 233
+  },
+  {
+   "ref": [
+    "233.11-233.13"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 1. Continents",
+   "topic": "continents",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 233,
+     "label": "conversation about the continents",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen again. What does Grandad say about the continents?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response depends on details in the spoken conversation.",
+     "review": "No recording or confirmed transcript is available for this listening question."
+    }
+   ],
+   "id": "B04p233l011s1",
+   "part_estimate": 2,
+   "pdf": 233
+  },
+  {
+   "ref": [
+    "234.2-234.15"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 1. Continents",
+   "topic": "articles_geo_names",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the Grammar secret about articles with geographical names.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This numbered section presents a grammar rule and examples rather than a response prompt.",
+     "review": "Reference rule captured in the topic; confirm the table is complete in the printed page."
+    }
+   ],
+   "id": "B04p234l002s1",
+   "part_estimate": 2,
+   "pdf": 234
+  },
+  {
+   "ref": [
+    "234.16-234.25"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [],
+   "section": "Lesson 1. Continents",
+   "topic": "continents",
+   "assets": [
+    {
+     "type": "map",
+     "page": 234,
+     "label": "world map for geography test",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "According to the map, which continent is the biggest?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The test directs learners to use the world map.",
+     "review": "The map needed to check the test is absent from TURN."
+    },
+    {
+     "label": "2",
+     "q": "According to the map, which continent is the smallest?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The test directs learners to use the world map.",
+     "review": "The map needed to check the test is absent from TURN."
+    },
+    {
+     "label": "3",
+     "q": "According to the map, which continent is the hottest?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The test directs learners to use the world map.",
+     "review": "The map needed to check the test is absent from TURN."
+    },
+    {
+     "label": "4",
+     "q": "According to the map, which continent is the coldest?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The test directs learners to use the world map.",
+     "review": "The map needed to check the test is absent from TURN."
+    },
+    {
+     "label": "5",
+     "q": "According to the map, which continent is the USA in?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The test directs learners to use the world map.",
+     "review": "The map needed to check the test is absent from TURN."
+    },
+    {
+     "label": "6",
+     "q": "According to the map, which continent is Belarus in?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The test directs learners to use the world map.",
+     "review": "The map needed to check the test is absent from TURN."
+    },
+    {
+     "label": "7",
+     "q": "According to the map, which ocean is the biggest?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The test directs learners to use the world map.",
+     "review": "The map needed to check the test is absent from TURN."
+    },
+    {
+     "label": "8",
+     "q": "According to the map, which ocean is the coldest?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The test directs learners to use the world map.",
+     "review": "The map needed to check the test is absent from TURN."
+    }
+   ],
+   "id": "B04p234l016s1",
+   "part_estimate": 2,
+   "pdf": 234
+  },
+  {
+   "ref": [
+    "235.2-235.5"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [],
+   "section": "Lesson 1. Continents",
+   "topic": "continents",
+   "assets": [
+    {
+     "type": "map",
+     "page": 235,
+     "label": "world map for continent riddle",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Solve the riddle: “This continent is between the Arctic Ocean and the Atlantic Ocean.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The clue may fit more than one continent without the map or an additional detail.",
+     "review": "Check the intended answer against the map and full printed exercise; the text clue alone is ambiguous."
+    },
+    {
+     "label": "2",
+     "q": "Make up your own riddles about continents.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each riddle should give clues that allow classmates to identify a continent.",
+     "review": "Creative response; accept different accurate and answerable continent riddles."
+    }
+   ],
+   "id": "B04p235l002s1",
+   "part_estimate": 2,
+   "pdf": 235
+  },
+  {
+   "ref": [
+    "235.8-235.20"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 2. Different places",
+   "topic": "landscapes",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 235,
+     "label": "landscape picture dictionary",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Study the picture dictionary of landscape words.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted text lists adjectives and place words, but the associated pictures are unavailable.",
+     "review": "Check the printed dictionary pictures and their layout before verifying the word-to-image links."
+    }
+   ],
+   "id": "B04p235l008s1",
+   "part_estimate": 2,
+   "pdf": 235
+  }
+ ]
+}
