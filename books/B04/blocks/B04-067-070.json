@@ -1,0 +1,410 @@
+{
+ "batch": "B04-067-070",
+ "pages": {
+  "67": [
+   "carry",
+   62,
+   "text",
+   "Продолжение писем Rick, Olivia и Jerry из упражнения 1b страницы 66."
+  ],
+  "68": [
+   "review",
+   63,
+   "text",
+   "1c — вопросы по четырём письмам; 2a — перестановка слов, 2b — ролевая игра."
+  ],
+  "69": [
+   "review",
+   64,
+   "text",
+   "3 — открытая игра-угадывание; 4 — личное письмо; 1a — рассказ о замке."
+  ],
+  "70": [
+   "review",
+   65,
+   "text",
+   "1b — true/false по рассказу; утверждение 8 о симпатии к призраку прямо не подтверждено."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "68.2-68.6"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "66.9-66.18",
+    "67.2-67.13",
+    "67.14-67.26",
+    "68.19-68.27"
+   ],
+   "section": "Lesson 7. The best thing I did during my school holidays",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Read the letters again. Who ate pizza?",
+     "kind": "short",
+     "options": [],
+     "a": "Alina",
+     "accept": [],
+     "why": "Alina says she ate a whole pizza at the aqua park.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Read the letters again. Who went on the big wheel?",
+     "kind": "short",
+     "options": [],
+     "a": "Jerry",
+     "accept": [],
+     "why": "Jerry says he and his cousins went on the big wheel ten times.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Read the letters again. Who got a prize?",
+     "kind": "short",
+     "options": [],
+     "a": "Alina",
+     "accept": [],
+     "why": "Alina says she got a small prize, a little dolphin.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Read the letters again. Who saw robots?",
+     "kind": "short",
+     "options": [],
+     "a": "Rick",
+     "accept": [],
+     "why": "Rick describes seeing robots at the Robot Festival.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Read the letters again. Who saw lots of animals?",
+     "kind": "short",
+     "options": [],
+     "a": "Olivia",
+     "accept": [],
+     "why": "Olivia says she saw a lot of animals at the zoo.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Read the letters again. Who drank cold tea?",
+     "kind": "short",
+     "options": [],
+     "a": "Olivia",
+     "accept": [],
+     "why": "Olivia says she drank some cold tea at lunch.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Read the letters again. Who saw dinosaurs?",
+     "kind": "short",
+     "options": [],
+     "a": "Jerry",
+     "accept": [],
+     "why": "Jerry describes seeing 40 dinosaurs at the amusement park.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Read the letters again. Who played on the water slides?",
+     "kind": "short",
+     "options": [],
+     "a": "Alina",
+     "accept": [],
+     "why": "Alina says she first played on the water slides at the aqua park.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Read the letters again. Who wants to go there on his birthday?",
+     "kind": "short",
+     "options": [],
+     "a": "Jerry",
+     "accept": [],
+     "why": "Jerry says he will ask his parents to take him to the amusement park again on his birthday.",
+     "review": ""
+    },
+    {
+     "label": "10",
+     "q": "Read the letters again. Who is going to the aqua park again?",
+     "kind": "short",
+     "options": [],
+     "a": "Alina",
+     "accept": [],
+     "why": "Alina says she is going to ask the teacher to take the class to the aqua park again.",
+     "review": ""
+    }
+   ],
+   "id": "B04p068l002s1",
+   "part_estimate": 1,
+   "pdf": 68
+  },
+  {
+   "ref": [
+    "68.7-68.16"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 7. The best thing I did during my school holidays",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Put the words in the correct order to make eight questions: 1. the / thing / you / what / did / was / best / summer / during / the / holidays? 2. did / where / you / go? 3. who / with / there / you / go / did? 4. you / see / there / what / did? 5. did / what / you / there / do? 6. did / there / a café / to / go / you? 7. eat / you / did / what? 8. going / to / are / do / again / it / you?",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The word groups form questions about a person’s best school-holiday experience.",
+     "review": "The intended questions are recoverable, but word-order checking is not supported by the current answer format."
+    }
+   ],
+   "id": "B04p068l007s1",
+   "part_estimate": 1,
+   "pdf": 68
+  },
+  {
+   "ref": [
+    "68.17-68.18"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "66.9-66.18",
+    "67.2-67.13",
+    "67.14-67.26",
+    "68.19-68.27"
+   ],
+   "section": "Lesson 7. The best thing I did during my school holidays",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play an interview. One learner is the interviewer and the other is Rick, Olivia, Jerry or Alina. Use the questions from exercise 2a.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers questions using one of the four letters as a source.",
+     "review": "Open role-play. A reviewer should check that the answers match the chosen child’s letter."
+    }
+   ],
+   "id": "B04p068l017s1",
+   "part_estimate": 1,
+   "pdf": 68
+  },
+  {
+   "ref": [
+    "69.2-69.4",
+    "69.19-69.31"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 7. The best thing I did during my school holidays",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Guess where your partner had their best day during school holidays. Ask any five questions from exercise 2a. Think about places such as a cinema, café, zoo, circus, countryside, swimming pool, museum, amusement park, farm or aqua park.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a pair guessing game with personal answers.",
+     "review": "Open pair activity. A reviewer should assess clear questions and relevant answers, not the personal choice of destination."
+    }
+   ],
+   "id": "B04p069l002s1",
+   "part_estimate": 1,
+   "pdf": 69
+  },
+  {
+   "ref": [
+    "69.5-69.8"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "66.5-66.18",
+    "67.2-67.26",
+    "68.19-68.27"
+   ],
+   "section": "Lesson 7. The best thing I did during my school holidays",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write a letter to Dino’s page about the best thing you did during your autumn, winter, spring or summer school holidays. Use the examples in exercise 1b.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response describes the learner’s own experience.",
+     "review": "Open writing task. A reviewer should assess a clear account of one holiday experience using the example as a guide."
+    }
+   ],
+   "id": "B04p069l005s1",
+   "part_estimate": 1,
+   "pdf": 69
+  },
+  {
+   "ref": [
+    "69.11-69.18",
+    "70.2-70.17"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 8. Project “Interview at the school radio station”",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the story about Liz’s visit to her aunt. Answer: Who lives in the castle?",
+     "kind": "short",
+     "options": [],
+     "a": "Aunt Susan",
+     "accept": [
+      "Liz’s aunt Susan",
+      "Liz's aunt Susan"
+     ],
+     "why": "The story says that Aunt Susan lives in a big old castle in Devon.",
+     "review": ""
+    }
+   ],
+   "id": "B04p069l011s1",
+   "part_estimate": 1,
+   "pdf": 69
+  },
+  {
+   "ref": [
+    "70.18-70.28"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "69.11-69.18",
+    "70.2-70.17"
+   ],
+   "section": "Lesson 8. Project “Interview at the school radio station”",
+   "topic": "past_negative_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Say true or false and correct the sentence if it is false: “Liz was in Devon during her summer holidays.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "Liz says she spent a week with Aunt Susan in Devon last July.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Say true or false and correct the sentence if it is false: “Aunt Susan’s house is a castle.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The story says Aunt Susan lives in a big old castle.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Say true or false and correct the sentence if it is false: “There is a museum in the house where Aunt Susan lives.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The story says there is a museum downstairs in the castle.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Say true or false and correct the sentence if it is false: “Liz and her brother helped their aunt to clean the house.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. They helped their aunt in the garden.",
+     "accept": [
+      "False, they helped their aunt in the garden"
+     ],
+     "why": "The story says they helped their aunt in the garden.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Say true or false and correct the sentence if it is false: “Liz and her brother had lunch in the dining room of the castle.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. They had a picnic under the trees.",
+     "accept": [
+      "False, they had a picnic under the trees"
+     ],
+     "why": "The story says that every day they had a picnic under the trees.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Say true or false and correct the sentence if it is false: “Aunt Susan is good at telling stories.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The story explicitly says she is very good at storytelling.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Say true or false and correct the sentence if it is false: “Aunt Susan’s great-great-grandfather lived in the castle 100 years ago.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. Her great-great-grandmother, the White Lady, lived there.",
+     "accept": [
+      "False, her great-great-grandmother lived in the castle"
+     ],
+     "why": "Aunt Susie says that White Lady was her great-great-grandmother.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Say true or false and correct the sentence if it is false: “Liz liked the ghost of White Lady.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story says the ghost was scary, but does not state whether Liz liked or disliked it.",
+     "review": "The text does not directly establish whether Liz liked the ghost."
+    }
+   ],
+   "id": "B04p070l018s1",
+   "part_estimate": 1,
+   "pdf": 70
+  }
+ ]
+}
