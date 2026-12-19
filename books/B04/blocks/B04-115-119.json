@@ -1,0 +1,529 @@
+{
+ "batch": "B04-115-119",
+ "pages": {
+  "115": [
+   "tasks",
+   110,
+   "text",
+   "2b — личные письменные ответы; 3a зависит от отсутствующей записи; 3b и 4 — открытые устные и творческие задания."
+  ],
+  "116": [
+   "tasks",
+   111,
+   "text",
+   "1a требует сопоставить тексты с отсутствующими картинками и прослушать запись."
+  ],
+  "117": [
+   "carry",
+   112,
+   "text",
+   "Продолжение текстов о праздниках для 1a на странице 116 и вопросов 1b на странице 118; самостоятельных меток упражнений нет."
+  ],
+  "118": [
+   "tasks",
+   113,
+   "text",
+   "1b — вопросы по тексту; 1c — открытое парное сравнение праздников в Британии и Беларуси."
+  ],
+  "119": [
+   "tasks",
+   114,
+   "text",
+   "2a–2c — открытые устные и письменные рассказы о праздниках Беларуси."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "115.9-115.9"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "114.14-114.19",
+    "115.2-115.8"
+   ],
+   "section": "Lesson 2. How do you celebrate holidays?",
+   "topic": "like_gerund",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Write your answer to: Do you like giving presents or getting them?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is the learner’s personal preference.",
+     "review": "Open personal answer. Check that it answers the question and uses like + an -ing activity."
+    },
+    {
+     "label": "2",
+     "q": "Write your answer to: Do you like sending cards or getting them?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is the learner’s personal preference.",
+     "review": "Open personal answer. Check that it answers the question and uses like + an -ing activity."
+    },
+    {
+     "label": "3",
+     "q": "Write your answer to: Do you like inviting your friends or visiting them?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is the learner’s personal preference.",
+     "review": "Open personal answer. Check that it answers the question and uses like + an -ing activity."
+    },
+    {
+     "label": "4",
+     "q": "Write your answer to: Do you like watching parades or fireworks?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is the learner’s personal preference.",
+     "review": "Open personal answer. Check that it answers the question and uses like + an -ing activity."
+    },
+    {
+     "label": "5",
+     "q": "Write your answer to: Do you like playing jokes on your friends or on your relatives?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is the learner’s personal preference.",
+     "review": "Open personal answer. Check that it answers the question and uses like + an -ing activity."
+    },
+    {
+     "label": "6",
+     "q": "Write your answer to: Do you like decorating a room with flowers or with balloons?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is the learner’s personal preference.",
+     "review": "Open personal answer. Check that it answers the question and uses like + an -ing activity."
+    },
+    {
+     "label": "7",
+     "q": "Write your answer to: Do you like painting eggs or eating them?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is the learner’s personal preference.",
+     "review": "Open personal answer. Check that it answers the question and uses like + an -ing activity."
+    }
+   ],
+   "id": "B04p115l009s1",
+   "part_estimate": 1,
+   "pdf": 115
+  },
+  {
+   "ref": [
+    "115.10-115.14"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 2. How do you celebrate holidays?",
+   "topic": "holiday_activities",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 115,
+     "label": "Recording for exercise 3a about Mike’s and Liz’s favourite holidays",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and answer: What are Mike’s and Liz’s favourite holidays and why? The printed model gives Liz’s answer as Valentine’s Day because she likes getting cards.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The question asks for information from the recording; the printed model supplies Liz’s answer only.",
+     "review": "The recording is unavailable. Confirm Mike’s answer from the audio; the model already gives Liz’s example."
+    }
+   ],
+   "id": "B04p115l010s1",
+   "part_estimate": 1,
+   "pdf": 115
+  },
+  {
+   "ref": [
+    "115.15-115.19"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "115.22-115.26"
+   ],
+   "section": "Lesson 2. How do you celebrate holidays?",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Speak to a classmate about your favourite holiday and share your story with the class.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes a personal favourite holiday and how it is celebrated.",
+     "review": "Open speaking task. Check that the learner names a favourite holiday and gives relevant details, such as when it is celebrated and activities they enjoy."
+    },
+    {
+     "label": "2",
+     "q": "Say which holiday is the most popular in your class.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the class poll.",
+     "review": "Class-specific answer. Check it against the classmates’ responses."
+    }
+   ],
+   "id": "B04p115l015s1",
+   "part_estimate": 1,
+   "pdf": 115
+  },
+  {
+   "ref": [
+    "115.20-115.26"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 2. How do you celebrate holidays?",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make up a riddle about a special day in five to seven sentences. You may use the word bank.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a creative composition with multiple possible answers.",
+     "review": "Open writing task. Check that the riddle has five to seven sentences, uses clues about a special day and does not name the day too soon."
+    }
+   ],
+   "id": "B04p115l020s1",
+   "part_estimate": 1,
+   "pdf": 115
+  },
+  {
+   "ref": [
+    "116.3-116.9"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "116.11-116.15",
+    "117.2-117.15",
+    "117.20-117.27",
+    "118.19-118.22"
+   ],
+   "section": "Lesson 3. Special days of the planet",
+   "topic": "special_days",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 116,
+     "label": "Pictures for matching to the four holiday texts",
+     "needed": true
+    },
+    {
+     "type": "audio",
+     "page": 116,
+     "label": "Recording accompanying the reading in exercise 1a",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read the texts. Match them with the pictures. Say where people celebrate the holidays.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The matching depends on the printed pictures, and the exercise also refers to a recording.",
+     "review": "The pictures and audio are unavailable in the extract. Check the page image and recording before matching or adding place information."
+    }
+   ],
+   "id": "B04p116l003s1",
+   "part_estimate": 1,
+   "pdf": 116
+  },
+  {
+   "ref": [
+    "118.2-118.12"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "116.11-116.15",
+    "117.2-117.15",
+    "117.20-117.27",
+    "118.19-118.22"
+   ],
+   "section": "Lesson 3. Special days of the planet",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "When is the Queen’s Birthday?",
+     "kind": "short",
+     "options": [],
+     "a": "The Queen has two birthdays: her real birthday is on 21st April, and her official birthday is on the second Saturday in June.",
+     "accept": [
+      "Her real birthday is on 21st April, and her official birthday is on the second Saturday in June.",
+      "21st April and the second Saturday in June"
+     ],
+     "why": "The text gives the Queen’s real birthday as 21st April and the public celebration as the second Saturday in June.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "When, where and how do people celebrate the Queen’s Official Birthday?",
+     "kind": "short",
+     "options": [],
+     "a": "On the second Saturday in June, people celebrate it with a military parade in London.",
+     "accept": [
+      "On the second Saturday in June in London, with the Queen’s Birthday Parade.",
+      "On the second Saturday in June; there is a military parade in London."
+     ],
+     "why": "The text says the public celebration is on the second Saturday in June and describes the Queen’s Birthday Parade in London as a military parade.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "What can you see on the Queen’s Official Birthday?",
+     "kind": "short",
+     "options": [],
+     "a": "The Queen’s Birthday Parade, a military parade.",
+     "accept": [
+      "A military parade.",
+      "The Queen’s Birthday Parade."
+     ],
+     "why": "The text says there is a military Queen’s Birthday Parade in London.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "What do people usually hide at Easter?",
+     "kind": "short",
+     "options": [],
+     "a": "Painted eggs or chocolate eggs.",
+     "accept": [
+      "Painted eggs.",
+      "Chocolate eggs."
+     ],
+     "why": "The text says people hide painted eggs or chocolate eggs for children to find.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "What presents do people get at Easter?",
+     "kind": "short",
+     "options": [],
+     "a": "Painted eggs, and sometimes chocolate eggs.",
+     "accept": [
+      "Painted eggs.",
+      "Eggs or chocolate eggs."
+     ],
+     "why": "The text says people paint eggs and give them to each other as presents; it also mentions chocolate eggs.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "What do people celebrate on Valentine’s Day? How?",
+     "kind": "short",
+     "options": [],
+     "a": "They celebrate romantic love by giving presents, sending cards, decorating with heart-shaped balloons, lighting candles and having dinner.",
+     "accept": [
+      "Romantic love; they give flowers, chocolates or cakes and send cards.",
+      "People celebrate romantic love with presents and cards."
+     ],
+     "why": "The text describes celebrating romantic love with flowers, heart-shaped chocolates and cakes, decorations, candles, dinner and cards.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "What can you get on Valentine’s Day?",
+     "kind": "short",
+     "options": [],
+     "a": "Flowers, often red roses, heart-shaped chocolates or cakes, and cards.",
+     "accept": [
+      "Red roses, heart-shaped chocolates and cards.",
+      "Flowers, chocolates, cakes or cards."
+     ],
+     "why": "The text lists flowers, red roses, heart-shaped chocolates and cakes, and cards as Valentine’s Day presents.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "When can you play a joke on April Fool’s Day?",
+     "kind": "short",
+     "options": [],
+     "a": "Before noon.",
+     "accept": [
+      "Only before noon.",
+      "Before 12 o’clock."
+     ],
+     "why": "The text says people can play a joke only before noon.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Who plays jokes on April Fool’s Day?",
+     "kind": "short",
+     "options": [],
+     "a": "People play jokes on their friends and relatives; Internet, TV and radio programmes do, too.",
+     "accept": [
+      "People, and Internet, TV and radio programmes.",
+      "People play jokes on friends and relatives."
+     ],
+     "why": "The text names friends and relatives as targets and says Internet, TV and radio programmes play jokes on people too.",
+     "review": ""
+    }
+   ],
+   "id": "B04p118l002s1",
+   "part_estimate": 1,
+   "pdf": 118
+  },
+  {
+   "ref": [
+    "118.13-118.17"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "116.11-116.15",
+    "117.2-117.15",
+    "117.20-117.27",
+    "118.19-118.22"
+   ],
+   "section": "Lesson 3. Special days of the planet",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the “Last sentence” game. Compare what is common and different about these days in Britain and Belarus.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task asks learners to compare several holidays and can have multiple valid responses.",
+     "review": "Open pair discussion. Check that the comparison names a shared feature or a difference and is supported by the texts or the printed model."
+    }
+   ],
+   "id": "B04p118l013s1",
+   "part_estimate": 1,
+   "pdf": 118
+  },
+  {
+   "ref": [
+    "119.2-119.24"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 3. Special days of the planet",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Speak about holidays in Belarus. Follow the model and use the word prompts to make up stories.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners create spoken stories using holidays, dates and activities from the prompts.",
+     "review": "Open speaking task. Check that each story names a Belarusian holiday and uses relevant date, activity or celebration details from the word prompts."
+    }
+   ],
+   "id": "B04p119l002s1",
+   "part_estimate": 1,
+   "pdf": 119
+  },
+  {
+   "ref": [
+    "119.25-119.26"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "119.6-119.24"
+   ],
+   "section": "Lesson 3. Special days of the planet",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Make up stories about two Belarusian holidays and share them with your classmate.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner creates two spoken holiday stories using the exercise prompts.",
+     "review": "Open speaking task. Check that the learner tells a story about each of two Belarusian holidays."
+    },
+    {
+     "label": "2",
+     "q": "Say whose story you both like.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the two classmates’ preferences.",
+     "review": "Classmate-specific response. Check that both learners identify a story they like."
+    }
+   ],
+   "id": "B04p119l025s1",
+   "part_estimate": 1,
+   "pdf": 119
+  },
+  {
+   "ref": [
+    "119.27-119.28"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "119.6-119.24"
+   ],
+   "section": "Lesson 3. Special days of the planet",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write about two Belarusian holidays for a brochure.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is an open writing task with multiple possible holidays and descriptions.",
+     "review": "Open brochure writing task. Check that it describes two Belarusian holidays clearly and gives relevant dates or ways people celebrate them."
+    }
+   ],
+   "id": "B04p119l027s1",
+   "part_estimate": 1,
+   "pdf": 119
+  }
+ ]
+}
