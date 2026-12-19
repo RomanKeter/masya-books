@@ -1,0 +1,318 @@
+{
+ "batch": "B04-200-204",
+ "pages": {
+  "200": [
+   "tasks",
+   46,
+   "text",
+   "2 — придумать и разыграть диалоги о пути к Gorky Park и Circus; иллюстрации или карта маршрута отсутствуют в извлечении."
+  ],
+  "201": [
+   "tasks",
+   47,
+   "text",
+   "3 — провести экскурсию по Минску для Tree Monsters; 1 — прочитать текст о Полацке и назвать, чем он известен."
+  ],
+  "202": [
+   "carry",
+   48,
+   "text",
+   "Продолжение текста о музеях, достопримечательностях и культурных деятелях Полацка со страницы 201."
+  ],
+  "203": [
+   "tasks",
+   49,
+   "text",
+   "2 — устный рассказ о Полацке по трём пунктам; 3 — интервью одноклассника о посещённых городах и датах поездок."
+  ],
+  "204": [
+   "tasks",
+   50,
+   "text",
+   "4a–4b — рассказ и текст о месте, где живёт ученик; Lesson 8, 1a — вопрос по сочинению Насти о любимом месте в Минске."
+  ]
+ },
+ "topics": [
+  {
+   "key": "polatsk_places",
+   "page": 201,
+   "lang": "en",
+   "title": "Places and history in Polatsk",
+   "term": "Polatsk",
+   "definition": "Polatsk is a city in Belarus described in the reading as the country’s first capital.",
+   "brief": "The passage presents Polatsk through its history, museums, churches and people. Look for those details when explaining what the city is famous for.",
+   "detail": "According to the reading, Polatsk was founded in the 9th century and was the strongest in the 11th century under Usyaslau Charadzei. The passage mentions museums about Belarusian history and culture, St Safiya Cathedral with an organ concert hall, and Eufrasinnya of Polatsk, who copied church books, helped poor people, built churches and monasteries, and opened a school.",
+   "hint": "Which places, people or historical details does the passage name?",
+   "hint2": "Look for the sentences about museums, churches and Eufrasinnya.",
+   "guide": "Read the passage once for the main idea. Then make a short list of a historical detail, a place to visit and a person named in the text. Use that list to explain what Polatsk is famous for."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "200.7-200.10"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 6. A day in Minsk",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "map",
+     "page": 200,
+     "label": "Minsk map or place illustrations for the dialogue task",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make up dialogues and act them out. The Tree Monsters want to get to Gorky Park and the Circus; they ask different people for directions.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners create route conversations with different people and destinations.",
+     "review": "The map or place illustrations are absent from the text extract. Check any routes against the page image; assess whether the dialogue gives clear directions."
+    }
+   ],
+   "id": "B04p200l007s1",
+   "part_estimate": 2,
+   "pdf": 200
+  },
+  {
+   "ref": [
+    "201.2-201.4"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "201.15-201.23"
+   ],
+   "section": "Lesson 6. A day in Minsk",
+   "topic": "minsk_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Imagine the Tree Monsters ask you to show them Minsk. Be their guide, using Lesson 5.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives an oral tour using places and route phrases from the earlier lesson.",
+     "review": "Check that the learner introduces places and gives a clear route or description using information from Lesson 5."
+    }
+   ],
+   "id": "B04p201l002s1",
+   "part_estimate": 2,
+   "pdf": 201
+  },
+  {
+   "ref": [
+    "201.6-201.7"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [
+    "201.8-201.12",
+    "202.2-202.11",
+    "203.2-203.13"
+   ],
+   "section": "Lesson 7. Belarusian towns and cities",
+   "topic": "polatsk_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read about Polatsk. Say what it is famous for.",
+     "kind": "short",
+     "options": [],
+     "a": "It is famous for its history, museums, churches such as St Safiya Cathedral, and Eufrasinnya of Polatsk.",
+     "accept": [
+      "Its history, museums, churches and famous people."
+     ],
+     "why": "The passage mentions Polatsk’s early history, many museums, famous churches and Eufrasinnya of Polatsk.",
+     "review": ""
+    }
+   ],
+   "id": "B04p201l006s1",
+   "part_estimate": 2,
+   "pdf": 201
+  },
+  {
+   "ref": [
+    "203.14-203.18"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "201.8-201.12",
+    "202.2-202.11",
+    "203.2-203.13"
+   ],
+   "section": "Lesson 7. Belarusian towns and cities",
+   "topic": "polatsk_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Tell your English friends when Polatsk was founded.",
+     "kind": "short",
+     "options": [],
+     "a": "It was founded in the 9th century.",
+     "accept": [
+      "In the 9th century."
+     ],
+     "why": "The passage says that Polatsk was founded in the 9th century.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Tell your English friends what famous people lived in Polatsk.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner selects a named person from the text and explains their connection with Polatsk.",
+     "review": "Check that the response names a person from the passage and gives an accurate detail. The text includes Usyaslau Charadzei and Eufrasinnya of Polatsk."
+    },
+    {
+     "label": "3",
+     "q": "Tell your English friends what people can see and do in Polatsk.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner chooses places and activities described in the reading.",
+     "review": "Check that the response uses accurate examples from the passage, such as museums, St Safiya Cathedral or the Art Gallery."
+    }
+   ],
+   "id": "B04p203l014s1",
+   "part_estimate": 2,
+   "pdf": 203
+  },
+  {
+   "ref": [
+    "203.19-203.23"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 7. Belarusian towns and cities",
+   "topic": "polatsk_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Ask your classmate: “What Belarusian towns or cities have you visited?”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the classmate’s travel experience.",
+     "review": "Answers vary. Check that the learner asks the question and listens to the classmate’s response."
+    },
+    {
+     "label": "2",
+     "q": "Ask your classmate: “When did you go there?”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the classmate’s travel experience.",
+     "review": "Answers vary. Check that the learner asks when the classmate visited the place and responds appropriately."
+    }
+   ],
+   "id": "B04p203l019s1",
+   "part_estimate": 2,
+   "pdf": 203
+  },
+  {
+   "ref": [
+    "204.7-204.7"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 7. Belarusian towns and cities",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Speak about the place you live in.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes their own city, town or village.",
+     "review": "Check that the learner gives a relevant description. Do not require or record a precise home address."
+    }
+   ],
+   "id": "B04p204l007s1",
+   "part_estimate": 2,
+   "pdf": 204
+  },
+  {
+   "ref": [
+    "204.8-204.9"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "204.22-204.28"
+   ],
+   "section": "Lesson 7. Belarusian towns and cities",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write about the city, town or village you live in. Use the prompts and examples on the page.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a personal description of their native place.",
+     "review": "Check that the text follows the prompts and describes the place without requiring a street address or other precise personal location."
+    }
+   ],
+   "id": "B04p204l008s1",
+   "part_estimate": 2,
+   "pdf": 204
+  },
+  {
+   "ref": [
+    "204.12-204.13"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "204.14-204.19",
+    "205.2-205.12"
+   ],
+   "section": "Lesson 8. Project “My favourite place in my native city, town or village”",
+   "topic": "minsk_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read Nastsya’s composition about her favourite place in her native city. What does she like to do there?",
+     "kind": "short",
+     "options": [],
+     "a": "She likes to walk along its quiet streets, look at the river and enjoy the past.",
+     "accept": [
+      "She walks along the quiet streets, looks at the river and enjoys the past."
+     ],
+     "why": "Nastsya says that she likes walking along the quiet streets, looking at the river and enjoying the past.",
+     "review": ""
+    }
+   ],
+   "id": "B04p204l012s1",
+   "part_estimate": 2,
+   "pdf": 204
+  }
+ ]
+}
