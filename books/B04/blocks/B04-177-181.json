@@ -1,0 +1,573 @@
+{
+ "batch": "B04-177-181",
+ "pages": {
+  "177": [
+   "tasks",
+   23,
+   "text",
+   "1 — picture dictionary; 2a — распознать пациента по диалогу и иллюстрации, которой нет в извлечении."
+  ],
+  "178": [
+   "tasks",
+   24,
+   "text",
+   "2b — чтение ролей; 3 — Grammar secret о should/shouldn’t; 4 — сопоставление проблем и советов; 5 — ролевая игра; 6 — письмо Tree Monsters."
+  ],
+  "179": [
+   "tasks",
+   25,
+   "text",
+   "1 — личный тест о привычках; тест продолжается на странице 180."
+  ],
+  "180": [
+   "carry",
+   26,
+   "text",
+   "Продолжение теста о привычках со страницы 179 и его шкала баллов."
+  ],
+  "181": [
+   "tasks",
+   27,
+   "text",
+   "2a — сопоставление заголовков с абзацами текста о здоровых привычках; четвёртый абзац продолжается на странице 182."
+  ]
+ },
+ "topics": [
+  {
+   "key": "should_advice",
+   "page": 178,
+   "lang": "en",
+   "title": "Giving advice with should and shouldn’t",
+   "term": "should",
+   "definition": "Use should + the base form of a verb to give advice; use shouldn’t to say what someone should not do.",
+   "brief": "If a friend asks what to do, you can use should to give advice: “You should stay in bed.” For advice not to do something, use shouldn’t: “You shouldn’t go to work.”",
+   "detail": "Put should before the base verb: should stay, should drink. For negative advice, use shouldn’t + the base verb: shouldn’t go. The verb after should stays in its base form. These are patterns for giving advice in the lesson dialogue and role-play.",
+   "hint": "Does the sentence suggest doing something or avoiding it?",
+   "hint2": "Look for should or shouldn’t, then check the verb that follows.",
+   "guide": "Try an example with a different base verb: “You should rest.” Make a negative version with shouldn’t. Check that the verb after both forms stays in its base form."
+  },
+  {
+   "key": "healthy_habits",
+   "page": 179,
+   "lang": "en",
+   "title": "Talking about healthy habits",
+   "term": "habit",
+   "definition": "A habit is something a person does regularly.",
+   "brief": "The quiz asks how often people do different activities. A person’s answers describe their own routine, so classmates may choose different options.",
+   "detail": "The quiz asks about exercise, brushing teeth, taking a shower, washing hair, eating certain foods and portions of food groups. Later, the reading groups healthy-habit advice under exercise, a clean body, energy from food and food groups. The quiz’s score labels are part of the textbook activity; individual answers depend on the learner’s routine.",
+   "hint": "Which activity is the question asking about, and how often do you do it?",
+   "hint2": "Choose the option that best describes your own routine.",
+   "guide": "Read one question at a time. Think about a usual week or day, choose the matching frequency, and then follow the score instructions printed in the book."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "177.3-177.4"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [
+    "177.19-177.35"
+   ],
+   "section": "Lesson 7. You should go to the doctor",
+   "topic": "health_problems",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 177,
+     "label": "Picture dictionary illustrations for symptoms",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Picture dictionary: learn the health-problem words shown with the pictures.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This section introduces symptoms through pictures and captions.",
+     "review": "Check the page image to match the symptom labels with their pictures; the illustrations are absent from the text extract."
+    }
+   ],
+   "id": "B04p177l003s1",
+   "part_estimate": 2,
+   "pdf": 177
+  },
+  {
+   "ref": [
+    "177.5-177.18"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "177.19-177.35"
+   ],
+   "section": "Lesson 7. You should go to the doctor",
+   "topic": "health_problems",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 177,
+     "label": "Numbered patient pictures",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "The patients are waiting for the doctor. Listen to the conversation and say the number of the patient.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The printed dialogue identifies a patient with a sore throat, but the patient number depends on the pictures.",
+     "review": "Check the page image to identify the numbered patients and match the dialogue to the correct one."
+    }
+   ],
+   "id": "B04p177l005s1",
+   "part_estimate": 2,
+   "pdf": 177
+  },
+  {
+   "ref": [
+    "178.2-178.3"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "177.8-177.18"
+   ],
+   "section": "Lesson 7. You should go to the doctor",
+   "topic": "should_advice",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose a role and read the dialogue.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners practise reading the printed conversation as the doctor and patient.",
+     "review": "Check that each learner reads the assigned role clearly and follows the dialogue."
+    }
+   ],
+   "id": "B04p178l002s1",
+   "part_estimate": 2,
+   "pdf": 178
+  },
+  {
+   "ref": [
+    "178.10-178.13",
+    "178.20-178.54"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 7. You should go to the doctor",
+   "topic": "should_advice",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Match “I’ve got toothache” to one or more pieces of advice.",
+     "kind": "matching",
+     "options": [
+      "A. You should go to the doctor.",
+      "B. You should go to the dentist.",
+      "C. You should use nose drops.",
+      "D. You should take some pills.",
+      "E. You shouldn’t watch a lot of TV.",
+      "F. You should stay in bed and sleep more.",
+      "G. You should drink warm tea with lemon."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The exercise model gives 1 – B.",
+     "review": "The model gives B for this problem; confirm the complete matching key because the instructions allow more than one piece of advice."
+    },
+    {
+     "label": "2",
+     "q": "Match “My eyes hurt” to one or more pieces of advice.",
+     "kind": "matching",
+     "options": [
+      "A. You should go to the doctor.",
+      "B. You should go to the dentist.",
+      "C. You should use nose drops.",
+      "D. You should take some pills.",
+      "E. You shouldn’t watch a lot of TV.",
+      "F. You should stay in bed and sleep more.",
+      "G. You should drink warm tea with lemon."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The list offers several possible pieces of advice.",
+     "review": "Check the intended matching key; the exercise permits more than one piece of advice."
+    },
+    {
+     "label": "3",
+     "q": "Match “I’ve got a stomach ache” to one or more pieces of advice.",
+     "kind": "matching",
+     "options": [
+      "A. You should go to the doctor.",
+      "B. You should go to the dentist.",
+      "C. You should use nose drops.",
+      "D. You should take some pills.",
+      "E. You shouldn’t watch a lot of TV.",
+      "F. You should stay in bed and sleep more.",
+      "G. You should drink warm tea with lemon."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The list offers several possible pieces of advice.",
+     "review": "Check the intended matching key; the exercise permits more than one piece of advice."
+    },
+    {
+     "label": "4",
+     "q": "Match “My arm hurts” to one or more pieces of advice.",
+     "kind": "matching",
+     "options": [
+      "A. You should go to the doctor.",
+      "B. You should go to the dentist.",
+      "C. You should use nose drops.",
+      "D. You should take some pills.",
+      "E. You shouldn’t watch a lot of TV.",
+      "F. You should stay in bed and sleep more.",
+      "G. You should drink warm tea with lemon."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The list offers several possible pieces of advice.",
+     "review": "Check the intended matching key; the exercise permits more than one piece of advice."
+    },
+    {
+     "label": "5",
+     "q": "Match “I’ve got a runny nose” to one or more pieces of advice.",
+     "kind": "matching",
+     "options": [
+      "A. You should go to the doctor.",
+      "B. You should go to the dentist.",
+      "C. You should use nose drops.",
+      "D. You should take some pills.",
+      "E. You shouldn’t watch a lot of TV.",
+      "F. You should stay in bed and sleep more.",
+      "G. You should drink warm tea with lemon."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The list offers several possible pieces of advice.",
+     "review": "Check the intended matching key; the exercise permits more than one piece of advice."
+    },
+    {
+     "label": "6",
+     "q": "Match “I’ve got a sore throat” to one or more pieces of advice.",
+     "kind": "matching",
+     "options": [
+      "A. You should go to the doctor.",
+      "B. You should go to the dentist.",
+      "C. You should use nose drops.",
+      "D. You should take some pills.",
+      "E. You shouldn’t watch a lot of TV.",
+      "F. You should stay in bed and sleep more.",
+      "G. You should drink warm tea with lemon."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The list offers several possible pieces of advice.",
+     "review": "Check the intended matching key; the exercise permits more than one piece of advice."
+    },
+    {
+     "label": "7",
+     "q": "Match “I’ve got a headache” to one or more pieces of advice.",
+     "kind": "matching",
+     "options": [
+      "A. You should go to the doctor.",
+      "B. You should go to the dentist.",
+      "C. You should use nose drops.",
+      "D. You should take some pills.",
+      "E. You shouldn’t watch a lot of TV.",
+      "F. You should stay in bed and sleep more.",
+      "G. You should drink warm tea with lemon."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The list offers several possible pieces of advice.",
+     "review": "Check the intended matching key; the exercise permits more than one piece of advice."
+    }
+   ],
+   "id": "B04p178l010s1",
+   "part_estimate": 2,
+   "pdf": 178
+  },
+  {
+   "ref": [
+    "178.14-178.16"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [
+    "177.8-177.18",
+    "178.20-178.54"
+   ],
+   "section": "Lesson 7. You should go to the doctor",
+   "topic": "should_advice",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play “At the doctor’s”. Use the phrases in bold from exercises 2a and 4.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners practise a doctor-patient conversation using the lesson phrases.",
+     "review": "Check that the role-play uses suitable phrases from the dialogue and advice list."
+    }
+   ],
+   "id": "B04p178l014s1",
+   "part_estimate": 2,
+   "pdf": 178
+  },
+  {
+   "ref": [
+    "178.17-178.19",
+    "179.21-179.27"
+   ],
+   "slot": 1,
+   "number": "6",
+   "shared": [],
+   "section": "Lesson 7. You should go to the doctor",
+   "topic": "should_advice",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write a letter to the Tree Monsters to give them advice. Use exercise 1a on page 20.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner completes the letter template with symptoms and advice for Rotty and Moldy.",
+     "review": "The letter depends on the symptom details in exercise 1a on textbook page 20, which is outside this block. Check those details before assessing the completed letter."
+    }
+   ],
+   "id": "B04p178l017s1",
+   "part_estimate": 2,
+   "pdf": 178
+  },
+  {
+   "ref": [
+    "179.3-179.19",
+    "180.2-180.23"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [
+    "179.4-179.7",
+    "180.24-180.27"
+   ],
+   "section": "Lesson 8. Healthy habits",
+   "topic": "healthy_habits",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "How often do you do your exercises?",
+     "kind": "single",
+     "options": [
+      "A. every day",
+      "B. 2–3 times a week",
+      "C. rarely"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a question about the learner’s own routine.",
+     "review": "Answers vary by learner. Do not set a fixed answer; follow the printed score instructions after the learner chooses honestly."
+    },
+    {
+     "label": "2",
+     "q": "How often do you brush your teeth?",
+     "kind": "single",
+     "options": [
+      "A. twice a day",
+      "B. once a day",
+      "C. once a week"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a question about the learner’s own routine.",
+     "review": "Answers vary by learner. Do not set a fixed answer; follow the printed score instructions after the learner chooses honestly."
+    },
+    {
+     "label": "3",
+     "q": "How often do you take a shower?",
+     "kind": "single",
+     "options": [
+      "A. every day",
+      "B. sometimes",
+      "C. rarely"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a question about the learner’s own routine.",
+     "review": "Answers vary by learner. Do not set a fixed answer; follow the printed score instructions after the learner chooses honestly."
+    },
+    {
+     "label": "4",
+     "q": "How often do you wash your hair?",
+     "kind": "single",
+     "options": [
+      "A. once or twice a week",
+      "B. once a month",
+      "C. once in two months"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a question about the learner’s own routine.",
+     "review": "Answers vary by learner. Do not set a fixed answer; follow the printed score instructions after the learner chooses honestly."
+    },
+    {
+     "label": "5",
+     "q": "How often do you eat chicken and meat?",
+     "kind": "single",
+     "options": [
+      "A. 3–4 times a week",
+      "B. once a week",
+      "C. rarely"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a question about the learner’s own routine.",
+     "review": "Answers vary by learner. Do not set a fixed answer; follow the printed score instructions after the learner chooses honestly."
+    },
+    {
+     "label": "6",
+     "q": "How often do you eat fish?",
+     "kind": "single",
+     "options": [
+      "A. once or twice a week",
+      "B. twice a month",
+      "C. rarely"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a question about the learner’s own routine.",
+     "review": "Answers vary by learner. Do not set a fixed answer; follow the printed score instructions after the learner chooses honestly."
+    },
+    {
+     "label": "7",
+     "q": "How many portions of milk products do you usually eat a day?",
+     "kind": "single",
+     "options": [
+      "A. 3",
+      "B. 1–2",
+      "C. 0"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a question about the learner’s own routine.",
+     "review": "Answers vary by learner. Do not set a fixed answer; follow the printed score instructions after the learner chooses honestly."
+    },
+    {
+     "label": "8",
+     "q": "How many portions of vegetables and fruit do you usually eat a day?",
+     "kind": "single",
+     "options": [
+      "A. 3–4",
+      "B. 1–2",
+      "C. 0"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "This is a question about the learner’s own routine.",
+     "review": "Answers vary by learner. Do not set a fixed answer; follow the printed score instructions after the learner chooses honestly."
+    }
+   ],
+   "id": "B04p179l003s1",
+   "part_estimate": 2,
+   "pdf": 179
+  },
+  {
+   "ref": [
+    "181.3-181.21"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "181.29-181.32",
+    "182.2-182.5"
+   ],
+   "section": "Lesson 8. Healthy habits",
+   "topic": "healthy_habits",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Choose the title for paragraph 1, about exercise and keeping fit.",
+     "kind": "single",
+     "options": [
+      "A. Food groups",
+      "B. A clean body",
+      "C. Energy from food",
+      "D. Exercises every day"
+     ],
+     "a": "D. Exercises every day",
+     "accept": [],
+     "why": "Paragraph 1 explains that daily exercises, PE and walks help people keep fit.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Choose the title for paragraph 2, about showers, hair washing and brushing teeth.",
+     "kind": "single",
+     "options": [
+      "A. Food groups",
+      "B. A clean body",
+      "C. Energy from food",
+      "D. Exercises every day"
+     ],
+     "a": "B. A clean body",
+     "accept": [],
+     "why": "Paragraph 2 describes washing and brushing teeth to keep the body clean.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Choose the title for paragraph 3, about growing and getting energy from food.",
+     "kind": "single",
+     "options": [
+      "A. Food groups",
+      "B. A clean body",
+      "C. Energy from food",
+      "D. Exercises every day"
+     ],
+     "a": "C. Energy from food",
+     "accept": [],
+     "why": "Paragraph 3 says that healthy food gives energy and helps children grow.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Choose the title for paragraph 4, about four groups of food.",
+     "kind": "single",
+     "options": [
+      "A. Food groups",
+      "B. A clean body",
+      "C. Energy from food",
+      "D. Exercises every day"
+     ],
+     "a": "A. Food groups",
+     "accept": [],
+     "why": "Paragraph 4 explains how the four food groups help the body.",
+     "review": ""
+    }
+   ],
+   "id": "B04p181l003s1",
+   "part_estimate": 2,
+   "pdf": 181
+  }
+ ]
+}
