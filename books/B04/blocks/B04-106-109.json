@@ -1,0 +1,547 @@
+{
+ "batch": "B04-106-109",
+ "pages": {
+  "106": [
+   "review",
+   101,
+   "text",
+   "1c просит прослушать отсутствующую запись; ответ о призе подтверждается письмом в упражнении 3a на странице 107."
+  ],
+  "107": [
+   "review",
+   102,
+   "text",
+   "1a — чтение имён; 1b использует рассказ на страницах 108–109; 3a — cloze, 3b — переписывание письма."
+  ],
+  "108": [
+   "carry",
+   103,
+   "text",
+   "Продолжение рассказа об истории мультфильмов для true/false упражнения 1b на странице 107 и задания 2 на странице 109."
+  ],
+  "109": [
+   "tasks",
+   104,
+   "text",
+   "В упражнении 2 примеры заголовков A–E сопоставляются с абзацами 1–5."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "106.2-106.4"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "107.18-107.27"
+   ],
+   "section": "Lesson 9. The second pearl",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Listen again and answer: Who gets the prize?",
+     "kind": "short",
+     "options": [],
+     "a": "Elfin and his team",
+     "accept": [
+      "Elfin’s team",
+      "Elfin's team",
+      "The Elf Team"
+     ],
+     "why": "In the letter, Elfin says that his team got the prize.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Listen again and answer: What is the prize?",
+     "kind": "short",
+     "options": [],
+     "a": "The second pearl",
+     "accept": [
+      "A second pearl"
+     ],
+     "why": "Elfin’s letter says that the prize was the second pearl.",
+     "review": ""
+    }
+   ],
+   "id": "B04p106l002s1",
+   "part_estimate": 1,
+   "pdf": 106
+  },
+  {
+   "ref": [
+    "106.5-106.11"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 9. The second pearl",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "In two groups, write five questions about TV programmes and films for the other team, and write the answers too.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The teams create their own quiz questions and answer key.",
+     "review": "Open team activity. Check that there are five relevant questions and that each has a correct answer."
+    },
+    {
+     "label": "2",
+     "q": "Show your questions to the teacher. Questions that are interesting and have a correct answer can earn points.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The teacher reviews the questions for interest and correctness.",
+     "review": "Practical review step. Check that the team presents its questions and receives feedback."
+    },
+    {
+     "label": "3",
+     "q": "Think of a name for your team.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each group chooses its own team name.",
+     "review": "Open creative task. Check that the team has chosen a name."
+    },
+    {
+     "label": "4",
+     "q": "Make a small prize for the other team.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each group prepares a prize to exchange after the quiz.",
+     "review": "Practical task. Check that the team has made a small prize for the other group."
+    }
+   ],
+   "id": "B04p106l005s1",
+   "part_estimate": 1,
+   "pdf": 106
+  },
+  {
+   "ref": [
+    "106.12-106.13"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "106.5-106.11"
+   ],
+   "section": "Lesson 9. The second pearl",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Take turns answering the other team’s questions. You have 20 seconds to think about each question. The team gets three points for each correct answer.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The result depends on answers given during the team quiz.",
+     "review": "Open team quiz. Check that turns are shared and points are awarded for correct answers."
+    }
+   ],
+   "id": "B04p106l012s1",
+   "part_estimate": 1,
+   "pdf": 106
+  },
+  {
+   "ref": [
+    "106.14-106.14"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "106.5-106.11"
+   ],
+   "section": "Lesson 9. The second pearl",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Exchange the prizes with the other team.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The teams exchange the prizes they prepared.",
+     "review": "Practical project step. Check that the teams exchange prizes after the quiz."
+    }
+   ],
+   "id": "B04p106l014s1",
+   "part_estimate": 1,
+   "pdf": 106
+  },
+  {
+   "ref": [
+    "106.15-106.28",
+    "107.18-107.27"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "106.16-106.28"
+   ],
+   "section": "Lesson 9. The second pearl",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete Elfin’s letter with a word from the box: “I’m fine. … are you?”",
+     "kind": "short",
+     "options": [],
+     "a": "How",
+     "accept": [],
+     "why": "The expression is “How are you?”",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete Elfin’s letter: “Yesterday my … and I went to the Superquiz.”",
+     "kind": "short",
+     "options": [],
+     "a": "friends",
+     "accept": [],
+     "why": "The word box contains friends, and it fits the plural subject.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete Elfin’s letter: “The Tree Monsters went to the …, too.”",
+     "kind": "short",
+     "options": [],
+     "a": "Superquiz",
+     "accept": [],
+     "why": "The letter says that the Tree Monsters also went to the Superquiz.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete Elfin’s letter: “We played in … teams.”",
+     "kind": "short",
+     "options": [],
+     "a": "two",
+     "accept": [],
+     "why": "The two teams are Elfin’s and the Tree Monsters’ teams.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete Elfin’s letter: “Our team was called ‘… Team’.”",
+     "kind": "short",
+     "options": [],
+     "a": "Elf",
+     "accept": [],
+     "why": "The word box gives Elf, forming the team name Elf Team.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete Elfin’s letter: “There were eight … to answer.”",
+     "kind": "short",
+     "options": [],
+     "a": "questions",
+     "accept": [],
+     "why": "The letter says there were eight questions.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete Elfin’s letter: “We … many questions …”",
+     "kind": "short",
+     "options": [],
+     "a": "answered",
+     "accept": [],
+     "why": "The word box contains answered, and the sentence describes the team’s responses.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Complete Elfin’s letter: “… and the Tree … answered some.”",
+     "kind": "short",
+     "options": [],
+     "a": "Monsters",
+     "accept": [],
+     "why": "The Tree Monsters are the other team in the quiz.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Complete Elfin’s letter: “We answered more … than the Tree Monsters.”",
+     "kind": "short",
+     "options": [],
+     "a": "questions",
+     "accept": [],
+     "why": "The sentence compares the numbers of questions answered.",
+     "review": ""
+    },
+    {
+     "label": "10",
+     "q": "Complete Elfin’s letter: “We answered more questions than the … Monsters.”",
+     "kind": "short",
+     "options": [],
+     "a": "Tree",
+     "accept": [],
+     "why": "The name is Tree Monsters.",
+     "review": ""
+    },
+    {
+     "label": "11",
+     "q": "Complete Elfin’s letter: “And … got the prize!”",
+     "kind": "short",
+     "options": [],
+     "a": "we",
+     "accept": [],
+     "why": "Elfin’s team got the prize.",
+     "review": ""
+    },
+    {
+     "label": "12",
+     "q": "Complete Elfin’s letter: “It was the second …!”",
+     "kind": "short",
+     "options": [],
+     "a": "pearl",
+     "accept": [],
+     "why": "The story says that this was the second pearl.",
+     "review": ""
+    },
+    {
+     "label": "13",
+     "q": "Complete Elfin’s letter: “I’m very … . Hooray!”",
+     "kind": "short",
+     "options": [],
+     "a": "happy",
+     "accept": [],
+     "why": "The word happy completes the expression of Elfin’s reaction to winning.",
+     "review": ""
+    }
+   ],
+   "id": "B04p106l015s1",
+   "part_estimate": 1,
+   "pdf": 106
+  },
+  {
+   "ref": [
+    "107.3-107.3"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "107.18-107.27"
+   ],
+   "section": "Lesson 9. The second pearl",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write the complete version of Elfin’s letter from exercise 3a.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner rewrites the completed letter as a continuous text.",
+     "review": "Open writing task. Check that all completed details from exercise 3a appear in the correct order."
+    }
+   ],
+   "id": "B04p107l003s1",
+   "part_estimate": 1,
+   "pdf": 107
+  },
+  {
+   "ref": [
+    "107.5-107.7"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 10. The history of cartoons",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the names Stuart Blackton, Winsor McCay, Gertie, Felix and Disney.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners practise reading and recognizing the names that appear in the cartoon-history text.",
+     "review": "Open pronunciation task. Check pronunciation of the names against the sound guides on the page."
+    }
+   ],
+   "id": "B04p107l005s1",
+   "part_estimate": 1,
+   "pdf": 107
+  },
+  {
+   "ref": [
+    "107.8-107.15"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "108.2-108.22",
+    "109.4-109.16"
+   ],
+   "section": "Lesson 10. The history of cartoons",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Say true or false: “The first cartoons were made about a hundred years ago.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The story dates the first cartoon to 1906, roughly a hundred years before the book’s period.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Say true or false: “The first cartoon character was a mouse.”",
+     "kind": "short",
+     "options": [],
+     "a": "False",
+     "accept": [
+      "False."
+     ],
+     "why": "The story identifies Gertie the Dinosaur as the first cartoon character; Mickey came later.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Say true or false: “Cartoons about Mickey Mouse were the first coloured cartoons.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story says Disney was first to make cartoons with sound and colour, then introduces Mickey, but does not explicitly say that Mickey cartoons were the first coloured cartoons.",
+     "review": "The text does not directly confirm the claim about Mickey cartoons being the first coloured cartoons. Check the intended answer before marking it."
+    },
+    {
+     "label": "4",
+     "q": "Say true or false: “Dumbo and Felix the Cat are Disney films.”",
+     "kind": "short",
+     "options": [],
+     "a": "False",
+     "accept": [
+      "False."
+     ],
+     "why": "Dumbo is a Disney film, but Felix the Cat is described as a character from an earlier cartoon series.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Say true or false: “Toy Story is a computer cartoon.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The story says Toy Story was the first computer cartoon.",
+     "review": ""
+    }
+   ],
+   "id": "B04p107l008s1",
+   "part_estimate": 1,
+   "pdf": 107
+  },
+  {
+   "ref": [
+    "109.2-109.2"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "108.2-108.22",
+    "109.4-109.22"
+   ],
+   "section": "Lesson 10. The history of cartoons",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Match heading A–E to paragraph 1 about Stuart Blackton’s 1906 cartoon Funny Faces.",
+     "kind": "short",
+     "options": [],
+     "a": "D. The first cartoon",
+     "accept": [
+      "D"
+     ],
+     "why": "Paragraph 1 describes an early short cartoon made in 1906.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Match heading A–E to paragraph 2 about Gertie the Dinosaur and Felix the Cat.",
+     "kind": "short",
+     "options": [],
+     "a": "E. The first cartoon character",
+     "accept": [
+      "E"
+     ],
+     "why": "Paragraph 2 identifies Gertie as the first cartoon character.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Match heading A–E to paragraph 3 about Disney, Mickey and Minnie Mouse.",
+     "kind": "short",
+     "options": [],
+     "a": "C. Disney’s first cartoons",
+     "accept": [
+      "C"
+     ],
+     "why": "Paragraph 3 describes Disney’s early cartoons with sound and colour and the creation of Mickey and Minnie.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Match heading A–E to paragraph 4 about Snow White and the Seven Dwarfs and later films.",
+     "kind": "short",
+     "options": [],
+     "a": "B. The first long cartoons",
+     "accept": [
+      "B"
+     ],
+     "why": "Paragraph 4 says Disney made the first long cartoon in 1937.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Match heading A–E to paragraph 5 about Toy Story and other computer cartoons.",
+     "kind": "short",
+     "options": [],
+     "a": "A. The first computer cartoons",
+     "accept": [
+      "A"
+     ],
+     "why": "Paragraph 5 describes Toy Story as the first computer cartoon and lists later examples.",
+     "review": ""
+    }
+   ],
+   "id": "B04p109l002s1",
+   "part_estimate": 1,
+   "pdf": 109
+  }
+ ]
+}
