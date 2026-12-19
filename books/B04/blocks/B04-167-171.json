@@ -1,0 +1,545 @@
+{
+ "batch": "B04-167-171",
+ "pages": {
+  "167": [
+   "tasks",
+   13,
+   "text",
+   "2b — игра с вопросами о холодильниках; 3a–3b — игра на память и описание кухни по отсутствующей иллюстрации."
+  ],
+  "168": [
+   "tasks",
+   14,
+   "text",
+   "1 — прослушивание и исполнение chant; 2 и 3a зависят от отсутствующих иллюстраций с едой и комнатами."
+  ],
+  "169": [
+   "tasks",
+   15,
+   "text",
+   "3b — выбор комнаты и ролевая игра; 4 — личное описание продуктов дома по списку."
+  ],
+  "170": [
+   "tasks",
+   16,
+   "text",
+   "1 — picture dictionary частей тела; 2a — исполнение Hokey cokey по тексту и аудиозаписи."
+  ],
+  "171": [
+   "tasks",
+   17,
+   "text",
+   "2b — самостоятельные куплеты; 3 — 12 личных утверждений, которые нужно проверить и при необходимости исправить."
+  ]
+ },
+ "topics": [
+  {
+   "key": "body_parts",
+   "page": 170,
+   "lang": "en",
+   "title": "Parts of the body",
+   "term": "body part",
+   "definition": "A body part is one part of a person’s body, such as a hand, head or foot.",
+   "brief": "Use the picture dictionary to learn names for parts of the body. Point to a part, say its name, and compare it with another part.",
+   "detail": "The page lists words such as a hand, a head, a neck, a back, an arm, a leg, a foot, a toe, a finger, an elbow, a stomach, a knee, a shoulder, a face, a nose, teeth, an ear, a mouth and an eye. Remember the plural forms shown: one tooth, two teeth; one foot, two feet.",
+   "hint": "Which body part can you point to in the picture?",
+   "hint2": "Say the word and check whether the book shows a singular or plural form.",
+   "guide": "Point to a body part, say its name, then find it in the word list. Try the plural forms tooth/teeth and foot/feet and check them against the page."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "167.2-167.23"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 3. Is there any food in the fridge?",
+   "topic": "there_is_are",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play a guessing game with the Tree Monsters. Ask about food in the fridge and decide which fridge Moldy and Rotty would like to have.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners ask and answer questions about food and choose a fridge based on their guesses.",
+     "review": "Check that learners take turns asking and answering suitable questions with “Is there…?” or “Are there…?” and give a reason for their fridge choice."
+    }
+   ],
+   "id": "B04p167l002s1",
+   "part_estimate": 2,
+   "pdf": 167
+  },
+  {
+   "ref": [
+    "167.24-167.39"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 3. Is there any food in the fridge?",
+   "topic": "there_is_are",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 167,
+     "label": "Liz’s kitchen for the memory game",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the memory game: look at Liz’s kitchen for 1–2 minutes, then close the book and say what is in the kitchen and where it is. Change roles.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The game depends on remembering the foods and their locations in the kitchen picture.",
+     "review": "The kitchen picture is absent from the text extract. Check the page image before assessing which foods are present and where they are."
+    }
+   ],
+   "id": "B04p167l024s1",
+   "part_estimate": 2,
+   "pdf": 167
+  },
+  {
+   "ref": [
+    "167.40-167.43"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "167.34-167.39"
+   ],
+   "section": "Lesson 3. Is there any food in the fridge?",
+   "topic": "there_is_are",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 167,
+     "label": "Liz’s kitchen to describe",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Describe the kitchen in 6–8 sentences.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a description of the kitchen using the model sentences.",
+     "review": "The kitchen picture is absent from the text extract. Check the page image to assess whether the description matches the kitchen and contains 6–8 sentences."
+    }
+   ],
+   "id": "B04p167l040s1",
+   "part_estimate": 2,
+   "pdf": 167
+  },
+  {
+   "ref": [
+    "168.3-168.20"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 4. Where’s the food?",
+   "topic": "there_is_are",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 168,
+     "label": "Food chant recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to and say the chant about food in the fridge.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner performs the printed chant.",
+     "review": "The recording is not included. Check the chant’s rhythm and performance against the actual audio."
+    }
+   ],
+   "id": "B04p168l003s1",
+   "part_estimate": 2,
+   "pdf": 168
+  },
+  {
+   "ref": [
+    "168.25-168.28"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 4. Where’s the food?",
+   "topic": "there_is_are",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 168,
+     "label": "Food picture in exercise 1",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the picture in exercise 1. Moldy has eaten all the food. What does Rotty say? Use “There isn’t any …” or “There aren’t any …”.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The sentences depend on which foods are shown in the picture.",
+     "review": "The food picture is absent from the text extract. Check the page image to identify the food items before preparing the sentences."
+    }
+   ],
+   "id": "B04p168l025s1",
+   "part_estimate": 2,
+   "pdf": 168
+  },
+  {
+   "ref": [
+    "168.29-168.33"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 4. Where’s the food?",
+   "topic": "there_is_are",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 168,
+     "label": "Two rooms with food to compare",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Compare the rooms. What do Rotty and Moldy say about the food in each room?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The comparison depends on the food shown in the two room pictures.",
+     "review": "The room pictures are absent from the text extract. Check the page image to verify the food in each room."
+    }
+   ],
+   "id": "B04p168l029s1",
+   "part_estimate": 2,
+   "pdf": 168
+  },
+  {
+   "ref": [
+    "169.2-169.4",
+    "169.14-169.17"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "168.29-168.33"
+   ],
+   "section": "Lesson 4. Where’s the food?",
+   "topic": "there_is_are",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 168,
+     "label": "Rooms to choose from in exercise 3a",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Which room do you think the Tree Monsters choose? Imagine that you live there and offer them some food.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner chooses a room and offers food in a role-play; choices vary.",
+     "review": "Check that the learner selects a room and offers suitable food using the model phrases. Verify any description against the missing room pictures."
+    }
+   ],
+   "id": "B04p169l002s1",
+   "part_estimate": 2,
+   "pdf": 169
+  },
+  {
+   "ref": [
+    "169.5-169.10"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "169.14-169.26"
+   ],
+   "section": "Lesson 4. Where’s the food?",
+   "topic": "there_is_are",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Your parents call from the shop. Open your fridge and write true sentences about what food you have at home and what they need to buy. Use words from the shopping list.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes sentences based on the contents of their own fridge.",
+     "review": "Check that the sentences truthfully describe the learner’s fridge and use food words from the shopping list."
+    }
+   ],
+   "id": "B04p169l005s1",
+   "part_estimate": 2,
+   "pdf": 169
+  },
+  {
+   "ref": [
+    "170.3-170.4"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [
+    "170.12-170.37"
+   ],
+   "section": "Lesson 5. A healthy body",
+   "topic": "body_parts",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 170,
+     "label": "Body-part picture dictionary illustrations",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Picture dictionary: learn the body-part words shown on the page.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This section introduces body-part vocabulary through pictures and word labels.",
+     "review": "Check the page image to verify which illustration matches each word; the pictures are absent from the text extract."
+    }
+   ],
+   "id": "B04p170l003s1",
+   "part_estimate": 2,
+   "pdf": 170
+  },
+  {
+   "ref": [
+    "170.5-170.11"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "171.2-171.6"
+   ],
+   "section": "Lesson 5. A healthy body",
+   "topic": "body_parts",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 170,
+     "label": "Hokey cokey song recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and sing the “Hokey cokey” song.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner sings the printed song and follows its movement words.",
+     "review": "The recording is not included. Check the tune, rhythm and actions against the book’s audio."
+    }
+   ],
+   "id": "B04p170l005s1",
+   "part_estimate": 2,
+   "pdf": 170
+  },
+  {
+   "ref": [
+    "171.7-171.7"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "170.7-170.11",
+    "171.2-171.6",
+    "171.22-171.33"
+   ],
+   "section": "Lesson 5. A healthy body",
+   "topic": "body_parts",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Add your own verses to the song.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners create additional song verses using their own ideas and the body-part vocabulary.",
+     "review": "Check that each new verse fits the song pattern and includes a clear body-part or movement idea."
+    }
+   ],
+   "id": "B04p171l007s1",
+   "part_estimate": 2,
+   "pdf": 171
+  },
+  {
+   "ref": [
+    "171.8-171.21"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 5. A healthy body",
+   "topic": "body_parts",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Is this sentence true or false about you? Make it true: “I can touch my ears with my shoulders.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "2",
+     "q": "Is this sentence true or false about you? Make it true: “I can dance on my knees.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "3",
+     "q": "Is this sentence true or false about you? Make it true: “My arms are longer than my legs.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "4",
+     "q": "Is this sentence true or false about you? Make it true: “I can walk on my hands.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "5",
+     "q": "Is this sentence true or false about you? Make it true: “I’ve got 32 teeth.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "6",
+     "q": "Is this sentence true or false about you? Make it true: “I’ve got 10 fingers on my feet.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "7",
+     "q": "Is this sentence true or false about you? Make it true: “I can touch my nose with my elbow.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "8",
+     "q": "Is this sentence true or false about you? Make it true: “I’m not hungry. I’ve got some food in my stomach.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "9",
+     "q": "Is this sentence true or false about you? Make it true: “I sleep on my back.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "10",
+     "q": "Is this sentence true or false about you? Make it true: “I can jump 20 times on my left foot.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "11",
+     "q": "Is this sentence true or false about you? Make it true: “I can bend my body.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    },
+    {
+     "label": "12",
+     "q": "Is this sentence true or false about you? Make it true: “I’ve got a sweet tooth.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner checks the statement against their own experience and corrects it if needed.",
+     "review": "Personal responses vary. Check that the learner marks the statement truthfully and rewrites it if it is false."
+    }
+   ],
+   "id": "B04p171l008s1",
+   "part_estimate": 2,
+   "pdf": 171
+  }
+ ]
+}
