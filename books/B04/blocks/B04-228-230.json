@@ -1,0 +1,411 @@
+{
+ "batch": "B04-228-230",
+ "pages": {
+  "228": [
+   "tasks",
+   74,
+   "text",
+   "1b–1d — исправить фразы и прочитать/разыграть сцену пятой жемчужины; 2 — тело сообщения Эльфин отсутствует в извлечении."
+  ],
+  "229": [
+   "tasks",
+   75,
+   "text",
+   "1–4 — проектное обсуждение города и деревни; у сортировочной таблицы A/B повреждена разметка в текстовом извлечении."
+  ],
+  "230": [
+   "tasks",
+   76,
+   "text",
+   "1 — чтение продолжения сказки и вопросы о том, понравилась ли Town Mouse деревня и почему."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "228.2-228.8"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "227.6-227.24"
+   ],
+   "section": "Lesson 7. The fifth pearl",
+   "topic": "farm_animals",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Correct the sentence: “The Tree Monsters went to the Gift Shop.”",
+     "kind": "short",
+     "options": [],
+     "a": "The Tree Monsters went to the Hen House.",
+     "accept": [
+      "They went to the Hen House.",
+      "The Tree Monsters went to the Hen House."
+     ],
+     "why": "The scene takes place at the Hen House.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Correct the sentence: “They saw a lot of children.”",
+     "kind": "short",
+     "options": [],
+     "a": "They saw hens and chickens everywhere.",
+     "accept": [
+      "They saw hens and chickens.",
+      "There were hens and chickens everywhere."
+     ],
+     "why": "Rotty says there are hens and chickens everywhere.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Correct the sentence: “The monsters ate the hens.”",
+     "kind": "short",
+     "options": [],
+     "a": "The monsters wanted to have eggs for dinner.",
+     "accept": [
+      "They wanted to eat eggs for dinner.",
+      "The monsters wanted eggs for dinner."
+     ],
+     "why": "Moldy suggests having eggs; the monsters run away when the rooster pecks him.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Correct the sentence: “The rooster helped the monsters to break the eggs.”",
+     "kind": "short",
+     "options": [],
+     "a": "The rooster pecked Moldy and ran after the monsters.",
+     "accept": [
+      "The rooster pecked Moldy and chased the monsters.",
+      "The rooster ran after them."
+     ],
+     "why": "The rooster pecks Moldy and chases Rotty and Moldy out of the Hen House.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Correct the sentence: “Rotty and Moldy ran after the rooster.”",
+     "kind": "short",
+     "options": [],
+     "a": "The rooster ran after Rotty and Moldy.",
+     "accept": [
+      "The rooster ran after them."
+     ],
+     "why": "Liz says the rooster is running after the Tree Monsters.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Correct the sentence: “The monsters found the pearl.”",
+     "kind": "short",
+     "options": [],
+     "a": "The monsters did not find the pearl.",
+     "accept": [
+      "The Tree Monsters didn’t find the pearl.",
+      "The monsters didn’t find the pearl."
+     ],
+     "why": "Liz says the pearl is in the nest and that the Tree Monsters did not find it.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Correct the sentence: “The pearl was in the egg.”",
+     "kind": "short",
+     "options": [],
+     "a": "The pearl was in the nest.",
+     "accept": [
+      "It was in the nest."
+     ],
+     "why": "Liz points out the pearl in the nest.",
+     "review": ""
+    }
+   ],
+   "id": "B04p228l002s1",
+   "part_estimate": 2,
+   "pdf": 228
+  },
+  {
+   "ref": [
+    "228.9-228.9"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "227.6-227.24"
+   ],
+   "section": "Lesson 7. The fifth pearl",
+   "topic": "farm_animals",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose a role and read the scene aloud.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner reads the chosen character’s lines and follows the speaker turns.",
+     "review": "Oral reading; assess clarity, pronunciation and turn-taking."
+    }
+   ],
+   "id": "B04p228l009s1",
+   "part_estimate": 2,
+   "pdf": 228
+  },
+  {
+   "ref": [
+    "228.10-228.10"
+   ],
+   "slot": 1,
+   "number": "1d",
+   "shared": [
+    "227.6-227.24"
+   ],
+   "section": "Lesson 7. The fifth pearl",
+   "topic": "farm_animals",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Act out the scene with the chosen roles.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The group presents the scene and its main events.",
+     "review": "Open performance; assess understandable speech, role participation and fidelity to the scene."
+    }
+   ],
+   "id": "B04p228l010s1",
+   "part_estimate": 2,
+   "pdf": 228
+  },
+  {
+   "ref": [
+    "228.11-228.24"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 7. The fifth pearl",
+   "topic": "",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 228,
+     "label": "Elfin’s message and any blank lines",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete Elfin’s message to her Mum and Dad.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted page shows the greeting, sign-off and a list of story verbs, but not the message body or blanks.",
+     "review": "The message text appears missing from the extraction. Check the printed page or image before supplying any sentences."
+    }
+   ],
+   "id": "B04p228l011s1",
+   "part_estimate": 2,
+   "pdf": 228
+  },
+  {
+   "ref": [
+    "229.4-229.6"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 9. Project “Is it better in the town or in the country?”",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Collect ideas: What can you do in the town?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The group gives relevant activities that people can do in a town.",
+     "review": "Open brainstorming; accept varied plausible town activities."
+    },
+    {
+     "label": "2",
+     "q": "Collect ideas: What can you do in the country?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The group gives relevant activities that people can do in the country.",
+     "review": "Open brainstorming; accept varied plausible country activities."
+    },
+    {
+     "label": "3",
+     "q": "Collect ideas: Where can you go in the town?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The group names suitable places to visit in a town.",
+     "review": "Open brainstorming; accept varied plausible town destinations."
+    },
+    {
+     "label": "4",
+     "q": "Collect ideas: Where can you go in the country?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The group names suitable places to visit in the country.",
+     "review": "Open brainstorming; accept varied plausible country destinations."
+    }
+   ],
+   "id": "B04p229l004s1",
+   "part_estimate": 2,
+   "pdf": 229
+  },
+  {
+   "ref": [
+    "229.7-229.8",
+    "229.20-229.33"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 9. Project “Is it better in the town or in the country?”",
+   "topic": "city_country_opposites",
+   "assets": [
+    {
+     "type": "table",
+     "page": 229,
+     "label": "country/town sorting layout with A and B labels",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Sort the listed activities and places into the country and the town.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The project organises the listed activities and destinations into the two settings.",
+     "review": "Several activities may fit both settings, and the extracted A/B layout is fragmented. Check the printed project page and accept justified classifications."
+    }
+   ],
+   "id": "B04p229l007s1",
+   "part_estimate": 2,
+   "pdf": 229
+  },
+  {
+   "ref": [
+    "229.9-229.17"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 9. Project “Is it better in the town or in the country?”",
+   "topic": "comparative_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Collect and develop arguments for and against living in a town.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Use relevant arguments about advantages and disadvantages of town life.",
+     "review": "Open group discussion; accept different supported arguments, including relevant ideas from paragraph A."
+    },
+    {
+     "label": "2",
+     "q": "Collect and develop arguments for and against living in the country.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Use relevant arguments about advantages and disadvantages of country life.",
+     "review": "Open group discussion; accept different supported arguments, including relevant ideas from paragraph B."
+    }
+   ],
+   "id": "B04p229l009s1",
+   "part_estimate": 2,
+   "pdf": 229
+  },
+  {
+   "ref": [
+    "229.18-229.28"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 9. Project “Is it better in the town or in the country?”",
+   "topic": "comparative_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Get ready to speak about living in the town or in the country, using the listed activities and places to develop your ideas.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner prepares relevant ideas for a short comparison or opinion about the two settings.",
+     "review": "Preparation task; assess relevant supporting examples and readiness to explain an opinion."
+    }
+   ],
+   "id": "B04p229l018s1",
+   "part_estimate": 2,
+   "pdf": 229
+  },
+  {
+   "ref": [
+    "230.3-230.5",
+    "230.6-230.25"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 10. Country Mouse and Town Mouse",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Did Town Mouse like the country?",
+     "kind": "short",
+     "options": [],
+     "a": "No.",
+     "accept": [],
+     "why": "Town Mouse says the country is quiet and boring and wants to go home.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Why did Town Mouse dislike the country? Give reasons from the story.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text says he disliked the food, room and straw bed, found it dark and cold, and thought the country was quiet and boring.",
+     "review": "Open reading response; accept relevant reasons from the passage, such as the food, room, bed, darkness, cold, quiet or boredom."
+    }
+   ],
+   "id": "B04p230l003s1",
+   "part_estimate": 2,
+   "pdf": 230
+  }
+ ]
+}
