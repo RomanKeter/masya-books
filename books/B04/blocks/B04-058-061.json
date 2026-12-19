@@ -1,0 +1,604 @@
+{
+ "batch": "B04-058-061",
+ "pages": {
+  "58": [
+   "review",
+   53,
+   "text",
+   "2 — вопросы по рассказу; 3 — парные вопросы по содержанию; 4a–4b — открытый пересказ и письмо."
+  ],
+  "59": [
+   "review",
+   54,
+   "text",
+   "1 — вопрос по буклету парка развлечений; для связей между номерами и объектами могут требоваться иллюстрации."
+  ],
+  "60": [
+   "review",
+   55,
+   "text",
+   "2a — составление вопросов; 2b–2c требуют записи Эльфина; 3 — порядок предложений."
+  ],
+  "61": [
+   "review",
+   56,
+   "text",
+   "4a–4d — анкета и интервью, включая 4c; 1a — аудиотекст об экскурсии в Дудутки, продолжается на странице 62."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "58.11-58.16"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "57.16-57.31",
+    "58.2-58.10"
+   ],
+   "section": "Lesson 4. Go to the cinema and watch a good film",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Why did the cat come to the cave?",
+     "kind": "short",
+     "options": [],
+     "a": "Because he was hungry.",
+     "accept": [
+      "He was hungry"
+     ],
+     "why": "The text says the cat was hungry, so he ran to the cave.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Did the woman like that the cat walked by himself?",
+     "kind": "short",
+     "options": [],
+     "a": "No, she didn’t.",
+     "accept": [
+      "No, she did not"
+     ],
+     "why": "She told the cat to walk away when he said he could only walk by himself.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Why did the woman call the cat “a good cat”?",
+     "kind": "short",
+     "options": [],
+     "a": "Because he played with the baby and made it smile.",
+     "accept": [
+      "He played with the baby and made it smile"
+     ],
+     "why": "The woman saw the cat play with the baby, which stopped crying and smiled.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Why did the baby smile?",
+     "kind": "short",
+     "options": [],
+     "a": "Because the cat played with it.",
+     "accept": [
+      "The cat played with the baby"
+     ],
+     "why": "The story says the cat played with the baby, which stopped crying and smiled.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "What food did the woman give to the cat?",
+     "kind": "short",
+     "options": [],
+     "a": "Milk",
+     "accept": [
+      "Milk"
+     ],
+     "why": "The woman said the cat could live in the cave and drink milk every day.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "How did the cat help the people?",
+     "kind": "short",
+     "options": [],
+     "a": "He played with the baby.",
+     "accept": [
+      "He played with the baby and made it smile"
+     ],
+     "why": "The cat played with the baby, which stopped crying and smiled.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Where did the cat go in the evenings?",
+     "kind": "short",
+     "options": [],
+     "a": "To the forest",
+     "accept": [
+      "The forest"
+     ],
+     "why": "The story says that every evening the cat went to the forest.",
+     "review": ""
+    }
+   ],
+   "id": "B04p058l011s1",
+   "part_estimate": 1,
+   "pdf": 58
+  },
+  {
+   "ref": [
+    "58.17-58.17"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "57.16-57.31",
+    "58.2-58.10"
+   ],
+   "section": "Lesson 4. Go to the cinema and watch a good film",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Ask and answer more questions about the story of the cat.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners make their own questions and answer them using the story.",
+     "review": "Open pair activity. A reviewer should check that questions and answers are relevant to the story."
+    }
+   ],
+   "id": "B04p058l017s1",
+   "part_estimate": 1,
+   "pdf": 58
+  },
+  {
+   "ref": [
+    "58.18-58.18"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [
+    "57.16-57.31",
+    "58.2-58.10"
+   ],
+   "section": "Lesson 4. Go to the cinema and watch a good film",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Take the role of the Dog, Cow or Cat and tell your story.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner retells one of the animal stories in the first person.",
+     "review": "Open role-play. A reviewer should assess a coherent retelling from the chosen animal’s perspective."
+    }
+   ],
+   "id": "B04p058l018s1",
+   "part_estimate": 1,
+   "pdf": 58
+  },
+  {
+   "ref": [
+    "58.19-58.29"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "57.16-57.31",
+    "58.2-58.10"
+   ],
+   "section": "Lesson 4. Go to the cinema and watch a good film",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write down your story as Dog, Cow or Cat. Use the prompts: “Many years ago I was a wild …; I lived …; one day I was …; I saw a …; I … to the cave; the woman gave me …; she said …; I became a domestic …; now I live with …”.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner creates a first-person retelling based on one of the stories.",
+     "review": "Open writing task. A reviewer should check that the story follows the selected animal’s events and uses the prompt sequence."
+    }
+   ],
+   "id": "B04p058l019s1",
+   "part_estimate": 1,
+   "pdf": 58
+  },
+  {
+   "ref": [
+    "59.3-59.31"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 5. Go to the amusement park and have fun",
+   "topic": "country_places",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 59,
+     "label": "Numbered Funland brochure illustrations and attraction labels",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the Funland brochure and answer: What can visitors do at the amusement park? The text lists a café, pony rides, a big wheel, a merry-go-round, rides, a slide, swings and a gift shop.",
+     "kind": "multi",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer includes several activities and places from the brochure.",
+     "review": "The brochure uses numbered illustrations to connect attractions with labels. The image associations are not available in the text layer."
+    }
+   ],
+   "id": "B04p059l003s1",
+   "part_estimate": 1,
+   "pdf": 59
+  },
+  {
+   "ref": [
+    "60.2-60.3"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "60.11-60.31",
+    "61.2-61.8"
+   ],
+   "section": "Lesson 5. Go to the amusement park and have fun",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write questions to ask Elfin about his visit to Funland last weekend. Use the prompts “When did you …?”, “Where did you …?”, “What did you …?” and “Who did you … with?”.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner creates questions about a visit using the supplied Wh-question stems.",
+     "review": "The exercise asks learners to write their own interview questions. The audio used to check them is in the next exercise and is unavailable."
+    }
+   ],
+   "id": "B04p060l002s1",
+   "part_estimate": 1,
+   "pdf": 60
+  },
+  {
+   "ref": [
+    "60.4-60.5"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "60.11-60.31",
+    "61.2-61.8"
+   ],
+   "section": "Lesson 5. Go to the amusement park and have fun",
+   "topic": "past_wh_do",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 60,
+     "label": "Elfin’s answers about his Funland visit",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to Elfin, check your questions and get the answers about his visit to Funland.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The recording supplies Elfin’s answers to the interview questions.",
+     "review": "The recording is unavailable."
+    }
+   ],
+   "id": "B04p060l004s1",
+   "part_estimate": 1,
+   "pdf": 60
+  },
+  {
+   "ref": [
+    "60.6-60.8"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "60.20-60.31",
+    "61.2-61.8"
+   ],
+   "section": "Lesson 5. Go to the amusement park and have fun",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 60,
+     "label": "Elfin’s Funland visit recording with expenses",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen again, count and answer: How much did Elfin and Liz pay? The brochure lists prices for rides, food and drinks.",
+     "kind": "number",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner adds the costs of the activities and purchases described in Elfin’s account.",
+     "review": "The recording and the amount paid for the teddy bear are unavailable, so the total cannot be calculated."
+    }
+   ],
+   "id": "B04p060l006s1",
+   "part_estimate": 1,
+   "pdf": 60
+  },
+  {
+   "ref": [
+    "60.9-60.14",
+    "61.2-61.8"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 5. Go to the amusement park and have fun",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Put the six Funland sentences in the correct order. A. They went to the café and had pizza and orange juice. B. First, they went on the merry-go-round, but not the big wheel. C. That was my best weekend! D. Liz bought a teddy bear, then they played on the swings. E. Yesterday they went to Funland; Liz took Elfin there. F. Elfin rode a pony and they went to the gift shop. The model gives 1 – E.",
+     "kind": "order",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The events can be ordered by the time sequence in Elfin’s visit story.",
+     "review": "The likely order is E, B, F, D, A, C, but this interface does not support checking ordered sequences."
+    }
+   ],
+   "id": "B04p060l009s1",
+   "part_estimate": 1,
+   "pdf": 60
+  },
+  {
+   "ref": [
+    "61.9-61.13"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [
+    "60.11-60.31",
+    "61.2-61.8"
+   ],
+   "section": "Lesson 5. Go to the amusement park and have fun",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete the question to interview Liz: “___ did you go to the amusement park?”",
+     "kind": "short",
+     "options": [],
+     "a": "When",
+     "accept": [],
+     "why": "The question asks for the time of the visit.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete the question to interview Liz: “___ did you go there with?”",
+     "kind": "short",
+     "options": [],
+     "a": "Who",
+     "accept": [],
+     "why": "The question asks who accompanied Liz.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete the question to interview Liz: “___ did you do there?”",
+     "kind": "short",
+     "options": [],
+     "a": "What",
+     "accept": [],
+     "why": "The question asks about activities at the park.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete the question to interview Liz: “___ did you eat at the amusement park?”",
+     "kind": "short",
+     "options": [],
+     "a": "What",
+     "accept": [],
+     "why": "The question asks about food.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete the question to interview Liz: “___ did you drink at the amusement park?”",
+     "kind": "short",
+     "options": [],
+     "a": "What",
+     "accept": [],
+     "why": "The question asks about a drink.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete the question to interview Liz: “___ did you buy there?”",
+     "kind": "short",
+     "options": [],
+     "a": "What",
+     "accept": [],
+     "why": "The question asks about an item bought.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete the question to interview Liz: “___ did you pay?”",
+     "kind": "short",
+     "options": [],
+     "a": "How much",
+     "accept": [],
+     "why": "The question asks about an amount of money.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Complete the question to interview Liz: “___ did you go home?”",
+     "kind": "short",
+     "options": [],
+     "a": "When",
+     "accept": [],
+     "why": "The question asks for the time they went home.",
+     "review": ""
+    }
+   ],
+   "id": "B04p061l009s1",
+   "part_estimate": 1,
+   "pdf": 61
+  },
+  {
+   "ref": [
+    "61.14-61.14"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "60.11-60.31",
+    "61.2-61.8"
+   ],
+   "section": "Lesson 5. Go to the amusement park and have fun",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play the interview. One learner is the interviewer and the other is Liz.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learners ask and answer questions about Liz’s visit to Funland.",
+     "review": "Open role-play. The recording and some answers about the visit are unavailable."
+    }
+   ],
+   "id": "B04p061l014s1",
+   "part_estimate": 1,
+   "pdf": 61
+  },
+  {
+   "ref": [
+    "61.15-61.15"
+   ],
+   "slot": 1,
+   "number": "4c",
+   "shared": [],
+   "section": "Lesson 5. Go to the amusement park and have fun",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Interview your classmate in pairs.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners create a pair interview using the question patterns from the lesson.",
+     "review": "Open pair interview with personal answers."
+    }
+   ],
+   "id": "B04p061l015s1",
+   "part_estimate": 1,
+   "pdf": 61
+  },
+  {
+   "ref": [
+    "61.16-61.18"
+   ],
+   "slot": 1,
+   "number": "4d",
+   "shared": [],
+   "section": "Lesson 5. Go to the amusement park and have fun",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write the questions for the interview from exercise 4a. Add your own questions.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a set of interview questions and adds original questions.",
+     "review": "Open writing task. A reviewer should assess relevance and correct Wh-question form."
+    }
+   ],
+   "id": "B04p061l016s1",
+   "part_estimate": 1,
+   "pdf": 61
+  },
+  {
+   "ref": [
+    "61.21-61.24",
+    "62.2-62.16"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 6. Go on a school trip and connect lessons to real life",
+   "topic": "",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 61,
+     "label": "Mikita’s class trip to Dudutki recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read about the class trip to Dudutki. Answer: What can visitors see there, and what can they do? The text mentions workshops, the bakery, a farm, a water park and a museum.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer lists places and activities from the Dudutki information text.",
+     "review": "The audio recording is unavailable. The printed information supports a text-based response, but not the listening part."
+    }
+   ],
+   "id": "B04p061l021s1",
+   "part_estimate": 1,
+   "pdf": 61
+  }
+ ]
+}
