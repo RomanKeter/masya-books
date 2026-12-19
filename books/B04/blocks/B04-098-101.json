@@ -1,0 +1,542 @@
+{
+ "batch": "B04-098-101",
+ "pages": {
+  "98": [
+   "review",
+   93,
+   "text",
+   "3a–3e — парные интервью, сравнение привычек и открытое письмо."
+  ],
+  "99": [
+   "review",
+   94,
+   "text",
+   "1 — начало новости отсутствует в извлечении; 2 — Grammar secret об артиклях, записан как тема; 3 и 4a — заполнение и продолжение истории."
+  ],
+  "100": [
+   "review",
+   95,
+   "text",
+   "4b зависит от отсутствующего аудио; 4c — открытая история по подсказкам."
+  ],
+  "101": [
+   "review",
+   96,
+   "text",
+   "1a–1b зависят от таблицы опроса, чьи отметки не сохранили расположение; 2a продолжается на странице 102."
+  ]
+ },
+ "topics": [
+  {
+   "key": "articles_a_the",
+   "page": 99,
+   "lang": "en",
+   "title": "Articles a, an and the",
+   "term": "article",
+   "definition": "A short word before a noun that can show whether a person or thing is new or already known.",
+   "brief": "Use a or an when introducing one countable thing. Use the when both people know which thing you mean, often because it has already been mentioned. Use an before a vowel sound.",
+   "detail": "For example: “A mouse found a key. The key was under a chair.” The first mention is new, so use a; the next mention is the same key, so use the. Before a vowel sound, say “an idea”. Don’t use the for a new, unspecified thing; check whether the reader already knows exactly which one you mean.",
+   "hint": "Is this the first time the reader hears about this thing, or do they already know which one?",
+   "hint2": "Use a/an to introduce one new thing; use the when it is known or mentioned again. Listen for the first sound when choosing a or an.",
+   "guide": "Find the noun. Decide whether it is new or already known, then choose a/an or the. Reread the previous sentence to check whether the reader can identify it."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "98.2-98.17"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 6. Some comedies are silly",
+   "topic": "frequency_adverbs",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Interview a classmate about watching TV, using the reporter prompts and the answer expressions on the page.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner asks about viewing habits and responds with frequency and opinion expressions.",
+     "review": "Open pair interview. Check that both roles use the prompts and give understandable answers about TV viewing."
+    }
+   ],
+   "id": "B04p098l002s1",
+   "part_estimate": 1,
+   "pdf": 98
+  },
+  {
+   "ref": [
+    "98.18-98.18"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "98.2-98.17"
+   ],
+   "section": "Lesson 6. Some comedies are silly",
+   "topic": "frequency_adverbs",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Change roles. Now your partner interviews you.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Both partners practise being the reporter and the interviewee.",
+     "review": "Open pair task. Check that the learners switch roles and answer the interview questions."
+    }
+   ],
+   "id": "B04p098l018s1",
+   "part_estimate": 1,
+   "pdf": 98
+  },
+  {
+   "ref": [
+    "98.19-98.25"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [
+    "98.2-98.18"
+   ],
+   "section": "Lesson 6. Some comedies are silly",
+   "topic": "frequency_adverbs",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say as many facts as you remember about your partner’s TV-watching habits. Your partner checks whether the facts are right.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The facts must reflect the partner’s answers from the interview.",
+     "review": "Open speaking task. Check remembered facts against the partner’s original answers."
+    }
+   ],
+   "id": "B04p098l019s1",
+   "part_estimate": 1,
+   "pdf": 98
+  },
+  {
+   "ref": [
+    "98.26-98.30"
+   ],
+   "slot": 1,
+   "number": "3d",
+   "shared": [
+    "98.19-98.25"
+   ],
+   "section": "Lesson 6. Some comedies are silly",
+   "topic": "frequency_adverbs",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Compare your facts about classmates with the rest of the class.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners compare different classmates’ habits and report similarities or differences.",
+     "review": "Open class discussion. Check that reports are based on interview facts."
+    }
+   ],
+   "id": "B04p098l026s1",
+   "part_estimate": 1,
+   "pdf": 98
+  },
+  {
+   "ref": [
+    "98.31-98.32"
+   ],
+   "slot": 1,
+   "number": "3e",
+   "shared": [
+    "98.19-98.30"
+   ],
+   "section": "Lesson 6. Some comedies are silly",
+   "topic": "frequency_adverbs",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write six to eight sentences about your classmates.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a short report using information gathered about classmates.",
+     "review": "Open writing task. Check for six to eight sentences that describe classmates using interview information."
+    }
+   ],
+   "id": "B04p098l031s1",
+   "part_estimate": 1,
+   "pdf": 98
+  },
+  {
+   "ref": [
+    "99.3-99.4"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 7. Moldy and Rotty in the news",
+   "topic": "articles_a_the",
+   "assets": [
+    {
+     "type": "text",
+     "page": 99,
+     "label": "Beginning of the news report about the Tree Monsters",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the beginning of the news report about the Tree Monsters. What happened?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The passage needed to answer the question is not included in the text extract.",
+     "review": "The news report itself is missing; the extract only preserves fragments in the grammar exercise. Check the beginning of the report before answering."
+    }
+   ],
+   "id": "B04p099l003s1",
+   "part_estimate": 1,
+   "pdf": 99
+  },
+  {
+   "ref": [
+    "99.10-99.13"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 7. Moldy and Rotty in the news",
+   "topic": "articles_a_the",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete: “Moldy and Rotty saw … reporter.”",
+     "kind": "short",
+     "options": [],
+     "a": "a",
+     "accept": [],
+     "why": "This is the first mention of the reporter.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete: “… reporter asked them some questions.”",
+     "kind": "short",
+     "options": [],
+     "a": "The",
+     "accept": [
+      "the"
+     ],
+     "why": "The same reporter has already been introduced.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete: “… reporter had … camera.”",
+     "kind": "short",
+     "options": [],
+     "a": "The",
+     "accept": [
+      "the"
+     ],
+     "why": "This refers to the reporter already mentioned.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete: “The reporter had … camera.”",
+     "kind": "short",
+     "options": [],
+     "a": "a",
+     "accept": [],
+     "why": "This is the first mention of the camera.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete: “Rotty took … camera and ran away.”",
+     "kind": "short",
+     "options": [],
+     "a": "the",
+     "accept": [],
+     "why": "This refers to the camera introduced in the preceding sentence.",
+     "review": ""
+    }
+   ],
+   "id": "B04p099l010s1",
+   "part_estimate": 1,
+   "pdf": 99
+  },
+  {
+   "ref": [
+    "99.14-99.20"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 7. Moldy and Rotty in the news",
+   "topic": "articles_a_the",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Finish the story about the Tree Monsters using a, an or the. The opening says that two monsters attacked a reporter, took his camera and ran away; the reporter asked a policeman for help, and the policeman took a dog to chase them.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners invent a continuation while practising the articles a, an and the.",
+     "review": "Open story continuation. Check that the events continue coherently and that article choices fit first and later mentions."
+    }
+   ],
+   "id": "B04p099l014s1",
+   "part_estimate": 1,
+   "pdf": 99
+  },
+  {
+   "ref": [
+    "100.2-100.3"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "99.14-99.20"
+   ],
+   "section": "Lesson 7. Moldy and Rotty in the news",
+   "topic": "articles_a_the",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 100,
+     "label": "News report about the Tree Monsters in the park",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the news report and compare it with your story.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The comparison depends on the news-report recording.",
+     "review": "The recording is not available in the text extract. Check the audio before comparing the story details."
+    }
+   ],
+   "id": "B04p100l002s1",
+   "part_estimate": 1,
+   "pdf": 100
+  },
+  {
+   "ref": [
+    "100.4-100.22"
+   ],
+   "slot": 1,
+   "number": "4c",
+   "shared": [
+    "99.16-99.20"
+   ],
+   "section": "Lesson 7. Moldy and Rotty in the news",
+   "topic": "articles_a_the",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write a story about the Tree Monsters in the park, using the prompts on page 100 such as finding a box, hiding, climbing a tree, barking and running away. Use a, an or the where needed.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The prompts are cues for a learner-created story rather than a unique answer.",
+     "review": "Open writing task. Check that the learner uses the cues to form a coherent story and chooses articles consistently."
+    }
+   ],
+   "id": "B04p100l004s1",
+   "part_estimate": 1,
+   "pdf": 100
+  },
+  {
+   "ref": [
+    "101.4-101.22"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 8. Project “TV survey. Popular TV programmes and films”",
+   "topic": "tv_programmes",
+   "assets": [
+    {
+     "type": "table",
+     "page": 101,
+     "label": "TV programme survey results for Mike and Liz’s class",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the TV-programme survey and say which programme is the class’s favourite.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the survey marks for each programme type.",
+     "review": "The chart’s marks and row/column alignment are missing from the text extract. Check the printed survey before identifying the favourite."
+    }
+   ],
+   "id": "B04p101l004s1",
+   "part_estimate": 1,
+   "pdf": 101
+  },
+  {
+   "ref": [
+    "101.23-101.29"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "101.6-101.22"
+   ],
+   "section": "Lesson 8. Project “TV survey. Popular TV programmes and films”",
+   "topic": "tv_programmes",
+   "assets": [
+    {
+     "type": "table",
+     "page": 101,
+     "label": "TV programme survey results for Mike and Liz’s class",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Say true or false: “Eight people answered the survey questions.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table’s eight numbered entries may be respondents, but the chart layout is not preserved.",
+     "review": "Check the chart labels before confirming how many people answered."
+    },
+    {
+     "label": "2",
+     "q": "Say true or false: “Four people like sports programmes.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The number of people who like sports programmes depends on the survey marks.",
+     "review": "Check the marks in the printed chart."
+    },
+    {
+     "label": "3",
+     "q": "Say true or false: “Eight people don’t like talent shows.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The number who dislike talent shows depends on the survey marks.",
+     "review": "Check the marks in the printed chart."
+    },
+    {
+     "label": "4",
+     "q": "Say true or false: “Seven people enjoy quiz shows.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The number of positive responses for quiz shows depends on the survey marks.",
+     "review": "Check the marks in the printed chart."
+    },
+    {
+     "label": "5",
+     "q": "Say true or false: “Nature programmes are the most favourite TV programmes in Mike and Liz’s class. Eight people like them.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Both the highest count and the number of positive responses depend on the chart marks.",
+     "review": "Check the full survey chart before answering."
+    },
+    {
+     "label": "6",
+     "q": "Say true or false: “The news is the least favourite TV programme in Mike and Liz’s class.”",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The least popular category can only be determined from the survey marks.",
+     "review": "Check the full survey chart before answering."
+    }
+   ],
+   "id": "B04p101l023s1",
+   "part_estimate": 1,
+   "pdf": 101
+  },
+  {
+   "ref": [
+    "101.30-101.33"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "102.2-102.5"
+   ],
+   "section": "Lesson 8. Project “TV survey. Popular TV programmes and films”",
+   "topic": "describing_media",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete the first sentence frame about programmes you love: “I love … and … . They tell us about … . I think they’re … .” Use a suitable adjective from the list.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner chooses programmes, a subject they tell about and a personal description.",
+     "review": "Open personal response. Check that the sentence is complete and the adjective fits the learner’s opinion."
+    },
+    {
+     "label": "2",
+     "q": "Complete the second sentence frame about programmes you don’t mind: “I don’t mind … or … . These programmes show us … . I think they’re … .” Use a suitable adjective from the list.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner completes a personal statement using programme examples and an opinion adjective.",
+     "review": "Open personal response. Check that the programmes and description form a sensible sentence."
+    },
+    {
+     "label": "3",
+     "q": "Complete the third sentence frame about programmes you hate: “I hate … . I think they’re … .” Use a suitable adjective from the list.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a personal preference and a reason or description.",
+     "review": "Open personal response. Check that the sentence names a programme type and gives a fitting adjective."
+    }
+   ],
+   "id": "B04p101l030s1",
+   "part_estimate": 1,
+   "pdf": 101
+  }
+ ]
+}
