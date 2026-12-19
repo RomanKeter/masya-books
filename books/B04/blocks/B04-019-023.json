@@ -1,0 +1,524 @@
+{
+ "batch": "B04-019-023",
+ "pages": {
+  "19": [
+   "review",
+   14,
+   "text",
+   "3 — грамматическая таблица Wh-вопросов; 4 — соответствие вопросов и ответов продолжено на странице 20, взаимное расположение не сохранилось."
+  ],
+  "20": [
+   "review",
+   15,
+   "text",
+   "5a — открытый разговор о личном опыте. Список фраз сохранён, структура задания и личные ответы не фиксированы."
+  ],
+  "21": [
+   "review",
+   16,
+   "text",
+   "5b — открытое письмо; 1a требует аудио и изображений; 1b — аудиозаписи и текста письма, который продолжается на странице 22."
+  ],
+  "22": [
+   "review",
+   17,
+   "text",
+   "1c — вопрос о закономерности; 1d — грамматическая таблица, раскладка не сохранена."
+  ],
+  "23": [
+   "review",
+   18,
+   "text",
+   "2 имеет примеры и текст письма как источник; 3a — открытое устное задание о личном опыте."
+  ]
+ },
+ "topics": [
+  {
+   "key": "past_wh_questions",
+   "page": 19,
+   "lang": "en",
+   "title": "Wh-questions with was and were",
+   "term": "Wh-question",
+   "definition": "A question that asks for information, often beginning with a word such as where, who, when, what or how.",
+   "brief": "Use was or were after a Wh-word to ask about the past. Ask “Where were you?” or “When was she there?”",
+   "detail": "Start with the question word. Then say was or were, then the subject. “Where were you in summer?” “Who were you there with?” Use was with I, he, she, it and the weather. Use were with you, we, they and your parents. A common mistake is “Where you were?” In a question, put were before you. Check the order by saying the question aloud.",
+   "hint": "What information do you need: a place, person, time, description or feeling?",
+   "hint2": "Put the Wh-word first, then was or were, then the subject.",
+   "guide": "Try the question “___ were you there?” Decide whether you need a place, person, time, description or feeling. Put the question word first and keep was/were before the subject."
+  },
+  {
+   "key": "regular_past",
+   "page": 22,
+   "lang": "en",
+   "title": "Positive Past Simple sentences with regular verbs",
+   "term": "regular verb",
+   "definition": "A verb that forms its Past Simple form by following a spelling rule, usually by adding -ed.",
+   "brief": "To talk about a finished action in the past, a regular verb usually takes -ed: play becomes played. The subject does not change this verb form.",
+   "detail": "Start with the base verb and add the past ending. Play becomes played, visit becomes visited and like becomes liked. If a verb ends in consonant plus y, change y to i and add -ed: tidy becomes tidied. Some short verbs double the last consonant: stop becomes stopped. A common mistake is “tidyed”. Check the base verb ending before you add -ed.",
+   "hint": "Which action word tells what happened?",
+   "hint2": "Look at the end of the base verb. Add -ed, or check whether its spelling changes first.",
+   "guide": "Try the verb help. Write its base form, add the past ending and read the result. Check it against the example pattern on the page."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "19.6-19.27"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "past_wh_questions",
+   "assets": [
+    {
+     "type": "table",
+     "page": 19,
+     "label": "Wh-question word, was/were and subject combinations",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the grammar table for Wh-questions with be in the Past Simple. It uses where, who … with, when, what and how, with was or were and different subjects.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table shows how question words combine with was or were and a subject.",
+     "review": "The table columns and blank positions are not preserved in the text layer. Check the original table before deciding all expected combinations."
+    }
+   ],
+   "id": "B04p019l006s1",
+   "part_estimate": 1,
+   "pdf": 19
+  },
+  {
+   "ref": [
+    "19.28-19.35",
+    "20.2-20.21"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "past_wh_questions",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Match the question “Where were you in summer?” with one of the answers: A. In July; B. Abroad; C. Rainy but warm; D. Fantastic!; E. With my sister; F. With my friend’s family; G. In the mountains; H. Not very good; I. OK. Not bad; J. In August.",
+     "kind": "matching",
+     "options": [
+      "A. In July",
+      "B. Abroad",
+      "C. Rainy but warm",
+      "D. Fantastic!",
+      "E. With my sister",
+      "F. With my friend’s family",
+      "G. In the mountains",
+      "H. Not very good",
+      "I. OK. Not bad",
+      "J. In August"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The page asks learners to match the printed questions with answer choices.",
+     "review": "The page gives several plausible place answers, while the layout and intended choice set are not clear from the text layer."
+    },
+    {
+     "label": "2",
+     "q": "Match the question “Who were you there with?” with one of the answers listed in part 1.",
+     "kind": "matching",
+     "options": [
+      "A. In July",
+      "B. Abroad",
+      "C. Rainy but warm",
+      "D. Fantastic!",
+      "E. With my sister",
+      "F. With my friend’s family",
+      "G. In the mountains",
+      "H. Not very good",
+      "I. OK. Not bad",
+      "J. In August"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The question asks who accompanied the speaker.",
+     "review": "More than one companion response is possible, and the layout and grouping of the answer options are unclear."
+    },
+    {
+     "label": "3",
+     "q": "Match the question “When were you there?” with one of the answers listed in part 1.",
+     "kind": "matching",
+     "options": [
+      "A. In July",
+      "B. Abroad",
+      "C. Rainy but warm",
+      "D. Fantastic!",
+      "E. With my sister",
+      "F. With my friend’s family",
+      "G. In the mountains",
+      "H. Not very good",
+      "I. OK. Not bad",
+      "J. In August"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The question asks for a time.",
+     "review": "Both July and August are listed, and the intended layout and answer grouping are unclear."
+    },
+    {
+     "label": "4",
+     "q": "Match the question “What was the weather like?” with one of the answers listed in part 1.",
+     "kind": "matching",
+     "options": [
+      "A. In July",
+      "B. Abroad",
+      "C. Rainy but warm",
+      "D. Fantastic!",
+      "E. With my sister",
+      "F. With my friend’s family",
+      "G. In the mountains",
+      "H. Not very good",
+      "I. OK. Not bad",
+      "J. In August"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The question asks for a description of the weather.",
+     "review": "Only one clearly weather-related answer is visible, but the remaining response grouping is not preserved."
+    },
+    {
+     "label": "5",
+     "q": "Match the question “How was it there?” with one of the answers listed in part 1.",
+     "kind": "matching",
+     "options": [
+      "A. In July",
+      "B. Abroad",
+      "C. Rainy but warm",
+      "D. Fantastic!",
+      "E. With my sister",
+      "F. With my friend’s family",
+      "G. In the mountains",
+      "H. Not very good",
+      "I. OK. Not bad",
+      "J. In August"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The question asks for an evaluation of the experience.",
+     "review": "Several evaluative answers are listed. The intended pairing is unclear without the layout."
+    }
+   ],
+   "id": "B04p019l028s1",
+   "part_estimate": 1,
+   "pdf": 19
+  },
+  {
+   "ref": [
+    "20.22-20.36"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs and speak about your last summer. Ask where your partner was, who they were with, when they were there, what the weather was like and how it was there. The page supplies phrases such as “In July”, “With my sister”, “Rainy but warm”, “Fantastic!”, “very hot”, “sunny” and “interesting”.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is an open pair conversation about personal experiences.",
+     "review": "Open speaking task. A reviewer should check that the learner answers the questions with relevant past forms and details."
+    }
+   ],
+   "id": "B04p020l022s1",
+   "part_estimate": 1,
+   "pdf": 20
+  },
+  {
+   "ref": [
+    "21.2-21.7"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [],
+   "section": "Lesson 3. Where were you in summer?",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write about your summer. The model gives a month, place, companion, weather and feeling.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response is personal and can include many valid details.",
+     "review": "Open writing task. A reviewer should assess relevant details and appropriate use of was/were."
+    }
+   ],
+   "id": "B04p021l002s1",
+   "part_estimate": 1,
+   "pdf": 21
+  },
+  {
+   "ref": [
+    "21.9-21.11"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 4. Mikita’s summer",
+   "topic": "past_be",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 21,
+     "label": "Mikita’s summer recording",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 21,
+     "label": "Pictures to number while listening",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to Mikita, number the pictures and answer: Where was Mikita in his summer holidays?",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner listens and matches Mikita’s descriptions to pictures, then names the places.",
+     "review": "The recording and pictures are not present in the text layer."
+    }
+   ],
+   "id": "B04p021l009s1",
+   "part_estimate": 1,
+   "pdf": 21
+  },
+  {
+   "ref": [
+    "21.12-21.22",
+    "22.2-22.13"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 4. Mikita’s summer",
+   "topic": "regular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 21,
+     "label": "Mikita’s letter recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read along Mikita’s letter. Write six action verbs to answer: What did Mikita do in his summer holidays? What did he like? The letter continues on page 22.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task asks for six verbs drawn from a personal letter and answers about activities and preferences.",
+     "review": "The letter text is available, but the audio is missing and the task’s expected selection of six verbs is not specified."
+    }
+   ],
+   "id": "B04p021l012s1",
+   "part_estimate": 1,
+   "pdf": 21
+  },
+  {
+   "ref": [
+    "22.14-22.15"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "21.17-21.24",
+    "22.2-22.13"
+   ],
+   "section": "Lesson 4. Mikita’s summer",
+   "topic": "regular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the verbs in the letter. What do they have in common?",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner notices the shared form of the action verbs in the letter.",
+     "review": "Open grammar observation. More than one accurate description is possible, so a reviewer should accept explanations referring to the regular past forms."
+    }
+   ],
+   "id": "B04p022l014s1",
+   "part_estimate": 1,
+   "pdf": 22
+  },
+  {
+   "ref": [
+    "22.16-22.35"
+   ],
+   "slot": 1,
+   "number": "1d",
+   "shared": [],
+   "section": "Lesson 4. Mikita’s summer",
+   "topic": "regular_past",
+   "assets": [
+    {
+     "type": "table",
+     "page": 22,
+     "label": "Grammar table for positive sentences with regular verbs",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the grammar table for positive Past Simple sentences with regular verbs. Examples include “I visited my granny”, “My mum liked the giraffe” and “My friends played football every day.”",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table demonstrates regular past verb forms in positive sentences.",
+     "review": "The columns and blank positions are not preserved in the text layer. Check the original table before determining the expected entries."
+    }
+   ],
+   "id": "B04p022l016s1",
+   "part_estimate": 1,
+   "pdf": 22
+  },
+  {
+   "ref": [
+    "23.2-23.9"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "21.17-21.24",
+    "22.2-22.13"
+   ],
+   "section": "Lesson 4. Mikita’s summer",
+   "topic": "regular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Read the letter and answer: When did Mikita visit his granny?",
+     "kind": "short",
+     "options": [],
+     "a": "in July",
+     "accept": [
+      "July"
+     ],
+     "why": "The letter says Mikita was in the country and visited his granny in July.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Read the letter and answer: When did Mikita play football and volleyball with his friend?",
+     "kind": "short",
+     "options": [],
+     "a": "in June",
+     "accept": [
+      "June"
+     ],
+     "why": "The letter says Mikita played football and volleyball every day at summer camp in June.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Read the letter and answer: When did Mikita visit the zoo with his family?",
+     "kind": "short",
+     "options": [],
+     "a": "in August",
+     "accept": [
+      "August"
+     ],
+     "why": "The zoo visit is described in the August part of the letter.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Read the letter and answer: When did Mikita dance at the disco with his friends?",
+     "kind": "short",
+     "options": [],
+     "a": "in June",
+     "accept": [
+      "June"
+     ],
+     "why": "The letter says that in June he danced at the disco in the evenings.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Read the letter and answer: When did Mikita help his granny?",
+     "kind": "short",
+     "options": [],
+     "a": "in July",
+     "accept": [
+      "July"
+     ],
+     "why": "The letter says he visited his granny and helped her in the garden in July.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Read the letter and answer: When did Mikita watch films at the cinema?",
+     "kind": "short",
+     "options": [],
+     "a": "in June",
+     "accept": [
+      "June"
+     ],
+     "why": "The letter says he watched films at the cinema during the June part of his summer.",
+     "review": ""
+    }
+   ],
+   "id": "B04p023l002s1",
+   "part_estimate": 1,
+   "pdf": 23
+  },
+  {
+   "ref": [
+    "23.10-23.28"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 4. Mikita’s summer",
+   "topic": "regular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Speak to your classmate. Say when you last did each activity on the list, such as tidying your room, watching a film, listening to music, visiting someone, helping family, playing games, brushing your teeth or walking a pet.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives personal examples using an activity and a past time expression.",
+     "review": "Open speaking task with personal answers. A reviewer should assess clear past-tense sentences, not the learner’s personal activity choices."
+    }
+   ],
+   "id": "B04p023l010s1",
+   "part_estimate": 1,
+   "pdf": 23
+  }
+ ]
+}
