@@ -1,0 +1,364 @@
+{
+ "batch": "B04-038-042",
+ "pages": {
+  "38": [
+   "review",
+   33,
+   "text",
+   "3b продолжает последовательность картинок с прошлой страницы; 3c — дневник с пропусками, продолжающийся на странице 39."
+  ],
+  "39": [
+   "review",
+   34,
+   "text",
+   "3d — прослушивание и сверка; 3e — устная игра на запоминание; 4 — открытый текст по дневнику."
+  ],
+  "40": [
+   "review",
+   35,
+   "text",
+   "1a требует детских фотографий; 1b — личный проект с фотографиями или рисунками и текстом."
+  ],
+  "41": [
+   "review",
+   36,
+   "text",
+   "2a — настольная игра с бросками кубика и открытым сюжетом."
+  ],
+  "42": [
+   "review",
+   37,
+   "text",
+   "2b — открытый текст по настольной игре; 1a — рассказ с аудиозаписью, продолжается на странице 43."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "38.2-38.3"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "37.12-37.13"
+   ],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 38,
+     "label": "Recording to check the order of Mikita’s first-day pictures",
+     "needed": true
+    },
+    {
+     "type": "figure",
+     "page": 37,
+     "label": "Pictures showing Mikita’s first day at camp",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and check the picture order for Mikita’s first day at camp from exercise 3a.",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The recording confirms the sequence of the nine pictures.",
+     "review": "The audio recording and pictures are unavailable."
+    }
+   ],
+   "id": "B04p038l002s1",
+   "part_estimate": 1,
+   "pdf": 38
+  },
+  {
+   "ref": [
+    "38.4-38.12",
+    "39.10-39.24"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete Mikita’s diary about his first day at camp using words from the box. The text describes getting up, travelling to camp, a running race, receiving a cake, swimming in a lake and a campfire.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner selects past forms from the printed word box to complete the diary.",
+     "review": "The text layer appears to show eight numbered gaps but only seven listed verb forms, and the first gap’s position is ambiguous. Confirm the printed gaps and word bank before filling any answers."
+    }
+   ],
+   "id": "B04p038l004s1",
+   "part_estimate": 1,
+   "pdf": 38
+  },
+  {
+   "ref": [
+    "39.2-39.3"
+   ],
+   "slot": 1,
+   "number": "3d",
+   "shared": [
+    "38.4-38.12",
+    "39.10-39.24"
+   ],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 39,
+     "label": "Mikita’s first-day diary recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the diary again and check your answers to exercise 3c.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a listening check for the completed diary.",
+     "review": "The diary recording is unavailable."
+    }
+   ],
+   "id": "B04p039l002s1",
+   "part_estimate": 1,
+   "pdf": 39
+  },
+  {
+   "ref": [
+    "39.4-39.5"
+   ],
+   "slot": 1,
+   "number": "3e",
+   "shared": [
+    "38.4-38.12",
+    "39.10-39.24"
+   ],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs and play a memory game. See who remembers the most details about Mikita’s first day at camp.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners recall and retell details from the diary.",
+     "review": "Open memory and speaking task. A reviewer should check recall of the printed diary details and clear speech."
+    }
+   ],
+   "id": "B04p039l004s1",
+   "part_estimate": 1,
+   "pdf": 39
+  },
+  {
+   "ref": [
+    "39.6-39.8"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "38.4-38.12",
+    "39.10-39.24"
+   ],
+   "section": "Lesson 8. A Belarusian camp",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Imagine you are Mikita’s camp leader. Write a diary about the first day at camp, using exercise 3c.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a diary from another person’s point of view using the described events.",
+     "review": "Open creative writing. The source exercise 3c has unresolved gap numbering and needs review before use as a reference."
+    }
+   ],
+   "id": "B04p039l006s1",
+   "part_estimate": 1,
+   "pdf": 39
+  },
+  {
+   "ref": [
+    "40.3-40.4"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 9. Project “My summer in pictures”",
+   "topic": "holiday_places",
+   "assets": [
+    {
+     "type": "photo",
+     "page": 40,
+     "label": "Children’s summer holiday photos",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the children’s summer holiday photos. Which place would you like to visit and why?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer is a personal choice based on the photographs.",
+     "review": "The photographs are not available in the text layer, and the answer is personal."
+    }
+   ],
+   "id": "B04p040l003s1",
+   "part_estimate": 1,
+   "pdf": 40
+  },
+  {
+   "ref": [
+    "40.5-40.21"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 9. Project “My summer in pictures”",
+   "topic": "past_be",
+   "assets": [],
+   "parts": [
+    {
+     "label": "a",
+     "q": "Bring photos or draw pictures about your summer holidays.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner prepares original visual material for a project.",
+     "review": "Practical personal project. The learner’s own photos or drawings are not included in the source."
+    },
+    {
+     "label": "b",
+     "q": "Write about three of the best places you visited in summer. The models describe a summer camp, an aunt’s home in the mountains and grandparents’ home near the woods.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a personal project with several possible places and descriptions.",
+     "review": "Open writing task. A reviewer should assess three relevant places and clear descriptions, not match the model’s personal details."
+    }
+   ],
+   "id": "B04p040l005s1",
+   "part_estimate": 1,
+   "pdf": 40
+  },
+  {
+   "ref": [
+    "41.2-41.49"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 9. Project “My summer in pictures”",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "table",
+     "page": 41,
+     "label": "Board game with numbered prompts for a summer story",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the board game in pairs. Take turns throwing a dice and telling your stories. The prompts cover where you were, who went with you, the weather, things there were, activities and how the holiday was. Decide whose story is funnier.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The dice and prompt choices create different possible stories.",
+     "review": "Open creative game. The text layout of the game prompts should be checked before using it interactively."
+    }
+   ],
+   "id": "B04p041l002s1",
+   "part_estimate": 1,
+   "pdf": 41
+  },
+  {
+   "ref": [
+    "42.2-42.3"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "41.2-41.49"
+   ],
+   "section": "Lesson 9. Project “My summer in pictures”",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write your board game story. Is it funny?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The written story depends on the learner’s dice results and ideas.",
+     "review": "Open writing task. A reviewer should check that the story follows the game prompts and uses a past-time narrative."
+    }
+   ],
+   "id": "B04p042l002s1",
+   "part_estimate": 1,
+   "pdf": 42
+  },
+  {
+   "ref": [
+    "42.5-42.24",
+    "43.2-43.13"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 10. At the seaside",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 42,
+     "label": "Reading and listening text about a day at the seaside",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read about a day at the seaside. Answer: Who is the hero, and why? The story describes Lucky swimming to rescue Nikki’s doll and Elfin picking up Ken’s ball from the water.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text presents Lucky and Elfin as heroes because they rescue the children’s doll and ball.",
+     "review": "The printed story points to Lucky and Elfin, but the audio part of the task cannot be checked because the recording is unavailable."
+    }
+   ],
+   "id": "B04p042l005s1",
+   "part_estimate": 1,
+   "pdf": 42
+  }
+ ]
+}
