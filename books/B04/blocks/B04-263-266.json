@@ -1,0 +1,542 @@
+{
+ "batch": "B04-263-266",
+ "pages": {
+  "263": [
+   "tasks",
+   109,
+   "text",
+   "1a — определить страну Криса по письму; 1b — разговор детей не расшифрован; 2a — Picture dictionary транспорта."
+  ],
+  "264": [
+   "tasks",
+   110,
+   "text",
+   "2b — угадать транспорт по недоступным звукам; 3 — правило буквосочетания oa; 4a — обсудить способы путешествия."
+  ],
+  "265": [
+   "tasks",
+   111,
+   "text",
+   "4b–4c — выбрать способ поездки и написать о любимых видах транспорта; 1a — песня с недоступной записью."
+  ],
+  "266": [
+   "tasks",
+   112,
+   "text",
+   "1b — сопоставить вопросы о поездке с ответами и составить диалоги; 2a зависит от недоступных аудио и карты маршрута."
+  ]
+ },
+ "topics": [
+  {
+   "key": "transport_modes",
+   "page": 263,
+   "lang": "en",
+   "title": "Ways of travelling",
+   "term": "Means of transport",
+   "definition": "A vehicle or method used to travel from one place to another.",
+   "brief": "People can travel by bicycle, motorbike, car, train, bus, ship, plane, boat, helicopter or hot-air balloon.",
+   "detail": "You can travel by train or by boat. Choose the transport word that fits the vehicle; a boat travels on water, while a bicycle is ridden on land. Check whether the sentence names a vehicle or says how someone travels.",
+   "hint": "What vehicle or method carries the traveller?",
+   "hint2": "Choose a word that fits the route and the way of travelling.",
+   "guide": "Look at the vehicle or listen to its sound. Name the transport method, then check that it fits the sentence or journey."
+  },
+  {
+   "key": "oa_sound",
+   "page": 264,
+   "lang": "en",
+   "title": "The “oa” spelling and sound",
+   "term": "Letter pattern oa",
+   "definition": "Two letters that represent the sound /əʊ/ in the examples on this page.",
+   "brief": "In the printed words boat, coat and road, “oa” has the sound shown in the Letter secret.",
+   "detail": "The phrase “The toast in a coat is in a boat on the road” repeats the “oa” spelling and sound. Read each word slowly and listen for the same vowel sound. Do not read the letters separately; check the whole word.",
+   "hint": "Which two letters appear together in the example words?",
+   "hint2": "Say boat, coat and road and listen for their shared vowel sound.",
+   "guide": "Find the “oa” letters, say the whole word and compare its vowel sound with the other examples."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "263.3-263.14"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 2. Let’s visit Chris!",
+   "topic": "english_speaking_countries",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read Chris’s letter. Where is he from?",
+     "kind": "short",
+     "options": [],
+     "a": "Australia.",
+     "accept": [
+      "He is from Australia."
+     ],
+     "why": "The letter says it is very hot and mentions finding a baby kangaroo, which points to Australia.",
+     "review": ""
+    }
+   ],
+   "id": "B04p263l003s1",
+   "part_estimate": 2,
+   "pdf": 263
+  },
+  {
+   "ref": [
+    "263.5-263.6"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 2. Let’s visit Chris!",
+   "topic": "english_speaking_countries",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 263,
+     "label": "children discussing a visit to Chris",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the children. Who is going to visit Chris?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer is in the children’s conversation, which is not transcribed.",
+     "review": "No recording or confirmed transcript is available for this listening question."
+    }
+   ],
+   "id": "B04p263l005s1",
+   "part_estimate": 2,
+   "pdf": 263
+  },
+  {
+   "ref": [
+    "263.7-263.8",
+    "263.15-263.22"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 2. Let’s visit Chris!",
+   "topic": "transport_modes",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 263,
+     "label": "picture dictionary of ways of travelling",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Study the picture dictionary “Ways of travelling”.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text lists some travel words but does not include the dictionary illustrations or full picture layout.",
+     "review": "Check the printed picture dictionary for the complete set of transport pictures and labels."
+    }
+   ],
+   "id": "B04p263l007s1",
+   "part_estimate": 2,
+   "pdf": 263
+  },
+  {
+   "ref": [
+    "264.2-264.3"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 2. Let’s visit Chris!",
+   "topic": "transport_modes",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 264,
+     "label": "transport sounds",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the sounds and guess the means of transport.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task depends on sounds in an unavailable recording.",
+     "review": "No recording or confirmed transcript is available; do not guess the transport sounds."
+    }
+   ],
+   "id": "B04p264l002s1",
+   "part_estimate": 2,
+   "pdf": 264
+  },
+  {
+   "ref": [
+    "264.4-264.6"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 2. Let’s visit Chris!",
+   "topic": "oa_sound",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Study the “oa” letter secret and read the example phrase aloud.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The page gives the sound /əʊ/ for “oa” and a phrase using words with that spelling.",
+     "review": "Open pronunciation practice; check that the learner applies the printed sound pattern in the example words."
+    }
+   ],
+   "id": "B04p264l004s1",
+   "part_estimate": 2,
+   "pdf": 264
+  },
+  {
+   "ref": [
+    "264.7-264.23"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 2. Let’s visit Chris!",
+   "topic": "comparative_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "In pairs, say what you think about different ways of travelling. Use the comparison models and word lists.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives opinions and comparisons about travel methods using suitable adjectives.",
+     "review": "Open pair discussion; accept varied opinions and accurate comparative or superlative forms."
+    }
+   ],
+   "id": "B04p264l007s1",
+   "part_estimate": 2,
+   "pdf": 264
+  },
+  {
+   "ref": [
+    "265.2-265.29"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [],
+   "section": "Lesson 2. Let’s visit Chris!",
+   "topic": "comparative_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Imagine you are going to visit Chris. Choose a way of travelling with your partner and give reasons for and against the options.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The pair discusses transport choices, gives comparative reasons and reaches a choice.",
+     "review": "Open role-play; accept different choices supported by relevant advantages and disadvantages."
+    }
+   ],
+   "id": "B04p265l002s1",
+   "part_estimate": 2,
+   "pdf": 265
+  },
+  {
+   "ref": [
+    "265.30-265.31"
+   ],
+   "slot": 1,
+   "number": "4c",
+   "shared": [],
+   "section": "Lesson 2. Let’s visit Chris!",
+   "topic": "transport_modes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write 6–8 sentences about your favourite ways of travelling.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The writing should contain 6–8 relevant sentences about preferred travel methods.",
+     "review": "Open writing; assess the requested length, clarity and relevant reasons or comparisons."
+    }
+   ],
+   "id": "B04p265l030s1",
+   "part_estimate": 2,
+   "pdf": 265
+  },
+  {
+   "ref": [
+    "265.33-265.40"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 3. Planning a route",
+   "topic": "transport_modes",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 265,
+     "label": "“Where are you going?” song",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and sing “Where are you going?”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner follows the printed song and sings along.",
+     "review": "The lyrics are printed, but the recording or tune is unavailable; check audio for the listening and singing component."
+    }
+   ],
+   "id": "B04p265l033s1",
+   "part_estimate": 2,
+   "pdf": 265
+  },
+  {
+   "ref": [
+    "266.2-266.17",
+    "266.18-266.20"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "265.35-265.40"
+   ],
+   "section": "Lesson 3. Planning a route",
+   "topic": "transport_modes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1.1",
+     "q": "In dialogue 1, answer “Where are you going?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "Australia.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "1.2",
+     "q": "In dialogue 1, answer “When are you leaving?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "Right away.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "1.3",
+     "q": "In dialogue 1, answer “How are you getting there?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "By ship.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "1.4",
+     "q": "In dialogue 1, answer “When are you coming back?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "Later today.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "2.1",
+     "q": "In dialogue 2, answer “Where are you going?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "Canada.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "2.2",
+     "q": "In dialogue 2, answer “When are you leaving?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "Soon.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "2.3",
+     "q": "In dialogue 2, answer “How are you getting there?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "By plane.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "2.4",
+     "q": "In dialogue 2, answer “When are you coming back?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "This afternoon.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "3.1",
+     "q": "In dialogue 3, answer “Where are you going?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "New Zealand.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "3.2",
+     "q": "In dialogue 3, answer “When are you leaving?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "Tonight.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "3.3",
+     "q": "In dialogue 3, answer “How are you getting there?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "By boat.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "3.4",
+     "q": "In dialogue 3, answer “When are you coming back?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "At half past nine.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "4.1",
+     "q": "In dialogue 4, answer “Where are you going?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "Belarus.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "4.2",
+     "q": "In dialogue 4, answer “When are you leaving?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "At half past ten.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "4.3",
+     "q": "In dialogue 4, answer “How are you getting there?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "By train.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    },
+    {
+     "label": "4.4",
+     "q": "In dialogue 4, answer “When are you coming back?” with the matching phrase.",
+     "kind": "short",
+     "options": [],
+     "a": "I don’t know when.",
+     "accept": [],
+     "why": "The dialogue matches the question word to the corresponding destination, departure time, transport or return time.",
+     "review": ""
+    }
+   ],
+   "id": "B04p266l002s1",
+   "part_estimate": 2,
+   "pdf": 266
+  },
+  {
+   "ref": [
+    "266.21-266.23"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 3. Planning a route",
+   "topic": "directions",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 266,
+     "label": "route instructions to Australia",
+     "needed": true
+    },
+    {
+     "type": "map",
+     "page": 266,
+     "label": "red and blue routes",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the route instructions and say which route the children will take to Australia: red or blue.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The route choice depends on a recording and the red/blue route map.",
+     "review": "The audio and route map are unavailable in TURN; do not guess the route."
+    }
+   ],
+   "id": "B04p266l021s1",
+   "part_estimate": 2,
+   "pdf": 266
+  }
+ ]
+}
