@@ -1,0 +1,582 @@
+{
+ "batch": "B04-053-057",
+ "pages": {
+  "53": [
+   "review",
+   48,
+   "text",
+   "1 — рассказ о собаке и корове с аудиозаписью."
+  ],
+  "54": [
+   "review",
+   49,
+   "text",
+   "2 — true/false с исправлением; 3 — соответствие вопросов и ответов."
+  ],
+  "55": [
+   "review",
+   50,
+   "text",
+   "4 — таблица Wh-слов, представлена темой past_wh_do; 5 — заполнение вопросов Wh-словами, продолжено на странице 56."
+  ],
+  "56": [
+   "review",
+   51,
+   "text",
+   "5 продолжается вопросами и ответами; 6 — таблица Wh-вопросов с did; 7a — порядок слов; 7b — соответствие ответов."
+  ],
+  "57": [
+   "review",
+   52,
+   "text",
+   "7c зависит от подчёркивания слов, не сохранённого в текстовом слое; 1 — аудиорассказ о коте, продолжен на странице 58."
+  ]
+ },
+ "topics": [
+  {
+   "key": "past_wh_do",
+   "page": 56,
+   "lang": "en",
+   "title": "Wh-questions in the Past Simple with did",
+   "term": "Wh-word",
+   "definition": "A question word such as what, where, when, who or why, used to ask for a particular kind of information.",
+   "brief": "To ask about a past action, put a Wh-word first, then did, the subject and the base verb: “Where did the dog run?”",
+   "detail": "Use what to ask about a thing or action, where for a place, when for a time, who for a person and why for a reason. Put did before the subject, then use the base verb: “Why did the dog run?” not “Why did the dog ran?” Did already marks the past. Check by saying the question in order: question word, did, subject, base verb.",
+   "hint": "What kind of answer do you need: a person, place, time, thing or reason?",
+   "hint2": "Choose the Wh-word, then say did + subject + the base form of the verb.",
+   "guide": "Try a new question: “___ did the woman give the dog?” Decide whether you ask about a person, place, time, thing or reason. Put the Wh-word first, then did and the subject."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "53.3-53.26"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 3. Go to the library and read a good book",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 53,
+     "label": "Story about the wild dog and wild cow",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read the story. Answer: Why did the dog and the cow come to the cave? The text says that both animals were hungry.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The dog and cow come to the cave because they are hungry.",
+     "review": "The audio is not available for checking the listening part of the task."
+    }
+   ],
+   "id": "B04p053l003s1",
+   "part_estimate": 1,
+   "pdf": 53
+  },
+  {
+   "ref": [
+    "54.2-54.12"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "53.7-53.26"
+   ],
+   "section": "Lesson 3. Go to the library and read a good book",
+   "topic": "past_negative_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Say true or false and correct the sentence if it is false: “The man and the woman lived in a house.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. They lived in a cave.",
+     "accept": [
+      "False, they lived in a cave"
+     ],
+     "why": "The story says that the man and woman lived in a cave.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Say true or false and correct the sentence if it is false: “The man made a fire.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. The woman made a fire.",
+     "accept": [
+      "False, the woman made a fire"
+     ],
+     "why": "The story says that the woman made a fire.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Say true or false and correct the sentence if it is false: “The woman cooked food.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The story says the woman made a fire and cooked food.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Say true or false and correct the sentence if it is false: “The woman went hunting every day.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. The man went hunting every day.",
+     "accept": [
+      "False, the man went hunting every day"
+     ],
+     "why": "The story says that the man went hunting every day.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Say true or false and correct the sentence if it is false: “The man and the woman had a baby.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The first paragraph says they had a small baby.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Say true or false and correct the sentence if it is false: “The woman gave some grass to the dog.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. She gave a bone to the dog.",
+     "accept": [
+      "False, she gave a bone to the dog"
+     ],
+     "why": "The story says the woman gave the dog a bone and the cow some grass.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Say true or false and correct the sentence if it is false: “The cow ate the grass.”",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story says the woman gave the cow some grass but does not state explicitly whether she ate it.",
+     "review": "The source text does not explicitly say that the cow ate the grass."
+    },
+    {
+     "label": "8",
+     "q": "Say true or false and correct the sentence if it is false: “The dog helped the woman hunt.”",
+     "kind": "short",
+     "options": [],
+     "a": "False. The dog helped the man hunt.",
+     "accept": [
+      "False, the dog helped the man hunt"
+     ],
+     "why": "The woman tells the dog to help the man to hunt.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Say true or false and correct the sentence if it is false: “The dog and the cow became domestic animals.”",
+     "kind": "short",
+     "options": [],
+     "a": "True",
+     "accept": [
+      "True."
+     ],
+     "why": "The story says both the dog and cow became domestic animals.",
+     "review": ""
+    }
+   ],
+   "id": "B04p054l002s1",
+   "part_estimate": 1,
+   "pdf": 54
+  },
+  {
+   "ref": [
+    "54.13-54.44"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "53.7-53.26"
+   ],
+   "section": "Lesson 3. Go to the library and read a good book",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Match “What did the man do?” with an answer A–F.",
+     "kind": "matching",
+     "options": [
+      "A. In a cave.",
+      "B. She cooked meat.",
+      "C. Because he was hungry.",
+      "D. To the man and the woman.",
+      "E. He went hunting.",
+      "F. After the woman gave him a bone."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The story says that the man went hunting.",
+     "review": "The answer is clear from the text, but the current answer format does not support matching a question to a letter."
+    },
+    {
+     "label": "2",
+     "q": "Match “What did the woman do?” with an answer A–F.",
+     "kind": "matching",
+     "options": [
+      "A. In a cave.",
+      "B. She cooked meat.",
+      "C. Because he was hungry.",
+      "D. To the man and the woman.",
+      "E. He went hunting.",
+      "F. After the woman gave him a bone."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The matching answer is the description of the woman’s action.",
+     "review": "The answer is clear from the text, but the current answer format does not support matching a question to a letter."
+    },
+    {
+     "label": "3",
+     "q": "Match “Where did they live?” with an answer A–F.",
+     "kind": "matching",
+     "options": [
+      "A. In a cave.",
+      "B. She cooked meat.",
+      "C. Because he was hungry.",
+      "D. To the man and the woman.",
+      "E. He went hunting.",
+      "F. After the woman gave him a bone."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The story says they lived in a cave.",
+     "review": "The answer is clear from the text, but the current answer format does not support matching a question to a letter."
+    },
+    {
+     "label": "4",
+     "q": "Match “Why did the dog come to the cave?” with an answer A–F.",
+     "kind": "matching",
+     "options": [
+      "A. In a cave.",
+      "B. She cooked meat.",
+      "C. Because he was hungry.",
+      "D. To the man and the woman.",
+      "E. He went hunting.",
+      "F. After the woman gave him a bone."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The story says the wild dog was hungry.",
+     "review": "The answer is clear from the text, but the current answer format does not support matching a question to a letter."
+    },
+    {
+     "label": "5",
+     "q": "Match “When did the dog become domestic?” with an answer A–F.",
+     "kind": "matching",
+     "options": [
+      "A. In a cave.",
+      "B. She cooked meat.",
+      "C. Because he was hungry.",
+      "D. To the man and the woman.",
+      "E. He went hunting.",
+      "F. After the woman gave him a bone."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The dog became domestic after the woman gave him a bone and asked him to live in the cave and help the man hunt.",
+     "review": "The answer is clear from the text, but the current answer format does not support matching a question to a letter."
+    },
+    {
+     "label": "6",
+     "q": "Match “Who did the cow give milk to?” with an answer A–F.",
+     "kind": "matching",
+     "options": [
+      "A. In a cave.",
+      "B. She cooked meat.",
+      "C. Because he was hungry.",
+      "D. To the man and the woman.",
+      "E. He went hunting.",
+      "F. After the woman gave him a bone."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The woman tells the cow to live with the family and give them milk.",
+     "review": "The answer is clear from the text, but the current answer format does not support matching a question to a letter."
+    }
+   ],
+   "id": "B04p054l013s1",
+   "part_estimate": 1,
+   "pdf": 54
+  },
+  {
+   "ref": [
+    "55.2-55.5"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 3. Go to the library and read a good book",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Study the question words: when, who, what, where and why.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The grammar section introduces Wh-words and their meanings.",
+     "review": "Reference material rather than a question with a single answer. It is represented by the topic explanation."
+    }
+   ],
+   "id": "B04p055l002s1",
+   "part_estimate": 1,
+   "pdf": 55
+  },
+  {
+   "ref": [
+    "55.6-55.33",
+    "56.2-56.7"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [
+    "53.7-53.26"
+   ],
+   "section": "Lesson 3. Go to the library and read a good book",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete the question with a Wh-word: “___ did the cave people live?”",
+     "kind": "short",
+     "options": [],
+     "a": "When",
+     "accept": [],
+     "why": "The answer is “Many years ago”, which gives a time.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete the question with a Wh-word: “___ did the woman cook?”",
+     "kind": "short",
+     "options": [],
+     "a": "What",
+     "accept": [],
+     "why": "The answer is “Food”, which names a thing.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete the question with a Wh-word: “___ did the dog run?”",
+     "kind": "short",
+     "options": [],
+     "a": "Where",
+     "accept": [],
+     "why": "The answer is “To the cave”, which gives a place.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete the question with a Wh-word: “___ did the woman give the cow some grass?”",
+     "kind": "short",
+     "options": [],
+     "a": "Why",
+     "accept": [],
+     "why": "The answer is “Because she was hungry”, which gives a reason.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete the question with a Wh-word: “___ came to the cave?”",
+     "kind": "short",
+     "options": [],
+     "a": "Who",
+     "accept": [],
+     "why": "The answer is “A dog and a cow”, which identifies who came.",
+     "review": ""
+    }
+   ],
+   "id": "B04p055l006s1",
+   "part_estimate": 1,
+   "pdf": 55
+  },
+  {
+   "ref": [
+    "56.8-56.23"
+   ],
+   "slot": 1,
+   "number": "6",
+   "shared": [],
+   "section": "Lesson 3. Go to the library and read a good book",
+   "topic": "past_wh_do",
+   "assets": [
+    {
+     "type": "table",
+     "page": 56,
+     "label": "Grammar table for Past Simple Wh-questions with did",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the grammar table for Past Simple Wh-questions. It uses did with what, where and why, followed by a subject and a base verb.",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table shows how Wh-words, did, subjects and base verbs form questions.",
+     "review": "The table layout and blanks are not preserved in the text layer. Check the original before determining all expected entries."
+    }
+   ],
+   "id": "B04p056l008s1",
+   "part_estimate": 1,
+   "pdf": 56
+  },
+  {
+   "ref": [
+    "56.24-56.28"
+   ],
+   "slot": 1,
+   "number": "7a",
+   "shared": [
+    "53.7-53.26"
+   ],
+   "section": "Lesson 3. Go to the library and read a good book",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Put the words in the correct order to make questions: 1. many years ago / live / the woman / the man / did / where / and / ? 2. did / go / when / the man / hunting / ? 3. why / the wild dog / run / did / the cave / to / ?",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Each set of words forms a Past Simple Wh-question about the story.",
+     "review": "The questions are recoverable, but ordering word groups is not supported by the current answer format."
+    }
+   ],
+   "id": "B04p056l024s1",
+   "part_estimate": 1,
+   "pdf": 56
+  },
+  {
+   "ref": [
+    "56.29-56.33"
+   ],
+   "slot": 1,
+   "number": "7b",
+   "shared": [
+    "56.24-56.28"
+   ],
+   "section": "Lesson 3. Go to the library and read a good book",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Match answers A–C with the three questions in exercise 7a: A. Because he saw the fire. B. They lived in a cave. C. The man went hunting every day.",
+     "kind": "matching",
+     "options": [
+      "A. Because he saw the fire.",
+      "B. They lived in a cave.",
+      "C. The man went hunting every day."
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The answers match the place, time and reason asked by the three questions.",
+     "review": "The mapping can be inferred, but the current answer format does not support matching responses to question numbers."
+    }
+   ],
+   "id": "B04p056l029s1",
+   "part_estimate": 1,
+   "pdf": 56
+  },
+  {
+   "ref": [
+    "57.2-57.10"
+   ],
+   "slot": 1,
+   "number": "7c",
+   "shared": [
+    "53.7-53.26",
+    "54.13-54.44",
+    "55.6-55.33",
+    "56.2-56.7"
+   ],
+   "section": "Lesson 3. Go to the library and read a good book",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write Wh-questions for the underlined words in the sentences about the man, woman, wild animals and their actions.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner forms different questions based on selected information in six sentences.",
+     "review": "The underlining that identifies the target words is absent from the text layer, so the questions cannot be determined."
+    }
+   ],
+   "id": "B04p057l002s1",
+   "part_estimate": 1,
+   "pdf": 57
+  },
+  {
+   "ref": [
+    "57.12-57.31",
+    "58.2-58.10"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 4. Go to the cinema and watch a good film",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 57,
+     "label": "Story “The cat that walked by himself” recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read the story. Answer: Did the cat become a domestic animal? The text says he lived with the people, drank milk and played with the baby.",
+     "kind": "short",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story explicitly says that the cat became a domestic animal.",
+     "review": "The audio recording is unavailable for checking the listening component."
+    }
+   ],
+   "id": "B04p057l012s1",
+   "part_estimate": 1,
+   "pdf": 57
+  }
+ ]
+}
