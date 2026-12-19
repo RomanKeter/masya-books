@@ -1,0 +1,627 @@
+{
+ "batch": "B04-209-213",
+ "pages": {
+  "209": [
+   "tasks",
+   55,
+   "text",
+   "2 — восстановить порядок событий рассказа о Country Mouse."
+  ],
+  "210": [
+   "tasks",
+   56,
+   "text",
+   "3 — исправить утверждения по сказке; 4a — дополнить предложения с because; в 4b исходные фразы отсутствуют в текстовом извлечении. 5 — подготовить проект; далее презентация."
+  ],
+  "211": [
+   "tasks",
+   57,
+   "text",
+   "1 — прочитать и спеть песню; напечатанные слова доступны, запись мелодии отсутствует."
+  ],
+  "212": [
+   "tasks",
+   58,
+   "text",
+   "2 — Picture dictionary зависит от отсутствующих иллюстраций; 3 — сопоставить противоположные слова."
+  ],
+  "213": [
+   "tasks",
+   59,
+   "text",
+   "3 — продолжение списка противоположных слов; 4–5 — устное сравнение города и деревни и места, где живёт ученик."
+  ]
+ },
+ "topics": [
+  {
+   "key": "because_conjunction",
+   "page": 210,
+   "lang": "en",
+   "title": "Giving reasons with because",
+   "term": "Conjunction because",
+   "definition": "A conjunction that joins an idea to its reason.",
+   "brief": "Use because to say why someone does or feels something.",
+   "detail": "A mouse went home because it missed the country. The first part says what happened; the part after because gives the reason. Keep a complete main idea with its reason. A common mistake is writing only “Because it missed the country.” Check that the sentence says both what happened and why.",
+   "hint": "Which part tells what happened, and which part gives the reason?",
+   "hint2": "Join the idea and its reason with because.",
+   "guide": "Read the two ideas separately. Put because before the reason, then read the full sentence to check that it tells both what happened and why."
+  },
+  {
+   "key": "comparative_adjectives",
+   "page": 213,
+   "lang": "en",
+   "title": "Comparing places with adjectives",
+   "term": "Comparative adjective",
+   "definition": "A form of an adjective used to compare two people, things or places.",
+   "brief": "Choose a comparative form and use than to name the second place.",
+   "detail": "A lane is quieter than a market street. Some forms use -er, some use more before the adjective, and good and bad have the special forms better and worse. Do not add more to an -er form. Check that both sides of the comparison are clear.",
+   "hint": "Which two places are being compared?",
+   "hint2": "Choose the comparative form that fits the adjective, then name the second place after than.",
+   "guide": "Name the two places. Choose the form shown for the adjective, join the comparison with than, and read it once to check that it compares the same quality in both places."
+  },
+  {
+   "key": "city_country_opposites",
+   "page": 212,
+   "lang": "en",
+   "title": "Opposite words for places",
+   "term": "Opposites",
+   "definition": "Words with opposite meanings.",
+   "brief": "An opposite gives a contrasting meaning, such as clean and dirty.",
+   "detail": "A path can be clean, while a muddy path can be dirty. These adjectives describe contrasting conditions. A common mistake is to choose two related words that do not mean opposites; check whether one describes the reverse quality of the other.",
+   "hint": "What contrasting quality could describe the same place?",
+   "hint2": "Check whether the two words have opposite meanings.",
+   "guide": "Read both words and imagine a place each one could describe. Choose the pair that gives opposite descriptions, then check the pair against the model."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "209.18-209.25"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [
+    "208.8-208.16",
+    "209.2-209.16"
+   ],
+   "section": "Lesson 10. Town Mouse and Country Mouse",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "A",
+     "q": "What position in the story order does the event “Country Mouse saw slides, swings, a big wheel and a merry-go-round” have?",
+     "kind": "short",
+     "options": [],
+     "a": "4",
+     "accept": [],
+     "why": "The visit to the amusement park comes after dinner and before the other events there.",
+     "review": ""
+    },
+    {
+     "label": "B",
+     "q": "What position in the story order does “Country Mouse came to town” have?",
+     "kind": "short",
+     "options": [],
+     "a": "1",
+     "accept": [],
+     "why": "The visit to town begins the story sequence.",
+     "review": ""
+    },
+    {
+     "label": "C",
+     "q": "What position in the story order does “In the morning Country Mouse went home” have?",
+     "kind": "short",
+     "options": [],
+     "a": "6",
+     "accept": [],
+     "why": "Country Mouse says goodbye and leaves the next morning, at the end of the story.",
+     "review": ""
+    },
+    {
+     "label": "D",
+     "q": "What position in the story order does “After dinner they went to the amusement park” have?",
+     "kind": "short",
+     "options": [],
+     "a": "3",
+     "accept": [],
+     "why": "The cousins visit the amusement park after Town Mouse serves dinner.",
+     "review": ""
+    },
+    {
+     "label": "E",
+     "q": "What position in the story order does “Town Mouse made a fantastic dinner for his cousin” have?",
+     "kind": "short",
+     "options": [],
+     "a": "2",
+     "accept": [],
+     "why": "Dinner follows Country Mouse’s arrival and comes before the amusement park visit.",
+     "review": ""
+    },
+    {
+     "label": "F",
+     "q": "What position in the story order does “There were a lot of cats at the amusement park” have?",
+     "kind": "short",
+     "options": [],
+     "a": "5",
+     "accept": [],
+     "why": "The crowded amusement park is described after the rides and before Country Mouse goes home.",
+     "review": ""
+    }
+   ],
+   "id": "B04p209l018s1",
+   "part_estimate": 2,
+   "pdf": 209
+  },
+  {
+   "ref": [
+    "210.2-210.7"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "208.8-208.16",
+    "209.2-209.16"
+   ],
+   "section": "Lesson 10. Town Mouse and Country Mouse",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Rewrite the sentence so it agrees with the story: “Country Mouse liked his cousin’s dinner.”",
+     "kind": "short",
+     "options": [],
+     "a": "Country Mouse didn’t like his cousin’s dinner.",
+     "accept": [
+      "Country Mouse did not like his cousin’s dinner."
+     ],
+     "why": "The story says Country Mouse did not like the food because it was too sweet.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Rewrite the sentence so it agrees with the story: “They played on the swings.”",
+     "kind": "short",
+     "options": [],
+     "a": "They saw swings, slides, a big wheel and a merry-go-round.",
+     "accept": [
+      "They saw swings, slides, a big wheel, and a merry-go-round."
+     ],
+     "why": "The story says the cousins saw these rides; it does not say they played on them.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Rewrite the sentence so it agrees with the story: “There was a lot of food at the amusement park.”",
+     "kind": "short",
+     "options": [],
+     "a": "There were a lot of people, dogs and cats at the amusement park.",
+     "accept": [
+      "There were many people, dogs and cats at the amusement park."
+     ],
+     "why": "The story mentions many people, dogs and cats at the park, not food.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Rewrite the sentence so it agrees with the story: “Country Mouse liked the big wheel.”",
+     "kind": "short",
+     "options": [],
+     "a": "Country Mouse didn’t like the big wheel.",
+     "accept": [
+      "Country Mouse did not like the big wheel."
+     ],
+     "why": "The story explicitly says he did not like the big wheel.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Rewrite the sentence so it agrees with the story: “It was very quiet in the town.”",
+     "kind": "short",
+     "options": [],
+     "a": "It was too noisy in the town.",
+     "accept": [
+      "The town was too noisy.",
+      "It was very noisy in the town."
+     ],
+     "why": "At night Country Mouse thinks the town is too noisy and has too many lights.",
+     "review": ""
+    }
+   ],
+   "id": "B04p210l002s1",
+   "part_estimate": 2,
+   "pdf": 210
+  },
+  {
+   "ref": [
+    "210.8-210.15"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [
+    "208.12-208.16",
+    "209.2-209.11"
+   ],
+   "section": "Lesson 10. Town Mouse and Country Mouse",
+   "topic": "because_conjunction",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete “Town Mouse liked the town because …” with a reason from the story.",
+     "kind": "short",
+     "options": [],
+     "a": "it was interesting.",
+     "accept": [
+      "the town was interesting."
+     ],
+     "why": "Town Mouse says the town is interesting.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete “Country Mouse didn’t like the town because …” with a reason from the story.",
+     "kind": "short",
+     "options": [],
+     "a": "it was too noisy and there were too many lights.",
+     "accept": [
+      "it was noisy and there were too many lights.",
+      "it was too noisy and had too many lights."
+     ],
+     "why": "Country Mouse cannot sleep because the town is noisy and has too many lights.",
+     "review": ""
+    }
+   ],
+   "id": "B04p210l008s1",
+   "part_estimate": 2,
+   "pdf": 210
+  },
+  {
+   "ref": [
+    "210.16-210.16"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [],
+   "section": "Lesson 10. Town Mouse and Country Mouse",
+   "topic": "",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 210,
+     "label": "exercise 4b writing prompts, if shown on page",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write the sentences.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted page contains only the instruction; the sentences or prompts to write are not present.",
+     "review": "The task content appears to be missing from the text extraction. Check the printed page or its illustration before adding prompts or answers."
+    }
+   ],
+   "id": "B04p210l016s1",
+   "part_estimate": 2,
+   "pdf": 210
+  },
+  {
+   "ref": [
+    "210.17-210.18"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Get ready to present your project about your favourite place.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner prepares the project for the presentation that follows.",
+     "review": "Preparation task; assess readiness and alignment with the learner’s project. Do not require private address details."
+    }
+   ],
+   "id": "B04p210l017s1",
+   "part_estimate": 2,
+   "pdf": 210
+  },
+  {
+   "ref": [
+    "210.19-210.20"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Present your project about your favourite place in your native city, town or village.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner presents the prepared project with its main place description and personal reasons.",
+     "review": "Open oral presentation; assess understandable English, relevant details and organisation. Do not require a precise home address."
+    }
+   ],
+   "id": "B04p210l019s1",
+   "part_estimate": 2,
+   "pdf": 210
+  },
+  {
+   "ref": [
+    "210.21-210.22"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "city_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to your classmates and say whether your favourite places are the same or different.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner compares their favourite place with classmates’ presentations.",
+     "review": "Requires classmates’ presentations; assess whether the learner identifies a relevant similarity or difference."
+    }
+   ],
+   "id": "B04p210l021s1",
+   "part_estimate": 2,
+   "pdf": 210
+  },
+  {
+   "ref": [
+    "211.3-211.20"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 1. In the city or in the country?",
+   "topic": "city_places",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 211,
+     "label": "“The wheels on the bus” song",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and sing “The wheels on the bus”.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner follows the printed song and sings along.",
+     "review": "The printed words are available, but the song recording or tune is not; check audio for the listening and singing component."
+    }
+   ],
+   "id": "B04p211l003s1",
+   "part_estimate": 2,
+   "pdf": 211
+  },
+  {
+   "ref": [
+    "212.2-212.3"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 1. In the city or in the country?",
+   "topic": "",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 212,
+     "label": "picture dictionary",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete or study the picture dictionary for town and country words.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Only the heading “Picture dictionary” and some word labels are present in the extracted text.",
+     "review": "The dictionary pictures and exact learner action are not included in TURN; inspect the printed page before representing this task."
+    }
+   ],
+   "id": "B04p212l002s1",
+   "part_estimate": 2,
+   "pdf": 212
+  },
+  {
+   "ref": [
+    "212.4-212.8",
+    "213.2-213.33"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 1. In the city or in the country?",
+   "topic": "city_country_opposites",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Choose the letter of the opposite of “old”.",
+     "kind": "short",
+     "options": [],
+     "a": "D",
+     "accept": [],
+     "why": "“old” is paired with its opposite in the exercise.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Choose the letter of the opposite of “fast”.",
+     "kind": "short",
+     "options": [],
+     "a": "G",
+     "accept": [],
+     "why": "“fast” is paired with its opposite in the exercise.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Choose the letter of the opposite of “interesting”.",
+     "kind": "short",
+     "options": [],
+     "a": "H",
+     "accept": [],
+     "why": "“interesting” is paired with its opposite in the exercise.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Choose the letter of the opposite of “healthy”.",
+     "kind": "short",
+     "options": [],
+     "a": "F",
+     "accept": [],
+     "why": "“healthy” is paired with its opposite in the exercise.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Choose the letter of the opposite of “noisy”.",
+     "kind": "short",
+     "options": [],
+     "a": "C",
+     "accept": [],
+     "why": "“noisy” is paired with its opposite in the exercise.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Choose the letter of the opposite of “good”.",
+     "kind": "short",
+     "options": [],
+     "a": "A",
+     "accept": [],
+     "why": "“good” is paired with its opposite in the exercise.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Choose the letter of the opposite of “clean”.",
+     "kind": "short",
+     "options": [],
+     "a": "B",
+     "accept": [],
+     "why": "“clean” is paired with its opposite in the exercise.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Choose the letter of the opposite of “big”.",
+     "kind": "short",
+     "options": [],
+     "a": "E",
+     "accept": [],
+     "why": "“big” is paired with its opposite in the exercise.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Use the opposite words to say something about cities and villages, following the model.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner makes understandable statements about both places using appropriate opposite adjectives.",
+     "review": "Open speaking response; accept different accurate comparisons or descriptions based on the given words."
+    }
+   ],
+   "id": "B04p212l004s1",
+   "part_estimate": 2,
+   "pdf": 212
+  },
+  {
+   "ref": [
+    "213.34-213.50"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [],
+   "section": "Lesson 1. In the city or in the country?",
+   "topic": "comparative_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the “Last sentence” game. Make a comparison between the city and the country using one of the adjective choices.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The speaker forms a meaningful comparison with an adjective from the page and names the second place after “than”.",
+     "review": "Open speaking game; accept valid comparisons using the printed choices and suitable comparative forms."
+    }
+   ],
+   "id": "B04p213l034s1",
+   "part_estimate": 2,
+   "pdf": 213
+  },
+  {
+   "ref": [
+    "213.51-213.63"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [],
+   "section": "Lesson 1. In the city or in the country?",
+   "topic": "comparative_adjectives",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Say whether you like the place where you live and give a reason.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner states an opinion and gives a relevant reason.",
+     "review": "Personal response; assess clarity and a relevant reason. Avoid requesting the learner’s exact street or home address."
+    },
+    {
+     "label": "2",
+     "q": "Compare the kind of place where you live with your classmate’s place.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner makes a meaningful comparison using suitable descriptions or comparative adjectives.",
+     "review": "Requires a classmate’s response. Accept different truthful comparisons; do not require an exact street or home address."
+    }
+   ],
+   "id": "B04p213l051s1",
+   "part_estimate": 2,
+   "pdf": 213
+  }
+ ]
+}
