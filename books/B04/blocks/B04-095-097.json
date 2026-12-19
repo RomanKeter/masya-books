@@ -1,0 +1,350 @@
+{
+ "batch": "B04-095-097",
+ "pages": {
+  "95": [
+   "review",
+   90,
+   "text",
+   "1b зависит от отсутствующего аудио; 2a — Grammar secret о наречиях частотности, записан как тема; 2b и 3a — упражнения."
+  ],
+  "96": [
+   "review",
+   91,
+   "text",
+   "1a — вывод значений слов из контекста; 1b–3c — обсуждения и письменные ответы учащихся."
+  ],
+  "97": [
+   "review",
+   92,
+   "text",
+   "2a можно разобрать по напечатанному диалогу, но аудио отдельно не предоставлено; 2b использует утратившую выравнивание таблицу слов."
+  ]
+ },
+ "topics": [
+  {
+   "key": "frequency_adverbs",
+   "page": 95,
+   "lang": "en",
+   "title": "Adverbs of frequency",
+   "term": "adverb of frequency",
+   "definition": "A word that says how often something happens.",
+   "brief": "Always means every time; often means many times; sometimes means on some occasions; rarely means not often; never means at no time.",
+   "detail": "If a person watches the news every day, the chart can describe this as “always”. If they watch cartoons only once in a week, it may say “rarely”. Don’t mix up the order: always happens more often than often, then sometimes, rarely, and never. Check your choice against the number of marked days in the table.",
+   "hint": "How many times does the chart show this happening?",
+   "hint2": "Compare the number of marked days with the labels always, often, sometimes, rarely and never.",
+   "guide": "Count the marked days for one programme. Find the matching frequency word in the chart, then use it before the main verb: “She often watches …”."
+  },
+  {
+   "key": "describing_media",
+   "page": 96,
+   "lang": "en",
+   "title": "Describing films and programmes",
+   "term": "describing adjective",
+   "definition": "An adjective that tells what a film or programme is like or how it makes a viewer feel.",
+   "brief": "Exciting, boring, scary, touching and amusing describe different reactions. Silly and horrible describe negative qualities.",
+   "detail": "An adventure film can be exciting and interesting, while a horror film can be scary. A romantic film can be touching if it makes people feel sad and cry. Don’t use “boring” to mean “scary”: check whether the description is about interest, fear, laughter or emotion.",
+   "hint": "Does the word describe interest, fear, laughter, or a feeling?",
+   "hint2": "Look at the next sentence: it often explains what the film makes people think or feel.",
+   "guide": "Read the sentence around the adjective. Find the clue about a person’s reaction, say the meaning in your own words, and check it against the following sentence."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "95.2-95.4"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 5. I often watch nature programmes",
+   "topic": "tv_programmes",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 95,
+     "label": "Interview with Mrs Read about TV programmes",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the interview with Mrs Read and answer: Which programmes does she speak about?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The programmes she mentions can only be identified from the interview recording.",
+     "review": "The audio is absent from the text extract. Check the recording before listing Mrs Read’s programmes."
+    }
+   ],
+   "id": "B04p095l002s1",
+   "part_estimate": 1,
+   "pdf": 95
+  },
+  {
+   "ref": [
+    "95.36-95.38"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "95.9-95.35"
+   ],
+   "section": "Lesson 5. I often watch nature programmes",
+   "topic": "frequency_adverbs",
+   "assets": [
+    {
+     "type": "table",
+     "page": 95,
+     "label": "Mrs Read’s weekly TV-watching chart and frequency words",
+     "needed": false
+    }
+   ],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Complete: “She often watches …”",
+     "kind": "short",
+     "options": [],
+     "a": "quiz shows",
+     "accept": [],
+     "why": "The chart associates quiz shows with often.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Complete: “She sometimes …”",
+     "kind": "short",
+     "options": [],
+     "a": "watches comedies",
+     "accept": [],
+     "why": "The chart associates comedies with sometimes.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete: “She rarely …”",
+     "kind": "short",
+     "options": [],
+     "a": "watches cartoons",
+     "accept": [],
+     "why": "The chart associates cartoons with rarely.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete: “She never …”",
+     "kind": "short",
+     "options": [],
+     "a": "watches horror films",
+     "accept": [],
+     "why": "The chart associates horror films with never.",
+     "review": ""
+    }
+   ],
+   "id": "B04p095l036s1",
+   "part_estimate": 1,
+   "pdf": 95
+  },
+  {
+   "ref": [
+    "95.39-95.44"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 5. I often watch nature programmes",
+   "topic": "frequency_adverbs",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Ask a classmate how often they watch TV programmes and films. Use the model question about science-fiction films and follow-up questions about other types.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the classmate’s viewing habits.",
+     "review": "Open pair interview. Check that the learner asks how often and responds with an appropriate frequency expression."
+    }
+   ],
+   "id": "B04p095l039s1",
+   "part_estimate": 1,
+   "pdf": 95
+  },
+  {
+   "ref": [
+    "96.9-96.9",
+    "96.16-96.23"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 6. Some comedies are silly",
+   "topic": "describing_media",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the descriptions and infer the meanings of exciting, interesting, boring, scary, horrible, touching, amusing and silly from context.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners infer vocabulary meanings from example descriptions and effects on viewers.",
+     "review": "Open vocabulary-in-context task. Check that each inferred meaning agrees with the examples and explanations in the text."
+    }
+   ],
+   "id": "B04p096l009s1",
+   "part_estimate": 1,
+   "pdf": 96
+  },
+  {
+   "ref": [
+    "96.10-96.14"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "96.16-96.23"
+   ],
+   "section": "Lesson 6. Some comedies are silly",
+   "topic": "describing_media",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in groups of three. Speak about TV programmes and films, using descriptions such as exciting, scary, touching, amusing and silly.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners express opinions about programme and film types and explain them with descriptive words.",
+     "review": "Open group discussion. Check that opinions use relevant descriptive adjectives and connect to the programme or film."
+    }
+   ],
+   "id": "B04p096l010s1",
+   "part_estimate": 1,
+   "pdf": 96
+  },
+  {
+   "ref": [
+    "96.2-96.4"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "95.39-95.44"
+   ],
+   "section": "Lesson 5. I often watch nature programmes",
+   "topic": "frequency_adverbs",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Report to the class how often your classmate watches TV programmes and films.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The report summarizes the classmate’s answers from exercise 3a.",
+     "review": "Open speaking task. Check that the report accurately reflects the interview and uses frequency expressions."
+    }
+   ],
+   "id": "B04p096l002s1",
+   "part_estimate": 1,
+   "pdf": 96
+  },
+  {
+   "ref": [
+    "96.5-96.7"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [],
+   "section": "Lesson 5. I often watch nature programmes",
+   "topic": "frequency_adverbs",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write six to eight sentences about how often you watch TV programmes and films.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes personal viewing habits using frequency expressions.",
+     "review": "Open writing task. Check for six to eight sentences and suitable adverbs of frequency."
+    }
+   ],
+   "id": "B04p096l005s1",
+   "part_estimate": 1,
+   "pdf": 96
+  },
+  {
+   "ref": [
+    "97.2-97.26"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 6. Some comedies are silly",
+   "topic": "frequency_adverbs",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read and listen to the interview with Rotty and Moldy. Answer: What programmes do they like watching?",
+     "kind": "short",
+     "options": [],
+     "a": "Horror films; Moldy also likes cartoons",
+     "accept": [
+      "They like horror films, and Moldy likes cartoons",
+      "Horror films and cartoons"
+     ],
+     "why": "Rotty says they watch horror films very often; Moldy says he likes cartoons and watches them sometimes.",
+     "review": ""
+    }
+   ],
+   "id": "B04p097l002s1",
+   "part_estimate": 1,
+   "pdf": 97
+  },
+  {
+   "ref": [
+    "97.27-97.43"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "97.8-97.20"
+   ],
+   "section": "Lesson 6. Some comedies are silly",
+   "topic": "frequency_adverbs",
+   "assets": [
+    {
+     "type": "table",
+     "page": 97,
+     "label": "Word grid for forming sentences about Rotty and Moldy",
+     "needed": false
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Use the prompts to make sentences about Rotty, Moldy, or both monsters, including how often they watch programmes and why.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The prompts are visible, but their row and column relationships in the table are not preserved.",
+     "review": "Check the printed grid to determine which person, frequency, programme and reason belong in each sentence."
+    }
+   ],
+   "id": "B04p097l027s1",
+   "part_estimate": 1,
+   "pdf": 97
+  }
+ ]
+}
