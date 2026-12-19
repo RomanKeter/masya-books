@@ -1,0 +1,419 @@
+{
+ "batch": "B04-219-223",
+ "pages": {
+  "219": [
+   "tasks",
+   65,
+   "text",
+   "3c–3d — придумать загадку о животном и написать о любимом животном; 1 — Picture dictionary по работе в огороде, изображения не представлены."
+  ],
+  "220": [
+   "tasks",
+   66,
+   "text",
+   "2 — парные ответы по тексту о саде Насти; печатный текст доступен, запись для аудирования отсутствует."
+  ],
+  "221": [
+   "tasks",
+   67,
+   "text",
+   "3 — личные вопросы; 4a — дополнить дневник; 4b — обсудить день и другие занятия; 4c — написать о прошедшем дне в деревне."
+  ],
+  "222": [
+   "tasks",
+   68,
+   "text",
+   "1a — определить вид музея по буклету Cotswold Farm Park; продолжение буклета на странице 223."
+  ],
+  "223": [
+   "carry",
+   69,
+   "text",
+   "Продолжение буклета Cotswold Farm Park со страницы 222; отдельного упражнения на странице нет."
+  ]
+ },
+ "topics": [
+  {
+   "key": "kitchen_garden_work",
+   "page": 219,
+   "lang": "en",
+   "title": "Work in the kitchen garden",
+   "term": "Kitchen garden",
+   "definition": "A garden where people grow vegetables and sometimes fruit for food.",
+   "brief": "People prepare beds, plant or seed crops, weed them and water them.",
+   "detail": "People can seed peas and beans, plant tomatoes, and water vegetables when they need it. A common mistake is mixing up the action and the thing being grown; check whether you are naming a crop or saying what someone does to it.",
+   "hint": "What action is done to the flowers or vegetables?",
+   "hint2": "Match the verb with the crop or garden bed that fits it.",
+   "guide": "Name the action first. Add the flower, crop or bed it applies to, then check that the action makes sense for that plant."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "219.2-219.3"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [],
+   "section": "Lesson 3. Looking after farm animals",
+   "topic": "animal_care",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Imagine you have your own zoo. Make up and tell a riddle about one of your favourite animals for the class to solve.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The riddle should give relevant clues without naming the animal before classmates guess.",
+     "review": "Creative oral response; accept different animals and clear, answerable clues."
+    },
+    {
+     "label": "2",
+     "q": "Say what you do in your zoo.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner describes suitable actions for looking after animals in their imagined zoo.",
+     "review": "Open response; accept varied plausible zoo-care activities and assess understandable English."
+    }
+   ],
+   "id": "B04p219l002s1",
+   "part_estimate": 2,
+   "pdf": 219
+  },
+  {
+   "ref": [
+    "219.4-219.6"
+   ],
+   "slot": 1,
+   "number": "3d",
+   "shared": [],
+   "section": "Lesson 3. Looking after farm animals",
+   "topic": "animal_care",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write about one of your favourite animals. Use this lesson and Lesson 2, exercise 5.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The writing should describe one favourite animal using relevant details and ideas from the cited lessons.",
+     "review": "Open personal writing; accept different animals and accurate descriptions."
+    }
+   ],
+   "id": "B04p219l004s1",
+   "part_estimate": 2,
+   "pdf": 219
+  },
+  {
+   "ref": [
+    "219.8-219.24"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 4. Working in the country",
+   "topic": "kitchen_garden_work",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 219,
+     "label": "kitchen garden picture dictionary",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Use the picture dictionary “Work in the kitchen garden”.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted text lists garden actions but does not show the pictures or a more specific response instruction.",
+     "review": "Inspect the printed picture dictionary to confirm its images and the exact learner action."
+    }
+   ],
+   "id": "B04p219l008s1",
+   "part_estimate": 2,
+   "pdf": 219
+  },
+  {
+   "ref": [
+    "220.2-220.5",
+    "220.6-220.22"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 4. Working in the country",
+   "topic": "kitchen_garden_work",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 220,
+     "label": "reading text about Nastsya’s garden",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Why does Nastsya like the garden and the kitchen garden? Use details from the text.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text gives several reasons, including flowers, fruit and vegetables, and play with friends in the garden.",
+     "review": "Open reading response; accept relevant reasons from the passage, including its flowers, home-grown food, swing or slide, and time with friends."
+    },
+    {
+     "label": "2",
+     "q": "Do you like gardens and kitchen gardens? Explain your answer to your partner.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives a personal opinion and a relevant reason.",
+     "review": "Personal paired response; accept either opinion with a clear reason. The printed passage is available; audio playback is not represented."
+    }
+   ],
+   "id": "B04p220l002s1",
+   "part_estimate": 2,
+   "pdf": 220
+  },
+  {
+   "ref": [
+    "221.2-221.9"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [],
+   "section": "Lesson 4. Working in the country",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Do you live in the country or in a town?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers Liz’s personal question with relevant information.",
+     "review": "Personal response about the learner or relatives; accept truthful answers and do not require precise private details."
+    },
+    {
+     "label": "2",
+     "q": "Has your family got a summer house?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers Liz’s personal question with relevant information.",
+     "review": "Personal response about the learner or relatives; accept truthful answers and do not require precise private details."
+    },
+    {
+     "label": "3",
+     "q": "Do you go to the country in summer?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers Liz’s personal question with relevant information.",
+     "review": "Personal response about the learner or relatives; accept truthful answers and do not require precise private details."
+    },
+    {
+     "label": "4",
+     "q": "Have you got a garden or a kitchen garden?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers Liz’s personal question with relevant information.",
+     "review": "Personal response about the learner or relatives; accept truthful answers and do not require precise private details."
+    },
+    {
+     "label": "5",
+     "q": "What work do you do there?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers Liz’s personal question with relevant information.",
+     "review": "Personal response about the learner or relatives; accept truthful answers and do not require precise private details."
+    },
+    {
+     "label": "6",
+     "q": "What do you grow there?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers Liz’s personal question with relevant information.",
+     "review": "Personal response about the learner or relatives; accept truthful answers and do not require precise private details."
+    },
+    {
+     "label": "7",
+     "q": "Do you like working or playing in the country?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers Liz’s personal question with relevant information.",
+     "review": "Personal response about the learner or relatives; accept truthful answers and do not require precise private details."
+    },
+    {
+     "label": "8",
+     "q": "Do you go to the woods in the country?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers Liz’s personal question with relevant information.",
+     "review": "Personal response about the learner or relatives; accept truthful answers and do not require precise private details."
+    },
+    {
+     "label": "9",
+     "q": "Do you go to the river?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner answers Liz’s personal question with relevant information.",
+     "review": "Personal response about the learner or relatives; accept truthful answers and do not require precise private details."
+    }
+   ],
+   "id": "B04p221l002s1",
+   "part_estimate": 2,
+   "pdf": 221
+  },
+  {
+   "ref": [
+    "221.10-221.12",
+    "221.21-221.28"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 4. Working in the country",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete Nastsya’s diary with activities for her typical summer day in the country.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The diary should fill the time prompts with plausible activities and remain coherent as a typical day.",
+     "review": "Open completion; accept different sensible activities that fit the printed times and diary context."
+    }
+   ],
+   "id": "B04p221l010s1",
+   "part_estimate": 2,
+   "pdf": 221
+  },
+  {
+   "ref": [
+    "221.13-221.15"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "221.21-221.28"
+   ],
+   "section": "Lesson 4. Working in the country",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Do you think the completed day is interesting? Give a reason.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner states an opinion about the diary and supports it with a reason.",
+     "review": "Open response; accept either opinion with a relevant explanation."
+    },
+    {
+     "label": "2",
+     "q": "Suggest other things someone can enjoy doing in the country.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner suggests relevant activities in a country setting.",
+     "review": "Open response; accept different plausible country activities."
+    }
+   ],
+   "id": "B04p221l013s1",
+   "part_estimate": 2,
+   "pdf": 221
+  },
+  {
+   "ref": [
+    "221.16-221.20",
+    "221.21-221.28"
+   ],
+   "slot": 1,
+   "number": "4c",
+   "shared": [],
+   "section": "Lesson 4. Working in the country",
+   "topic": "regular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write about a special day you had or remember in the country. Use the Past Simple.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The writing should describe a coherent special day and use Past Simple forms for past events.",
+     "review": "Open personal writing; assess relevant event order and suitable Past Simple use. Accept different experiences."
+    }
+   ],
+   "id": "B04p221l016s1",
+   "part_estimate": 2,
+   "pdf": 221
+  },
+  {
+   "ref": [
+    "222.1-222.16",
+    "222.19-222.22"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 5. Cotswold Farm Park",
+   "topic": "farm_animals",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the brochure. What sort of museum is it?",
+     "kind": "short",
+     "options": [],
+     "a": "A farm museum.",
+     "accept": [
+      "A farm park.",
+      "It is a farm museum."
+     ],
+     "why": "The brochure describes Cotswold Farm Park, its farm animals and farm activities.",
+     "review": ""
+    }
+   ],
+   "id": "B04p222l001s1",
+   "part_estimate": 2,
+   "pdf": 222
+  }
+ ]
+}
