@@ -1,0 +1,755 @@
+{
+ "batch": "B04-124-128",
+ "pages": {
+  "124": [
+   "tasks",
+   119,
+   "text",
+   "3b и 4a–4b — личные устные и письменные ответы; 1a можно проверить по напечатанному рассказу о прошлом Рождестве."
+  ],
+  "125": [
+   "tasks",
+   120,
+   "text",
+   "1b отвечает по рассказу; 1c — личный парный рассказ; 2a частично требует отсутствующих иллюстраций."
+  ],
+  "126": [
+   "tasks",
+   121,
+   "text",
+   "2b зависит от аудио; 2c — письмо с пропусками и аудиопроверкой, часть заполнений требует сверки."
+  ],
+  "127": [
+   "tasks",
+   122,
+   "text",
+   "2d — открытое письмо; 1a можно ответить по напечатанному рассказу о третьей жемчужине."
+  ],
+  "128": [
+   "tasks",
+   123,
+   "text",
+   "1b — true/false по напечатанному рассказу; две формулировки требуют сверки с полной историей."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "124.10-124.12"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "124.13-124.17",
+    "125.2-125.9"
+   ],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read about Mike’s favourite holiday. Was he happy at Christmas last year?",
+     "kind": "short",
+     "options": [],
+     "a": "Yes, he was.",
+     "accept": [
+      "Yes. He was very happy.",
+      "Yes, he was happy."
+     ],
+     "why": "At the end of the story Mike says he was so happy.",
+     "review": ""
+    }
+   ],
+   "id": "B04p124l010s1",
+   "part_estimate": 1,
+   "pdf": 124
+  },
+  {
+   "ref": [
+    "124.2-124.3"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Speak to your classmate: What do you usually have for Christmas dinner?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer depends on the learner’s usual Christmas dinner.",
+     "review": "Open speaking task. Check that the learner names food they usually have for Christmas dinner."
+    }
+   ],
+   "id": "B04p124l002s1",
+   "part_estimate": 1,
+   "pdf": 124
+  },
+  {
+   "ref": [
+    "124.4-124.5"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play the “Last sentence” game in pairs. Answer: How do you celebrate Christmas and New Year in your family?",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners describe personal family traditions for Christmas and New Year.",
+     "review": "Open pair discussion. Check that the learner describes at least one family celebration activity."
+    }
+   ],
+   "id": "B04p124l004s1",
+   "part_estimate": 1,
+   "pdf": 124
+  },
+  {
+   "ref": [
+    "124.6-124.8"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write six to eight sentences about celebrating Christmas or New Year in your family.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is personal writing with multiple possible answers.",
+     "review": "Open writing task. Check that the learner writes six to eight sentences about family celebrations."
+    }
+   ],
+   "id": "B04p124l006s1",
+   "part_estimate": 1,
+   "pdf": 124
+  },
+  {
+   "ref": [
+    "125.10-125.15"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "124.13-124.17",
+    "125.2-125.9"
+   ],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Where does Mike usually celebrate Christmas?",
+     "kind": "short",
+     "options": [],
+     "a": "In the mountains.",
+     "accept": [
+      "At Auntie Polly’s house in the mountains."
+     ],
+     "why": "Mike says his family usually celebrates Christmas in the mountains, where Auntie Polly lives.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Where did he celebrate last Christmas?",
+     "kind": "short",
+     "options": [],
+     "a": "In the mountains, at Auntie Polly’s house.",
+     "accept": [
+      "In the mountains.",
+      "At his aunt’s house in the mountains."
+     ],
+     "why": "Last winter Mike’s family went to the mountains as usual and stayed at Auntie Polly’s house.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "What was the weather like?",
+     "kind": "short",
+     "options": [],
+     "a": "It was cold but sunny.",
+     "accept": [
+      "Cold and sunny."
+     ],
+     "why": "The story says the weather was fine, cold but sunny.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "What did Mike do?",
+     "kind": "short",
+     "options": [],
+     "a": "He played snowballs, made a snowman, helped decorate the house, pulled crackers and read funny jokes.",
+     "accept": [
+      "He played snowballs and made a snowman.",
+      "He helped decorate the house and pulled crackers."
+     ],
+     "why": "These activities are described in the story across pages 124–125.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "How did they decorate the house?",
+     "kind": "short",
+     "options": [],
+     "a": "With candles and lights.",
+     "accept": [
+      "They decorated it with candles and lights."
+     ],
+     "why": "Mike says he helped his mum and aunt decorate the house with candles and lights.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "When did they have Christmas dinner?",
+     "kind": "short",
+     "options": [],
+     "a": "In the evening.",
+     "accept": [
+      "They had it in the evening."
+     ],
+     "why": "The story says they had Christmas dinner in the evening.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "What did they eat?",
+     "kind": "short",
+     "options": [],
+     "a": "Roast turkey and Christmas pudding.",
+     "accept": [
+      "Traditional roast turkey and Christmas pudding."
+     ],
+     "why": "The text names roast turkey and Christmas pudding for their dinner.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Why was Mike happy?",
+     "kind": "short",
+     "options": [],
+     "a": "Aunt Polly gave him a ticket for a football match.",
+     "accept": [
+      "He got a football match ticket from Aunt Polly.",
+      "Because he got a ticket for Manchester United–Real Madrid."
+     ],
+     "why": "Mike says he was happy when Aunt Polly gave him a ticket for the Manchester United–Real Madrid match.",
+     "review": ""
+    }
+   ],
+   "id": "B04p125l010s1",
+   "part_estimate": 1,
+   "pdf": 125
+  },
+  {
+   "ref": [
+    "125.16-125.17"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Speak to your classmate. Ask and answer questions about your last Christmas or New Year’s Day.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners ask and answer about their own past holiday experiences.",
+     "review": "Open pair task. Check that both learners ask and answer relevant questions about a past Christmas or New Year’s Day."
+    }
+   ],
+   "id": "B04p125l016s1",
+   "part_estimate": 1,
+   "pdf": 125
+  },
+  {
+   "ref": [
+    "125.18-125.20"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "126.7-126.15"
+   ],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 125,
+     "label": "Picture cues for completing Rotty and Moldy’s Christmas story",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the story about Rotty and Moldy’s Christmas.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story completion depends on picture cues that are absent from the text extract.",
+     "review": "The picture cues are missing. Check the page image before completing the story."
+    }
+   ],
+   "id": "B04p125l018s1",
+   "part_estimate": 1,
+   "pdf": 125
+  },
+  {
+   "ref": [
+    "125.18-125.20"
+   ],
+   "slot": 2,
+   "number": "2a",
+   "shared": [
+    "126.7-126.15"
+   ],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "What present did Rotty and Moldy get? Why?",
+     "kind": "short",
+     "options": [],
+     "a": "They got a piece of coal because they were naughty.",
+     "accept": [
+      "A piece of coal, because they were naughty.",
+      "They got coal from Santa for being naughty."
+     ],
+     "why": "The printed note says that naughty children get a piece of coal from Santa Claus.",
+     "review": ""
+    }
+   ],
+   "id": "B04p125l018s2",
+   "part_estimate": 1,
+   "pdf": 125
+  },
+  {
+   "ref": [
+    "126.2-126.3"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 126,
+     "label": "Recording of Rotty and Moldy’s Christmas story",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the story and compare it with yours.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The comparison depends on an unavailable recording and on the learner’s own story.",
+     "review": "The recording is unavailable. Check the audio for the story details; the comparison itself is personal."
+    }
+   ],
+   "id": "B04p126l002s1",
+   "part_estimate": 1,
+   "pdf": 126
+  },
+  {
+   "ref": [
+    "126.4-126.6",
+    "126.22-126.30"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "126.7-126.21",
+    "127.17-127.23"
+   ],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Complete: We decorated … .",
+     "kind": "short",
+     "options": [],
+     "a": "a cactus",
+     "accept": [
+      "a cactus."
+     ],
+     "why": "The word bank says the Tree Monsters find and decorate a cactus.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Complete: We found … .",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extract does not show which word or phrase completes this gap.",
+     "review": "Check the full story or recording to identify what they found."
+    },
+    {
+     "label": "3",
+     "q": "Complete: Moldy sang … .",
+     "kind": "short",
+     "options": [],
+     "a": "carols",
+     "accept": [
+      "Christmas carols."
+     ],
+     "why": "The word bank includes “sing carols.”",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Complete: We wrote and sent … .",
+     "kind": "short",
+     "options": [],
+     "a": "a letter to Santa",
+     "accept": [
+      "a letter to Santa Claus."
+     ],
+     "why": "The word bank says to write and send a letter to Santa.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Complete: We got … .",
+     "kind": "short",
+     "options": [],
+     "a": "a present",
+     "accept": [
+      "a gift."
+     ],
+     "why": "The word bank includes “get a present.”",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Complete: We opened … .",
+     "kind": "short",
+     "options": [],
+     "a": "the box",
+     "accept": [
+      "a box."
+     ],
+     "why": "The word bank includes “open the box.”",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Complete: We saw … .",
+     "kind": "short",
+     "options": [],
+     "a": "a big spider and a piece of coal",
+     "accept": [
+      "a spider and a piece of coal."
+     ],
+     "why": "The word bank gives the phrase “see a big spider and a piece of coal.”",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "Complete: It was scary, so we … .",
+     "kind": "short",
+     "options": [],
+     "a": "ran away",
+     "accept": [
+      "ran and ran."
+     ],
+     "why": "The word bank says the Tree Monsters see a big spider and a piece of coal and run away.",
+     "review": ""
+    },
+    {
+     "label": "9",
+     "q": "Complete: We ran and ran and saw a … in a garden.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The noun is not identified by the text extract or word bank in this sentence.",
+     "review": "Check the full story or recording to identify what they saw in the garden."
+    },
+    {
+     "label": "10",
+     "q": "Complete: It was beautiful with lights, … and … .",
+     "kind": "short",
+     "options": [],
+     "a": "tinsel and ornaments",
+     "accept": [
+      "ornaments and tinsel."
+     ],
+     "why": "The Christmas decoration vocabulary on page 120 names tinsel and ornaments, alongside lights.",
+     "review": ""
+    },
+    {
+     "label": "11",
+     "q": "Complete: We saw mince pies. We … because we were hungry.",
+     "kind": "short",
+     "options": [],
+     "a": "ate them",
+     "accept": [
+      "ate the mince pies."
+     ],
+     "why": "The sentence says they saw mince pies and gives hunger as the reason for their next action.",
+     "review": ""
+    },
+    {
+     "label": "12",
+     "q": "Complete: Then we looked in the window and we … .",
+     "kind": "short",
+     "options": [],
+     "a": "saw an adventure film",
+     "accept": [
+      "saw that an adventure film was on."
+     ],
+     "why": "The next printed sentence says an adventure film was on and they watched it.",
+     "review": ""
+    },
+    {
+     "label": "13",
+     "q": "Complete: Merry Christmas to all our friends and … .",
+     "kind": "short",
+     "options": [],
+     "a": "relatives",
+     "accept": [
+      "family."
+     ],
+     "why": "The book uses “friends and relatives” for people receiving holiday greetings.",
+     "review": ""
+    }
+   ],
+   "id": "B04p126l004s1",
+   "part_estimate": 1,
+   "pdf": 126
+  },
+  {
+   "ref": [
+    "126.4-126.6",
+    "126.22-126.30"
+   ],
+   "slot": 2,
+   "number": "2c",
+   "shared": [
+    "126.7-126.21",
+    "127.17-127.23"
+   ],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 126,
+     "label": "Recording to check the completed Tree Monsters’ Christmas letter",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and check the completed letter about the Tree Monsters’ Christmas.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Checking the completed letter requires the recording.",
+     "review": "The recording is unavailable. Check it before confirming the story gaps."
+    }
+   ],
+   "id": "B04p126l004s2",
+   "part_estimate": 1,
+   "pdf": 126
+  },
+  {
+   "ref": [
+    "127.2-127.3"
+   ],
+   "slot": 1,
+   "number": "2d",
+   "shared": [],
+   "section": "Lesson 6. Last Christmas",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write the Tree Monsters’ letter.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a creative writing task based on the Tree Monsters’ Christmas story.",
+     "review": "Open writing task. Check that the letter follows the story and gives a clear account of the Tree Monsters’ Christmas."
+    }
+   ],
+   "id": "B04p127l002s1",
+   "part_estimate": 1,
+   "pdf": 127
+  },
+  {
+   "ref": [
+    "127.5-127.7"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "127.9-127.23",
+    "128.2-128.23"
+   ],
+   "section": "Lesson 7. The third pearl",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "The children are at the supermarket. Listen and answer: Where did they find the third pearl?",
+     "kind": "short",
+     "options": [],
+     "a": "At the supermarket, while the Tree Monsters were pulling Santa’s crackers.",
+     "accept": [
+      "At the supermarket.",
+      "When they pulled the crackers from Santa’s bag."
+     ],
+     "why": "The introduction places the children at the supermarket, and the dialogue shows the pearl being found while the Tree Monsters pull the crackers.",
+     "review": ""
+    }
+   ],
+   "id": "B04p127l005s1",
+   "part_estimate": 1,
+   "pdf": 127
+  },
+  {
+   "ref": [
+    "128.24-128.28"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "127.9-127.23",
+    "128.2-128.23"
+   ],
+   "section": "Lesson 7. The third pearl",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Read the story and say if this sentence is true or false: The children went to the Christmas party.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "The story places the children at the supermarket.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Read the story and say if this sentence is true or false: The Tree Monsters caught Santa.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The extract says they planned to catch Santa but does not clearly say whether they did.",
+     "review": "Check the complete story to confirm whether the Tree Monsters caught Santa."
+    },
+    {
+     "label": "3",
+     "q": "Read the story and say if this sentence is true or false: The Tree Monsters stole Santa’s food.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "In the letter, the Tree Monsters say that they ate the mince pies because they were hungry.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Read the story and say if this sentence is true or false: The pearl was in an ornament.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": null,
+     "accept": [],
+     "why": "The text says the pearl appears while the Tree Monsters pull crackers, but does not state whether it was in an ornament.",
+     "review": "Check the complete story or recording to confirm where the pearl was found."
+    },
+    {
+     "label": "5",
+     "q": "Read the story and say if this sentence is true or false: There were eight crackers in Santa’s bag.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "accept": [],
+     "why": "Moldy counts ten crackers in Santa’s bag.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Read the story and say if this sentence is true or false: Elfin caught the magic pearl.",
+     "kind": "single",
+     "options": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "accept": [],
+     "why": "Elfin says, “I’ve got it!” after Liz points out the pearl.",
+     "review": ""
+    }
+   ],
+   "id": "B04p128l024s1",
+   "part_estimate": 1,
+   "pdf": 128
+  }
+ ]
+}
