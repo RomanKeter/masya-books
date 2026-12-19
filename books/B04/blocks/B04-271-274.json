@@ -1,0 +1,486 @@
+{
+ "batch": "B04-271-274",
+ "pages": {
+  "271": [
+   "tasks",
+   117,
+   "text",
+   "4b — написать историю о Rotty и Moldy; 1a — напечатанный рассказ Барона продолжается на странице 272."
+  ],
+  "272": [
+   "tasks",
+   118,
+   "text",
+   "1b–1c зависят от отсутствующих картинок; 1d — шесть вопросов с вариантами по печатному рассказу."
+  ],
+  "273": [
+   "tasks",
+   119,
+   "text",
+   "2a зависит от картинок; 2b — продолжить рассказ по фразам; 2c — аудио для сравнения отсутствует."
+  ],
+  "274": [
+   "tasks",
+   120,
+   "text",
+   "3a–3b — придумать и написать историю о путешествии; 1a — сопоставить вопросы с ответами интервью."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "271.2-271.3"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "270.40-270.45"
+   ],
+   "section": "Lesson 4. Invite your friend on a trip",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write the story about Rotty and Moldy, using the story prompts.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story should connect the supplied events into a plausible sequence.",
+     "review": "Creative writing; accept different coherent versions using the prompt events and suitable past-tense forms."
+    }
+   ],
+   "id": "B04p271l002s1",
+   "part_estimate": 2,
+   "pdf": 271
+  },
+  {
+   "ref": [
+    "271.5-271.16",
+    "272.2-272.7"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 5. The Adventures of Baron Munchausen",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the Baron’s story about travelling to India. Do you believe him? Give a reason.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The story describes an encounter with a whale and the Baron’s escape.",
+     "review": "Personal response to a tall tale; accept either opinion with a relevant reason. The printed story is available; audio playback is not represented."
+    }
+   ],
+   "id": "B04p271l005s1",
+   "part_estimate": 2,
+   "pdf": 271
+  },
+  {
+   "ref": [
+    "272.8-272.9"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 5. The Adventures of Baron Munchausen",
+   "topic": "",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 272,
+     "label": "pictures for the Baron’s whale story",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the story again and put the pictures in the right order.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The picture sequence is needed to order the story events.",
+     "review": "The pictures are absent from TURN; inspect the printed page before ordering them."
+    }
+   ],
+   "id": "B04p272l008s1",
+   "part_estimate": 2,
+   "pdf": 272
+  },
+  {
+   "ref": [
+    "272.10-272.11"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [],
+   "section": "Lesson 5. The Adventures of Baron Munchausen",
+   "topic": "",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 272,
+     "label": "pictures and sentences for exercise 1c",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the sentences about the pictures.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The extracted text has the instruction but not the sentences or pictures it refers to.",
+     "review": "Check the printed page for the full sentences and picture references."
+    }
+   ],
+   "id": "B04p272l010s1",
+   "part_estimate": 2,
+   "pdf": 272
+  },
+  {
+   "ref": [
+    "272.12-272.25",
+    "273.2-273.12"
+   ],
+   "slot": 1,
+   "number": "1d",
+   "shared": [],
+   "section": "Lesson 5. The Adventures of Baron Munchausen",
+   "topic": "country_places",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "The Baron travelled to …",
+     "kind": "single",
+     "options": [
+      "Europe",
+      "Asia",
+      "Africa"
+     ],
+     "a": "Asia",
+     "accept": [],
+     "why": "India is in Asia.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "The weather was …",
+     "kind": "single",
+     "options": [
+      "wet",
+      "hot",
+      "cold"
+     ],
+     "a": "hot",
+     "accept": [],
+     "why": "The story says the weather was very hot.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "The Baron swam to the …",
+     "kind": "single",
+     "options": [
+      "island",
+      "guitar",
+      "whale"
+     ],
+     "a": "island",
+     "accept": [],
+     "why": "The Baron swam to a small island.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "The whale …",
+     "kind": "single",
+     "options": [
+      "played the guitar",
+      "started singing",
+      "ate the baron"
+     ],
+     "a": "ate the baron",
+     "accept": [],
+     "why": "The whale swallowed the Baron, who was in its stomach.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "The whale had …",
+     "kind": "single",
+     "options": [
+      "toothache",
+      "earache",
+      "a stomach ache"
+     ],
+     "a": "a stomach ache",
+     "accept": [],
+     "why": "The whale develops a stomach ache after the Baron plays and sings.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "The Baron went back to the ship on …",
+     "kind": "single",
+     "options": [
+      "his guitar",
+      "his boots",
+      "his jacket"
+     ],
+     "a": "his guitar",
+     "accept": [],
+     "why": "The Baron sits on his guitar to return to the ship.",
+     "review": ""
+    }
+   ],
+   "id": "B04p272l012s1",
+   "part_estimate": 2,
+   "pdf": 272
+  },
+  {
+   "ref": [
+    "273.13-273.24"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [],
+   "section": "Lesson 5. The Adventures of Baron Munchausen",
+   "topic": "",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 273,
+     "label": "pictures for the end of the Baron’s story",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Match the pictures with the five phrases that continue the story.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The phrases are printed but the pictures are not available.",
+     "review": "The pictures are absent from TURN; verify the phrase-to-picture matches in the printed book."
+    }
+   ],
+   "id": "B04p273l013s1",
+   "part_estimate": 2,
+   "pdf": 273
+  },
+  {
+   "ref": [
+    "273.25-273.26"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "273.15-273.24"
+   ],
+   "section": "Lesson 5. The Adventures of Baron Munchausen",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 273,
+     "label": "pictures for the story ending",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Use the phrases to finish the Baron’s story.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner uses the supplied phrases to write a coherent ending.",
+     "review": "Open creative writing; accept different coherent endings using the supplied phrases."
+    }
+   ],
+   "id": "B04p273l025s1",
+   "part_estimate": 2,
+   "pdf": 273
+  },
+  {
+   "ref": [
+    "273.27-273.28"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [],
+   "section": "Lesson 5. The Adventures of Baron Munchausen",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 273,
+     "label": "Baron’s story ending",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the Baron and compare his story with yours.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task depends on an audio version of the story ending.",
+     "review": "No recording or confirmed transcript is available for this comparison."
+    }
+   ],
+   "id": "B04p273l027s1",
+   "part_estimate": 2,
+   "pdf": 273
+  },
+  {
+   "ref": [
+    "274.2-274.2"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 5. The Adventures of Baron Munchausen",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make up a story about travelling. Will your friends believe you?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner creates a travel story and considers whether it sounds believable.",
+     "review": "Creative writing or storytelling; accept plausible or deliberately exaggerated stories and a reasoned opinion."
+    }
+   ],
+   "id": "B04p274l002s1",
+   "part_estimate": 2,
+   "pdf": 274
+  },
+  {
+   "ref": [
+    "274.3-274.4"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [],
+   "section": "Lesson 5. The Adventures of Baron Munchausen",
+   "topic": "irregular_past",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write your story about travelling.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The writing should tell a coherent travel story.",
+     "review": "Open writing; assess clear sequencing and understandable past-tense narration."
+    }
+   ],
+   "id": "B04p274l003s1",
+   "part_estimate": 2,
+   "pdf": 274
+  },
+  {
+   "ref": [
+    "274.5-274.19",
+    "274.20-274.38"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "274.8-274.19"
+   ],
+   "section": "Lesson 6. Interview about a trip",
+   "topic": "past_wh_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "The reporter asks when the Baron went to Africa. Which question A–F completes that interview turn?",
+     "kind": "short",
+     "options": [],
+     "a": "B",
+     "accept": [],
+     "why": "The answer in the interview responds to “When did you go there?”.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "The reporter asks how the Baron travelled. Which question A–F completes that interview turn?",
+     "kind": "short",
+     "options": [],
+     "a": "A",
+     "accept": [],
+     "why": "The answer in the interview responds to “How did you go there?”.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "The reporter asks who travelled with the Baron. Which question A–F completes that interview turn?",
+     "kind": "short",
+     "options": [],
+     "a": "D",
+     "accept": [],
+     "why": "The answer in the interview responds to “Who did you go there with?”.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "The reporter asks what the Baron saw. Which question A–F completes that interview turn?",
+     "kind": "short",
+     "options": [],
+     "a": "E",
+     "accept": [],
+     "why": "The answer in the interview responds to “What did you see there?”.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "The reporter asks what the Baron ate. Which question A–F completes that interview turn?",
+     "kind": "short",
+     "options": [],
+     "a": "F",
+     "accept": [],
+     "why": "The answer in the interview responds to “What did you eat?”.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "The reporter asks whether the Baron liked the trip. Which question A–F completes that interview turn?",
+     "kind": "short",
+     "options": [],
+     "a": "C",
+     "accept": [],
+     "why": "The answer in the interview responds to “Did you like your trip?”.",
+     "review": ""
+    }
+   ],
+   "id": "B04p274l005s1",
+   "part_estimate": 2,
+   "pdf": 274
+  }
+ ]
+}
