@@ -1,0 +1,413 @@
+{
+ "batch": "B04-102-105",
+ "pages": {
+  "102": [
+   "review",
+   97,
+   "text",
+   "2b — парное обсуждение; 2c использует неразборчивую таблицу упражнения 1a; 3a — открытый классный опрос."
+  ],
+  "103": [
+   "tasks",
+   98,
+   "text",
+   "3b–3c используют результаты опросов учащихся; 4 — письменный проект по этим результатам."
+  ],
+  "104": [
+   "review",
+   99,
+   "text",
+   "5 — практическое задание с фотографиями; 1a продолжается на странице 105."
+  ],
+  "105": [
+   "review",
+   100,
+   "text",
+   "1a — продолжение викторины; 1b требует аудиозапись викторины, которой нет в текстовом извлечении."
+  ]
+ },
+ "topics": [],
+ "items": [
+  {
+   "ref": [
+    "102.6-102.13"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [],
+   "section": "Lesson 8. Project “TV survey. Popular TV programmes and films”",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs. Speak about the TV programmes you both love, like, don’t mind or hate. Use the example dialogue as a model.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners compare personal preferences and give reasons.",
+     "review": "Open pair discussion. Check that both partners express preferences and respond to each other."
+    }
+   ],
+   "id": "B04p102l006s1",
+   "part_estimate": 1,
+   "pdf": 102
+  },
+  {
+   "ref": [
+    "102.14-102.19"
+   ],
+   "slot": 1,
+   "number": "2c",
+   "shared": [
+    "101.6-101.22"
+   ],
+   "section": "Lesson 8. Project “TV survey. Popular TV programmes and films”",
+   "topic": "tv_programmes",
+   "assets": [
+    {
+     "type": "table",
+     "page": 101,
+     "label": "TV programmes survey chart to copy and fill",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Copy the chart from exercise 1a. Tell classmates which types of TV programmes you both like and why. Listen to classmates’ reports and fill in the chart.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The activity requires the chart structure and learner reports.",
+     "review": "The printed chart layout from exercise 1a is unavailable, and class reports are not present. Check the chart and classroom data before assessing the completed table."
+    }
+   ],
+   "id": "B04p102l014s1",
+   "part_estimate": 1,
+   "pdf": 102
+  },
+  {
+   "ref": [
+    "102.20-102.35"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 8. Project “TV survey. Popular TV programmes and films”",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Have a class survey about films on TV. Choose one film type, write a question about it, ask everyone in the class and record one tick for each positive answer.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The result depends on answers collected from the learner’s class.",
+     "review": "Class survey. Check that the question is about one listed film type and that positive answers are recorded."
+    }
+   ],
+   "id": "B04p102l020s1",
+   "part_estimate": 1,
+   "pdf": 102
+  },
+  {
+   "ref": [
+    "103.2-103.6"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "102.20-102.35"
+   ],
+   "section": "Lesson 8. Project “TV survey. Popular TV programmes and films”",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Make a chart like the one in exercise 1a. Count the ticks from your film survey and report the results to the class.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner reports counts from their own class survey.",
+     "review": "Open practical task. Check that the chart matches the collected responses and the reported counts."
+    }
+   ],
+   "id": "B04p103l002s1",
+   "part_estimate": 1,
+   "pdf": 103
+  },
+  {
+   "ref": [
+    "103.7-103.8"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [
+    "103.2-103.6"
+   ],
+   "section": "Lesson 8. Project “TV survey. Popular TV programmes and films”",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to all classmates’ reports and fill in the chart. Identify the most and least popular films.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The results depend on the class reports and completed chart.",
+     "review": "Open listening and data task. Check that the chart reflects the reports and that the most and least popular types follow from the totals."
+    }
+   ],
+   "id": "B04p103l007s1",
+   "part_estimate": 1,
+   "pdf": 103
+  },
+  {
+   "ref": [
+    "103.9-103.30"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "102.14-102.19",
+    "103.2-103.8",
+    "103.17-103.30"
+   ],
+   "section": "Lesson 8. Project “TV survey. Popular TV programmes and films”",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "In a group of three or four, use your charts and the explanation of the TV chart to write about the most popular types of TV programmes and films in your class.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The report depends on data collected by the group.",
+     "review": "Open group project. Check that the conclusions follow from the group’s programme and film survey charts."
+    },
+    {
+     "label": "2",
+     "q": "Individually write about your favourite types of TV programmes and films.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The response expresses personal preferences and may use the model as a guide.",
+     "review": "Open writing task. Check that the learner describes favourite programme and film types and supports the choices with relevant details."
+    }
+   ],
+   "id": "B04p103l009s1",
+   "part_estimate": 1,
+   "pdf": 103
+  },
+  {
+   "ref": [
+    "104.6-104.8"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [],
+   "section": "Lesson 8. Project “TV survey. Popular TV programmes and films”",
+   "topic": "tv_programmes",
+   "assets": [
+    {
+     "type": "photo",
+     "page": 104,
+     "label": "Photos of the learner’s favourite TV programmes and films",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Find photos of your favourite TV programmes and films. Add them to your surveys.",
+     "kind": "practical",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner adds photos to the survey project.",
+     "review": "Practical project step. Check that the selected photos illustrate the learner’s favourite programmes or films and are added to the surveys."
+    }
+   ],
+   "id": "B04p104l006s1",
+   "part_estimate": 1,
+   "pdf": 104
+  },
+  {
+   "ref": [
+    "104.10-104.19",
+    "105.2-105.25"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 9. The second pearl",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Who made the first cartoon about Mickey Mouse?",
+     "kind": "single",
+     "options": [
+      "Walt Disney",
+      "Michael Jackson",
+      "Andy Pandy"
+     ],
+     "a": "Walt Disney",
+     "accept": [],
+     "why": "Walt Disney is the correct choice among the three listed options.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Where is Disneyland?",
+     "kind": "single",
+     "options": [
+      "In Britain",
+      "In the USA",
+      "In Belarus"
+     ],
+     "a": "In the USA",
+     "accept": [],
+     "why": "The quiz’s correct choice is In the USA.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "The cartoon about Mowgli is called …",
+     "kind": "single",
+     "options": [
+      "The Jungle Book",
+      "The Jungle Boy",
+      "The Jungle Story"
+     ],
+     "a": "The Jungle Book",
+     "accept": [],
+     "why": "The correct title is The Jungle Book.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Jurassic Park is …",
+     "kind": "single",
+     "options": [
+      "a comedy",
+      "a detective film",
+      "a horror film"
+     ],
+     "a": "a horror film",
+     "accept": [],
+     "why": "The quiz identifies Jurassic Park as a horror film.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "The cartoon about black-and-white puppies is called …",
+     "kind": "single",
+     "options": [
+      "100 Dalmatians",
+      "101 Dalmatians",
+      "104 Dalmatians"
+     ],
+     "a": "101 Dalmatians",
+     "accept": [],
+     "why": "The correct title is 101 Dalmatians.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "What colour is Shrek?",
+     "kind": "single",
+     "options": [
+      "Blue",
+      "Grey",
+      "Green"
+     ],
+     "a": "Green",
+     "accept": [],
+     "why": "Shrek is green.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Who was Simba?",
+     "kind": "single",
+     "options": [
+      "A lion",
+      "An elephant",
+      "A tiger"
+     ],
+     "a": "A lion",
+     "accept": [],
+     "why": "Simba is a lion.",
+     "review": ""
+    },
+    {
+     "label": "8",
+     "q": "What’s the name of Winnie-the-Pooh’s friend?",
+     "kind": "single",
+     "options": [
+      "Robinson Christopher",
+      "Christopher Robin",
+      "Harry Potter"
+     ],
+     "a": "Christopher Robin",
+     "accept": [],
+     "why": "Winnie-the-Pooh’s friend is Christopher Robin.",
+     "review": ""
+    }
+   ],
+   "id": "B04p104l010s1",
+   "part_estimate": 1,
+   "pdf": 104
+  },
+  {
+   "ref": [
+    "105.26-105.27"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "104.10-104.19",
+    "105.2-105.25"
+   ],
+   "section": "Lesson 9. The second pearl",
+   "topic": "film_types",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 105,
+     "label": "Superquiz recording with the answers to exercise 1a",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to the quiz-show recording and check your answers to exercise 1a.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Checking requires comparing answers with the quiz-show recording.",
+     "review": "The recording is not present in the text extract. Check the audio before confirming whether the answers were correct."
+    }
+   ],
+   "id": "B04p105l026s1",
+   "part_estimate": 1,
+   "pdf": 105
+  }
+ ]
+}
