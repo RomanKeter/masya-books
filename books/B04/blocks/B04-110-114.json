@@ -1,0 +1,554 @@
+{
+ "batch": "B04-110-114",
+ "pages": {
+  "110": [
+   "review",
+   105,
+   "text",
+   "3 — сопоставление по истории мультфильмов; 4a–4b — личный рассказ; после раздела Lesson 11 также есть проектные задания 1–2."
+  ],
+  "111": [
+   "review",
+   106,
+   "text",
+   "1a просит узнавать специальные дни по отсутствующим картинкам; названия перечислены на странице 112."
+  ],
+  "112": [
+   "review",
+   107,
+   "text",
+   "1b–1d требуют сравнения праздников и дат в двух странах; 2a зависит от отсутствующего видео/аудио."
+  ],
+  "113": [
+   "review",
+   108,
+   "text",
+   "1 — picture dictionary выражений к праздникам, отражён в теме; 2b–3 — открытые задания."
+  ],
+  "114": [
+   "review",
+   109,
+   "text",
+   "2a — парный опрос предпочтений по семи вопросам; грамматика like + V-ing отражена в теме."
+  ]
+ },
+ "topics": [
+  {
+   "key": "special_days",
+   "page": 112,
+   "lang": "en",
+   "title": "Special days",
+   "term": "special day",
+   "definition": "A named day that people celebrate for a cultural, religious or historical reason.",
+   "brief": "The book lists days such as New Year, Valentine’s Day, April Fool’s Day, Easter, Victory Day, Independence Day, Halloween and Christmas. Some dates depend on country or tradition.",
+   "detail": "A fixed-date celebration such as New Year’s Day happens on the same calendar date each year. Easter can fall on different dates, and Christmas may be celebrated on different dates in different traditions. Don’t assume that every special day is a public holiday; check the country and the edition being discussed.",
+   "hint": "Is the day connected with a tradition, a historical event or a yearly celebration?",
+   "hint2": "Check the country and the calendar date; some days are celebrated differently in different places.",
+   "guide": "Name the special day, identify the country or tradition, then check its date and whether it is a public holiday in that context."
+  },
+  {
+   "key": "holiday_activities",
+   "page": 113,
+   "lang": "en",
+   "title": "Celebrating holidays",
+   "term": "holiday activity",
+   "definition": "Something people do to celebrate a special day, such as sending cards, giving presents or watching a parade.",
+   "brief": "People celebrate in different ways: they may invite friends, decorate a room, paint eggs, light candles or watch fireworks.",
+   "detail": "For example, someone might send a card for Valentine’s Day or paint eggs at Easter. A parade or fireworks are things people watch; presents are things they give or get. Don’t confuse the action with the object: people light candles, but they get presents.",
+   "hint": "What action do people do, and what object or event does it involve?",
+   "hint2": "Choose a verb that fits the activity: send cards, paint eggs, watch a parade or give presents.",
+   "guide": "Name the holiday, choose an activity that fits it, and form a complete phrase with the correct verb and object."
+  },
+  {
+   "key": "like_gerund",
+   "page": 114,
+   "lang": "en",
+   "title": "Talking about activities you like",
+   "term": "like + V-ing",
+   "definition": "Use a verb ending in -ing after like when saying that you enjoy an activity.",
+   "brief": "Say “I like sending cards” or “Do you like painting eggs?” Use the -ing form for the activity.",
+   "detail": "If you enjoy the activity of giving presents, say “I like giving presents.” The verb after like takes -ing. Don’t say “I like give presents” in this pattern; check that the action word ends in -ing.",
+   "hint": "Are you naming an activity after like?",
+   "hint2": "Add -ing to the action word: give becomes giving, send becomes sending.",
+   "guide": "Find like, then use the -ing form for the activity. Reread the sentence to make sure the activity is clear."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "110.2-110.3",
+    "110.12-110.47"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "109.4-109.16",
+    "109.17-109.22"
+   ],
+   "section": "Lesson 10. The history of cartoons",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "2",
+     "q": "Match “Gertie the Dinosaur” with the correct sentence ending.",
+     "kind": "short",
+     "options": [],
+     "a": "was the first cartoon character",
+     "accept": [
+      "F"
+     ],
+     "why": "The history text identifies Gertie as the first cartoon character.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Match “Felix the Cat” with the correct sentence ending.",
+     "kind": "short",
+     "options": [],
+     "a": "was the first cartoon series",
+     "accept": [
+      "C"
+     ],
+     "why": "The text says Felix the Cat was the first cartoon series.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "Match “Mickey Mouse” with the correct sentence ending.",
+     "kind": "short",
+     "options": [],
+     "a": "became the most popular cartoon character in the world",
+     "accept": [
+      "A"
+     ],
+     "why": "The text says cartoons with Mickey and Minnie became hits; the matching option describes Mickey’s popularity.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "Match “Disney” with the correct sentence ending.",
+     "kind": "short",
+     "options": [],
+     "a": "made the first cartoons with sound",
+     "accept": [
+      "G"
+     ],
+     "why": "The history text says Disney was first to make cartoons with sound.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "Match “Snow White and the Seven Dwarfs” with the correct sentence ending.",
+     "kind": "short",
+     "options": [],
+     "a": "was the first long cartoon",
+     "accept": [
+      "B"
+     ],
+     "why": "The text says it was the first long cartoon.",
+     "review": ""
+    },
+    {
+     "label": "7",
+     "q": "Match “Toy Story” with the correct sentence ending.",
+     "kind": "short",
+     "options": [],
+     "a": "was the first computer cartoon",
+     "accept": [
+      "D"
+     ],
+     "why": "The history text identifies Toy Story as the first computer cartoon.",
+     "review": ""
+    }
+   ],
+   "id": "B04p110l002s1",
+   "part_estimate": 1,
+   "pdf": 110
+  },
+  {
+   "ref": [
+    "110.4-110.6"
+   ],
+   "slot": 1,
+   "number": "4a–4b",
+   "shared": [],
+   "section": "Lesson 10. The history of cartoons",
+   "topic": "film_types",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say who your favourite cartoon character is and why you like him or her. Then write about your favourite cartoon character.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner chooses a character and explains a personal preference in speech and writing.",
+     "review": "Open speaking and writing task. Check that the learner names a character and gives a relevant reason."
+    }
+   ],
+   "id": "B04p110l004s1",
+   "part_estimate": 1,
+   "pdf": 110
+  },
+  {
+   "ref": [
+    "110.7-110.11"
+   ],
+   "slot": 1,
+   "number": "1",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Present your group’s survey and your individual opinion about your favourite TV programmes and films.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner presents group survey findings and a personal opinion.",
+     "review": "Open presentation. Check that both the group survey and individual opinion are included."
+    }
+   ],
+   "id": "B04p110l007s1",
+   "part_estimate": 1,
+   "pdf": 110
+  },
+  {
+   "ref": [
+    "110.7-110.11"
+   ],
+   "slot": 2,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 11. Project presentation",
+   "topic": "tv_programmes",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to everyone’s presentation and choose the best survey and an opinion close to yours.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The choice is based on class presentations and the learner’s own opinion.",
+     "review": "Open class listening task. Check that the learner chooses a survey and explains which opinion is similar to their own."
+    }
+   ],
+   "id": "B04p110l007s2",
+   "part_estimate": 1,
+   "pdf": 110
+  },
+  {
+   "ref": [
+    "111.3-111.7",
+    "112.2-112.5"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 1. Happy holidays!",
+   "topic": "special_days",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 111,
+     "label": "Pictures of special days to identify",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the pictures, read the names of the special days and guess which day each picture shows.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The task requires identifying special days from pictures.",
+     "review": "The pictures are absent from the text extract. Check the images before mapping them to the names."
+    }
+   ],
+   "id": "B04p111l003s1",
+   "part_estimate": 1,
+   "pdf": 111
+  },
+  {
+   "ref": [
+    "112.6-112.6"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "112.2-112.5"
+   ],
+   "section": "Lesson 1. Happy holidays!",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Which of the listed special days do people celebrate in Britain? Which do they celebrate in Belarus?",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer compares celebrations in two countries and may depend on the textbook’s historical context.",
+     "review": "Check the intended country-specific answers for this edition before marking the comparison."
+    }
+   ],
+   "id": "B04p112l006s1",
+   "part_estimate": 1,
+   "pdf": 112
+  },
+  {
+   "ref": [
+    "112.7-112.10"
+   ],
+   "slot": 1,
+   "number": "1c",
+   "shared": [
+    "112.2-112.5",
+    "112.18-112.30"
+   ],
+   "section": "Lesson 1. Happy holidays!",
+   "topic": "special_days",
+   "assets": [
+    {
+     "type": "table",
+     "page": 112,
+     "label": "Special days and date prompts for Britain and Belarus",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say when the listed special days are celebrated in Britain and Belarus. The model says Belarus celebrates Independence Day on 3rd July.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The date prompts and holiday names are not aligned in the text extract, and some holidays vary by tradition or year.",
+     "review": "Check the printed layout and intended country/date matches before supplying the full set."
+    }
+   ],
+   "id": "B04p112l007s1",
+   "part_estimate": 1,
+   "pdf": 112
+  },
+  {
+   "ref": [
+    "112.11-112.11"
+   ],
+   "slot": 1,
+   "number": "1d",
+   "shared": [
+    "112.2-112.5"
+   ],
+   "section": "Lesson 1. Happy holidays!",
+   "topic": "special_days",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Which of the listed special days are public holidays in Belarus?",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Public-holiday status depends on the intended country context and the edition of the textbook.",
+     "review": "Check the historical/current Belarus holiday list intended by the textbook before marking this answer."
+    }
+   ],
+   "id": "B04p112l011s1",
+   "part_estimate": 1,
+   "pdf": 112
+  },
+  {
+   "ref": [
+    "112.12-112.14"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "112.18-112.30"
+   ],
+   "section": "Lesson 1. Happy holidays!",
+   "topic": "special_days",
+   "assets": [
+    {
+     "type": "video",
+     "page": 112,
+     "label": "Video shown by Liz and Mike about special-day celebrations",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Watch and listen to Liz and Mike showing Elfin a video. Answer which special days they celebrate and how.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answers depend on the video and accompanying audio.",
+     "review": "The video/audio is unavailable in the text extract. Check it before listing the special days and activities."
+    }
+   ],
+   "id": "B04p112l012s1",
+   "part_estimate": 1,
+   "pdf": 112
+  },
+  {
+   "ref": [
+    "113.2-113.2"
+   ],
+   "slot": 1,
+   "number": "2b",
+   "shared": [
+    "113.9-113.25"
+   ],
+   "section": "Lesson 2. How do you celebrate holidays?",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play greeting your classmates on special days.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners use suitable greetings and replies for different special days.",
+     "review": "Open role-play. Check that greetings and responses fit the special day named."
+    }
+   ],
+   "id": "B04p113l002s1",
+   "part_estimate": 1,
+   "pdf": 113
+  },
+  {
+   "ref": [
+    "113.3-113.5"
+   ],
+   "slot": 1,
+   "number": "3",
+   "shared": [
+    "113.19-113.25"
+   ],
+   "section": "Lesson 2. How do you celebrate holidays?",
+   "topic": "holiday_activities",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write five to seven sentences saying which special days you celebrate and when.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes about personal celebrations and their dates.",
+     "review": "Open writing task. Check for five to seven sentences naming special days and when they are celebrated."
+    }
+   ],
+   "id": "B04p113l003s1",
+   "part_estimate": 1,
+   "pdf": 113
+  },
+  {
+   "ref": [
+    "114.14-114.21",
+    "115.2-115.8"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "113.19-113.25"
+   ],
+   "section": "Lesson 2. How do you celebrate holidays?",
+   "topic": "like_gerund",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Ask your classmate: “Do you like giving presents or getting them?”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer is the classmate’s personal preference.",
+     "review": "Open pair question. Check that the learner answers using like + an -ing activity."
+    },
+    {
+     "label": "2",
+     "q": "Ask your classmate: “Do you like sending cards or getting them?”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer is the classmate’s personal preference.",
+     "review": "Open pair question. Check that the learner answers using like + an -ing activity."
+    },
+    {
+     "label": "3",
+     "q": "Ask your classmate: “Do you like inviting your friends or visiting them?”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer is the classmate’s personal preference.",
+     "review": "Open pair question. Check that the learner answers using like + an -ing activity."
+    },
+    {
+     "label": "4",
+     "q": "Ask your classmate: “Do you like watching parades or fireworks?”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer is the classmate’s personal preference.",
+     "review": "Open pair question. Check that the learner answers using like + an -ing activity."
+    },
+    {
+     "label": "5",
+     "q": "Ask your classmate: “Do you like playing jokes on your friends or on your relatives?”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer is the classmate’s personal preference.",
+     "review": "Open pair question. Check that the learner answers using like + an -ing activity."
+    },
+    {
+     "label": "6",
+     "q": "Ask your classmate: “Do you like decorating a room with flowers or with balloons?”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer is the classmate’s personal preference.",
+     "review": "Open pair question. Check that the learner answers using like + an -ing activity."
+    },
+    {
+     "label": "7",
+     "q": "Ask your classmate: “Do you like painting eggs or eating them?”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The answer is the classmate’s personal preference.",
+     "review": "Open pair question. Check that the learner answers using like + an -ing activity."
+    }
+   ],
+   "id": "B04p114l014s1",
+   "part_estimate": 1,
+   "pdf": 114
+  }
+ ]
+}
