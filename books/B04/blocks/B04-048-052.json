@@ -1,0 +1,436 @@
+{
+ "batch": "B04-048-052",
+ "pages": {
+  "48": [
+   "review",
+   43,
+   "text",
+   "4b — парное интервью; 4c — сравнение ответов группы; 5 — открытая игра-угадывание."
+  ],
+  "49": [
+   "review",
+   44,
+   "text",
+   "6a — интервью одноклассников; 6b — самостоятельная подготовка вопросов учителю."
+  ],
+  "50": [
+   "review",
+   45,
+   "text",
+   "1a — рассказ о пещерных людях с аудио; точный ожидаемый ответ на общий вопрос не определён текстовым слоем."
+  ],
+  "51": [
+   "review",
+   46,
+   "text",
+   "1b ссылается на предложения, которых нет в текстовом слое; 2 — таблица отрицательных форм did not; 3a — аудиочант."
+  ],
+  "52": [
+   "review",
+   47,
+   "text",
+   "3a — продолжение чанту; 3b — личное мнение; 3c — ролевая игра; 4a требует рисунка; 4b — открытое письмо."
+  ]
+ },
+ "topics": [
+  {
+   "key": "past_negative_do",
+   "page": 51,
+   "lang": "en",
+   "title": "Negative sentences with did not",
+   "term": "base form",
+   "definition": "The simplest form of a verb, before adding a past ending such as -ed.",
+   "brief": "To make a negative sentence about a past action, use did not or didn’t + the base verb: “They didn’t live in houses.”",
+   "detail": "Use didn’t for every subject: “I didn’t live”, “she didn’t live”, “they didn’t live”. Keep the verb in its base form after didn’t. A common mistake is “They didn’t lived”. The word didn’t already shows the past, so remove -ed. Check by expanding didn’t to did not and reading the sentence again.",
+   "hint": "Which word makes the sentence negative?",
+   "hint2": "After did not or didn’t, use the base form of the verb.",
+   "guide": "Try the verb wear: “Cave people ___ jeans.” Expand didn’t to did not, then add the base verb wear. Check that you have not added a past ending after didn’t."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "48.7-48.12"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [
+    "47.25-47.33",
+    "48.2-48.6"
+   ],
+   "section": "Lesson 1. Go to the country and enjoy nature",
+   "topic": "past_yesno",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in pairs and interview each other using the completed questionnaire. The model asks whether a classmate went to the country or for a picnic in the park during the summer holidays.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners ask Past Simple questions and give personal yes/no answers.",
+     "review": "Open pair interview. Answers depend on each learner’s summer holidays."
+    }
+   ],
+   "id": "B04p048l007s1",
+   "part_estimate": 1,
+   "pdf": 48
+  },
+  {
+   "ref": [
+    "48.13-48.15"
+   ],
+   "slot": 1,
+   "number": "4c",
+   "shared": [],
+   "section": "Lesson 1. Go to the country and enjoy nature",
+   "topic": "past_yesno",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Work in groups of three or four. Compare your questionnaire answers. Decide which summer holiday place and activity were most popular in your group.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The result depends on the group’s answers.",
+     "review": "Open group comparison. A reviewer should check that the conclusion reflects the questionnaire results."
+    }
+   ],
+   "id": "B04p048l013s1",
+   "part_estimate": 1,
+   "pdf": 48
+  },
+  {
+   "ref": [
+    "48.16-48.24"
+   ],
+   "slot": 1,
+   "number": "5",
+   "shared": [],
+   "section": "Lesson 1. Go to the country and enjoy nature",
+   "topic": "past_yesno",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Play a guessing game using Past Simple questions about whether someone went to the country, park or for a picnic. Guess whether the person is Susan, Edward, Scott or Max.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner asks questions and guesses a character from a set of names.",
+     "review": "The character facts and dialogue needed to determine the intended answer are not present in the text layer."
+    }
+   ],
+   "id": "B04p048l016s1",
+   "part_estimate": 1,
+   "pdf": 48
+  },
+  {
+   "ref": [
+    "49.2-49.4"
+   ],
+   "slot": 1,
+   "number": "6a",
+   "shared": [],
+   "section": "Lesson 1. Go to the country and enjoy nature",
+   "topic": "past_yesno",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Interview your classmates about their summer holidays. The model asks whether a classmate went to the museum during the summer holidays.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Answers depend on the classmates’ experiences.",
+     "review": "Open class interview. A reviewer should assess clear Past Simple questions and relevant short answers."
+    }
+   ],
+   "id": "B04p049l002s1",
+   "part_estimate": 1,
+   "pdf": 49
+  },
+  {
+   "ref": [
+    "49.5-49.7"
+   ],
+   "slot": 1,
+   "number": "6b",
+   "shared": [],
+   "section": "Lesson 1. Go to the country and enjoy nature",
+   "topic": "past_yesno",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write six to eight questions to your teacher about their summer holidays. Get ready to interview your teacher.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners create their own questions for a planned interview.",
+     "review": "Open writing task. A reviewer should assess that there are six to eight relevant questions using the target question form."
+    }
+   ],
+   "id": "B04p049l005s1",
+   "part_estimate": 1,
+   "pdf": 49
+  },
+  {
+   "ref": [
+    "50.4-50.19"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [],
+   "section": "Lesson 2. Go to a history museum and learn about the past",
+   "topic": "irregular_past",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 50,
+     "label": "History Museum dialogue about cave people",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and read the History Museum dialogue. Answer: What did the children see? The passage describes cave people, their caves, clothes, food and pets, and introduces the museum cat Felix.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner identifies what is shown or described during the museum visit.",
+     "review": "The recording and any visual museum exhibit are unavailable, and the broad question could refer to several details in the passage."
+    }
+   ],
+   "id": "B04p050l004s1",
+   "part_estimate": 1,
+   "pdf": 50
+  },
+  {
+   "ref": [
+    "51.6-51.6"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [],
+   "section": "Lesson 2. Go to a history museum and learn about the past",
+   "topic": "past_negative_do",
+   "assets": [
+    {
+     "type": "text",
+     "page": 51,
+     "label": "Sentences about the life of cave people",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Read the sentences about the life of cave people.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The activity asks the learner to read a set of sentences about cave people.",
+     "review": "The referenced sentences are not present in the text layer. The image or original page is needed to identify them."
+    }
+   ],
+   "id": "B04p051l006s1",
+   "part_estimate": 1,
+   "pdf": 51
+  },
+  {
+   "ref": [
+    "51.7-51.20"
+   ],
+   "slot": 1,
+   "number": "2",
+   "shared": [],
+   "section": "Lesson 2. Go to a history museum and learn about the past",
+   "topic": "past_negative_do",
+   "assets": [
+    {
+     "type": "table",
+     "page": 51,
+     "label": "Grammar table for negative Past Simple sentences with did not",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Complete the grammar table for negative Past Simple sentences. It shows “did not + V” and examples such as “live in houses” and “wear jeans.”",
+     "kind": "matching",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The table connects subjects with did not and a base verb.",
+     "review": "The table’s column layout and blanks are not preserved in the text layer. Check the original before deciding the entries."
+    }
+   ],
+   "id": "B04p051l007s1",
+   "part_estimate": 1,
+   "pdf": 51
+  },
+  {
+   "ref": [
+    "51.21-51.34",
+    "52.2-52.13"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [],
+   "section": "Lesson 2. Go to a history museum and learn about the past",
+   "topic": "past_negative_do",
+   "assets": [
+    {
+     "type": "audio",
+     "page": 51,
+     "label": "Chant “Cave people” recording",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen, read and say the chant “Cave people”. It asks whether cave people ate pizza, ice cream and hot dogs; wore jeans, trainers and T-shirts; and had TV, schools and discos. The answer pattern is “No, they didn’t.”",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is a listening and oral repetition activity using negative Past Simple forms.",
+     "review": "The audio model is unavailable, so the listening and pronunciation parts require review."
+    }
+   ],
+   "id": "B04p051l021s1",
+   "part_estimate": 1,
+   "pdf": 51
+  },
+  {
+   "ref": [
+    "52.14-52.16"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "51.6-51.20",
+    "51.21-51.34",
+    "52.2-52.13"
+   ],
+   "section": "Lesson 2. Go to a history museum and learn about the past",
+   "topic": "past_negative_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Say whether the life of cave people was interesting or boring and explain why. The model says it was not interesting because they did not have TV.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner gives an opinion supported by a reason.",
+     "review": "Open opinion task. A reviewer should check that the learner gives a relevant reason."
+    }
+   ],
+   "id": "B04p052l014s1",
+   "part_estimate": 1,
+   "pdf": 52
+  },
+  {
+   "ref": [
+    "52.17-52.19"
+   ],
+   "slot": 1,
+   "number": "3c",
+   "shared": [
+    "50.8-50.19",
+    "51.6-51.20"
+   ],
+   "section": "Lesson 2. Go to a history museum and learn about the past",
+   "topic": "past_negative_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play “At the History Museum”. One learner is a visitor and the other is the guide. The model asks whether cave people lived in caves and answers yes.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners perform a dialogue using questions and short answers about cave people.",
+     "review": "Open role-play. A reviewer should assess relevant questions and answers using the lesson forms."
+    }
+   ],
+   "id": "B04p052l017s1",
+   "part_estimate": 1,
+   "pdf": 52
+  },
+  {
+   "ref": [
+    "52.20-52.21"
+   ],
+   "slot": 1,
+   "number": "4a",
+   "shared": [],
+   "section": "Lesson 2. Go to a history museum and learn about the past",
+   "topic": "past_negative_do",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 52,
+     "label": "Picture of cave people containing anachronistic objects",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Look at the picture and say what is wrong. The model says “Cave people didn’t have fridges.”",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner finds objects in the picture that do not fit the time period.",
+     "review": "The picture is unavailable, so the other intended observations cannot be identified."
+    }
+   ],
+   "id": "B04p052l020s1",
+   "part_estimate": 1,
+   "pdf": 52
+  },
+  {
+   "ref": [
+    "52.22-52.28"
+   ],
+   "slot": 1,
+   "number": "4b",
+   "shared": [],
+   "section": "Lesson 2. Go to a history museum and learn about the past",
+   "topic": "past_negative_do",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write six to eight sentences about what cave people did not do. The prompts are have, drink, wear and eat.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "This is an open writing task based on the learner’s knowledge and the prompts.",
+     "review": "Open writing task. A reviewer should check that six to eight sentences use did not or didn’t with a base verb and make historically appropriate statements."
+    }
+   ],
+   "id": "B04p052l022s1",
+   "part_estimate": 1,
+   "pdf": 52
+  }
+ ]
+}
