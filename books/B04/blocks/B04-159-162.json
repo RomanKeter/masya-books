@@ -1,0 +1,415 @@
+{
+ "batch": "B04-159-162",
+ "pages": {
+  "159": [
+   "tasks",
+   5,
+   "text",
+   "3a — вопрос по напечатанному диалогу; 3b — чтение ролей в парах."
+  ],
+  "160": [
+   "tasks",
+   6,
+   "text",
+   "4 — грамматическая таблица о countable/uncountable nouns и список для a/some; точное соответствие слов таблице требует проверки макета. 5a — ролевая игра о завтраке."
+  ],
+  "161": [
+   "tasks",
+   7,
+   "text",
+   "5b — ролевая игра за завтраком; 6 — личное письменное предпочтение; 1a — упорядочивание отсутствующих картинок по напечатанному диалогу."
+  ],
+  "162": [
+   "tasks",
+   8,
+   "text",
+   "Продолжение диалога о британских блюдах; 1b — вопросы по тексту; 2a — вопросы по напечатанному рассказу Микиты на следующей странице."
+  ]
+ },
+ "topics": [
+  {
+   "key": "countable_nouns",
+   "page": 160,
+   "lang": "en",
+   "title": "Countable and uncountable nouns",
+   "term": "countable noun",
+   "definition": "A countable noun names something that can be counted as one item or more.",
+   "brief": "Think of sandwiches. You can count one sandwich or several sandwiches. The grammar box uses a with one countable item and some with plural or uncountable examples.",
+   "detail": "The page compares “a sandwich” with “some sandwiches” and gives “some jam” as an uncountable example. Use a before one singular countable noun, some before plural countable nouns, and some with uncountable nouns in these examples. English uses an before a singular countable word that begins with a vowel sound, as in “an orange”. For uncountable toast, the page gives “two pieces of toast”.",
+   "hint": "Can you count the item as one whole thing, or is it shown as an amount?",
+   "hint2": "Check whether the noun is singular, plural or uncountable in the example.",
+   "guide": "Try “sandwich” and “jam”. Say one sandwich, then more than one. For jam, think of an amount rather than separate pieces. Choose a or some and check it against the grammar examples."
+  },
+  {
+   "key": "meals_in_britain",
+   "page": 161,
+   "lang": "en",
+   "title": "Meals in Britain",
+   "term": "packed lunch",
+   "definition": "A packed lunch is food prepared to take with you, for example to school.",
+   "brief": "Mrs Smith describes meals in her family. Read the times and food examples carefully; they tell you what her family does, not what every family must do.",
+   "detail": "In Mrs Smith’s account, her family has breakfast at 7.30 a.m., lunch at 1 p.m. and dinner at 7 p.m. A traditional English breakfast in the text includes bacon and eggs, sausages, tomatoes or mushrooms, juice, toast with butter and jam, and tea with milk. A packed lunch may include a sandwich, crisps, fruit and a drink. Her family usually has meat and vegetables for dinner.",
+   "hint": "Which meal time or food example does the question ask about?",
+   "hint2": "Find the matching sentence in Mrs Smith’s description.",
+   "guide": "Choose one question and underline its key word, such as breakfast, lunch or dinner. Find that meal in the passage and check the time or food named there."
+  },
+  {
+   "key": "healthy_food",
+   "page": 162,
+   "lang": "en",
+   "title": "Talking about healthy food",
+   "term": "healthy",
+   "definition": "In the book, healthy means “good for you”.",
+   "brief": "When you decide whether Mikita eats healthy food, look for examples in his story. The lesson gives vegetables and fruit as food examples and defines healthy as good for you.",
+   "detail": "Mikita’s story mentions vegetables with lunch and an apple after dinner, along with other foods. Use details from the story to explain your answer. Keep your answer about the textbook passage rather than making a general rule about every food or person.",
+   "hint": "Which foods in Mikita’s story are described as vegetables or fruit?",
+   "hint2": "Find examples in the story and connect them to the book’s meaning of healthy.",
+   "guide": "Read the lunch and after-dinner sentences. Name one fruit or vegetable from the story, then decide whether the details support your answer."
+  }
+ ],
+ "items": [
+  {
+   "ref": [
+    "159.2-159.4"
+   ],
+   "slot": 1,
+   "number": "3a",
+   "shared": [
+    "159.5-159.19"
+   ],
+   "section": "Lesson 1. What’s for breakfast?",
+   "topic": "breakfast_food",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen and answer: What is Mikita going to have for breakfast?",
+     "kind": "short",
+     "options": [],
+     "a": "Some cereal and tea with milk and sugar.",
+     "accept": [
+      "Cereal and tea with milk and sugar."
+     ],
+     "why": "In the printed dialogue, Mikita chooses cereal and tea with milk and accepts sugar.",
+     "review": ""
+    }
+   ],
+   "id": "B04p159l002s1",
+   "part_estimate": 2,
+   "pdf": 159
+  },
+  {
+   "ref": [
+    "159.20-159.20"
+   ],
+   "slot": 1,
+   "number": "3b",
+   "shared": [
+    "159.5-159.19"
+   ],
+   "section": "Lesson 1. What’s for breakfast?",
+   "topic": "breakfast_food",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Choose a role and read the conversation in pairs. Then change roles.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners practise reading the printed dialogue as Mike and Mikita.",
+     "review": "Check that both learners read their assigned lines clearly and then swap roles."
+    }
+   ],
+   "id": "B04p159l020s1",
+   "part_estimate": 2,
+   "pdf": 159
+  },
+  {
+   "ref": [
+    "160.23-160.47"
+   ],
+   "slot": 1,
+   "number": "4",
+   "shared": [
+    "160.4-160.14",
+    "160.20-160.22"
+   ],
+   "section": "Lesson 1. What’s for breakfast?",
+   "topic": "countable_nouns",
+   "assets": [
+    {
+     "type": "table",
+     "page": 160,
+     "label": "a/some prompt and food word list",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Use the “a / some” prompt with the food words in the grammar table.",
+     "kind": "unclear",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The text extract shows the prompt and word list but does not preserve their table layout or exact directions.",
+     "review": "Check the page image to see whether the words are to be sorted into columns or completed with a/some. Verify the intended treatment of words such as toast and orange."
+    }
+   ],
+   "id": "B04p160l023s1",
+   "part_estimate": 2,
+   "pdf": 160
+  },
+  {
+   "ref": [
+    "160.15-160.19"
+   ],
+   "slot": 1,
+   "number": "5a",
+   "shared": [],
+   "section": "Lesson 1. What’s for breakfast?",
+   "topic": "breakfast_food",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play “Having breakfast with Mike”. Ask and answer: What would you like for breakfast? Use the model phrases.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner chooses breakfast food and practises the model offer and response.",
+     "review": "Check that the learner asks or answers about breakfast and uses a suitable response such as “Yes, please” or “No, thank you”."
+    }
+   ],
+   "id": "B04p160l015s1",
+   "part_estimate": 2,
+   "pdf": 160
+  },
+  {
+   "ref": [
+    "161.2-161.5"
+   ],
+   "slot": 1,
+   "number": "5b",
+   "shared": [
+    "159.5-159.19"
+   ],
+   "section": "Lesson 1. What’s for breakfast?",
+   "topic": "breakfast_food",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Role-play a breakfast conversation with a British friend who is staying with your family. Use the phrases in bold from exercise 3a.",
+     "kind": "oral",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "Learners adapt the printed model conversation to a new role-play situation.",
+     "review": "Check that both speakers take part and use suitable phrases from exercise 3a."
+    }
+   ],
+   "id": "B04p161l002s1",
+   "part_estimate": 2,
+   "pdf": 161
+  },
+  {
+   "ref": [
+    "161.6-161.7"
+   ],
+   "slot": 1,
+   "number": "6",
+   "shared": [],
+   "section": "Lesson 1. What’s for breakfast?",
+   "topic": "breakfast_food",
+   "assets": [],
+   "parts": [
+    {
+     "label": "",
+     "q": "Write what you would like to have for breakfast.",
+     "kind": "open",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The learner writes a personal breakfast choice.",
+     "review": "Check that the response names food or drink the learner would like to have for breakfast."
+    }
+   ],
+   "id": "B04p161l006s1",
+   "part_estimate": 2,
+   "pdf": 161
+  },
+  {
+   "ref": [
+    "161.9-161.11"
+   ],
+   "slot": 1,
+   "number": "1a",
+   "shared": [
+    "161.12-161.19",
+    "162.2-162.17"
+   ],
+   "section": "Lesson 2. Meals in Britain",
+   "topic": "meals_in_britain",
+   "assets": [
+    {
+     "type": "figure",
+     "page": 161,
+     "label": "Pictures of meals to put in order",
+     "needed": true
+    }
+   ],
+   "parts": [
+    {
+     "label": "",
+     "q": "Listen to Mrs Smith talk about meals and put the pictures in the correct order.",
+     "kind": "order",
+     "options": [],
+     "a": null,
+     "accept": [],
+     "why": "The conversation is printed, but the pictures needed for the ordering task are absent from the text extract.",
+     "review": "Check the page image to identify the pictures and match them to the stages in Mrs Smith’s account."
+    }
+   ],
+   "id": "B04p161l009s1",
+   "part_estimate": 2,
+   "pdf": 161
+  },
+  {
+   "ref": [
+    "162.18-162.25"
+   ],
+   "slot": 1,
+   "number": "1b",
+   "shared": [
+    "161.12-161.19",
+    "162.2-162.17"
+   ],
+   "section": "Lesson 2. Meals in Britain",
+   "topic": "meals_in_britain",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "When does Mike’s family have breakfast, lunch and dinner?",
+     "kind": "short",
+     "options": [],
+     "a": "Breakfast is at 7.30 a.m., lunch is at 1 p.m. and dinner is at 7 p.m.",
+     "accept": [
+      "7.30 a.m., 1 p.m. and 7 p.m."
+     ],
+     "why": "Mrs Smith gives these three meal times in the passage.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "What do British people usually have for breakfast?",
+     "kind": "short",
+     "options": [],
+     "a": "The traditional English breakfast in the text has bacon and eggs, sausages, tomatoes or mushrooms, orange juice, toast with butter and jam, and tea with milk.",
+     "accept": [
+      "Bacon and eggs, sausages, tomatoes or mushrooms, juice, toast with butter and jam, and tea with milk."
+     ],
+     "why": "This is the traditional breakfast Mrs Smith describes.",
+     "review": ""
+    },
+    {
+     "label": "3",
+     "q": "Where do many children have lunch?",
+     "kind": "short",
+     "options": [],
+     "a": "At school.",
+     "accept": [
+      "They have lunch at school."
+     ],
+     "why": "The passage says that Mike has lunch at school on school days.",
+     "review": ""
+    },
+    {
+     "label": "4",
+     "q": "What is a packed lunch?",
+     "kind": "short",
+     "options": [],
+     "a": "It is often a sandwich, some crisps, some fruit and a drink.",
+     "accept": [
+      "A sandwich, crisps, fruit and a drink."
+     ],
+     "why": "Mrs Smith lists these foods and drink as a common packed lunch.",
+     "review": ""
+    },
+    {
+     "label": "5",
+     "q": "What do British people have for dinner?",
+     "kind": "short",
+     "options": [],
+     "a": "Meat and vegetables, often potatoes; many people also like pasta and rice.",
+     "accept": [
+      "Meat and vegetables, often with potatoes."
+     ],
+     "why": "The passage describes a traditional English dinner as meat and vegetables and mentions potatoes, pasta and rice.",
+     "review": ""
+    },
+    {
+     "label": "6",
+     "q": "What do British people usually have with tea?",
+     "kind": "short",
+     "options": [],
+     "a": "Tea is usually served with milk; people can also have chocolate, cakes, rolls or biscuits with it.",
+     "accept": [
+      "Milk, and sometimes chocolate, cakes, rolls or biscuits."
+     ],
+     "why": "The final part of Mrs Smith’s description names milk and these foods with tea.",
+     "review": ""
+    }
+   ],
+   "id": "B04p162l018s1",
+   "part_estimate": 2,
+   "pdf": 162
+  },
+  {
+   "ref": [
+    "162.26-162.33"
+   ],
+   "slot": 1,
+   "number": "2a",
+   "shared": [
+    "163.2-163.19"
+   ],
+   "section": "Lesson 2. Meals in Britain",
+   "topic": "healthy_food",
+   "assets": [],
+   "parts": [
+    {
+     "label": "1",
+     "q": "Listen and read Mikita’s story. How many meals a day does he have?",
+     "kind": "short",
+     "options": [],
+     "a": "Four meals.",
+     "accept": [
+      "He has four meals a day."
+     ],
+     "why": "The story names breakfast, another breakfast at school, lunch and an evening meal.",
+     "review": ""
+    },
+    {
+     "label": "2",
+     "q": "Does he eat healthy food?",
+     "kind": "short",
+     "options": [],
+     "a": "Yes, he does.",
+     "accept": [
+      "Yes."
+     ],
+     "why": "The story includes vegetables at lunch and fruit after dinner; the book defines healthy as good for you.",
+     "review": ""
+    }
+   ],
+   "id": "B04p162l026s1",
+   "part_estimate": 2,
+   "pdf": 162
+  }
+ ]
+}
